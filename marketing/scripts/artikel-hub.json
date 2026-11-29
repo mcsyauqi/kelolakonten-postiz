@@ -315,5 +315,10 @@
     "label": "Instagram",
     "judul": "Ukuran story Instagram",
     "ringkasan": "Rasio 9:16, kanvas 1080 x 1920 atau 1440 x 2560, zona aman 14% atas dan 35% bawah, serta batas berkas foto dan video story."
+  },
+  "ukuran-reels-instagram": {
+    "label": "Instagram",
+    "judul": "Ukuran Reels Instagram",
+    "ringkasan": "Rasio 9:16, kanvas 1080 x 1920 atau 1440 x 2560, zona aman 14% atas dan 35% bawah, potongan sampul 3:4 dan 1:1, serta batas durasi dan berkas."
   }
 }
