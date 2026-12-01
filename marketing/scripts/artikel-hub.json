@@ -320,5 +320,15 @@
     "label": "Instagram",
     "judul": "Ukuran Reels Instagram",
     "ringkasan": "Rasio 9:16, kanvas 1080 x 1920 atau 1440 x 2560, zona aman 14% atas dan 35% bawah, potongan sampul 3:4 dan 1:1, serta batas durasi dan berkas."
+  },
+  "ukuran-video-youtube": {
+    "label": "YouTube",
+    "judul": "Ukuran video YouTube",
+    "ringkasan": "Resolusi 16:9 resmi dari 1080p sampai 4K, rasio Shorts, bitrate per resolusi, format MP4, dan batas unggah 256 GB atau 12 jam."
+  },
+  "ukuran-banner-linkedin": {
+    "label": "LinkedIn",
+    "judul": "Ukuran banner LinkedIn",
+    "ringkasan": "Banner profil 1584 x 396 piksel, cover LinkedIn Page 1512 x 256, foto profil dan logo, serta area aman teks di komputer dan ponsel."
   }
 }
