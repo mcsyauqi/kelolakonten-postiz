@@ -330,5 +330,15 @@
     "label": "LinkedIn",
     "judul": "Ukuran banner LinkedIn",
     "ringkasan": "Banner profil 1584 x 396 piksel, cover LinkedIn Page 1512 x 256, foto profil dan logo, serta area aman teks di komputer dan ponsel."
+  },
+  "ukuran-carousel-instagram": {
+    "label": "Instagram",
+    "judul": "Ukuran carousel Instagram",
+    "ringkasan": "Lebar 1080 piksel, rasio 1,91:1 sampai 3:4, batas 20 slide, hitungan potongan grid 3:4, dan area aman teks."
+  },
+  "ukuran-foto-profil-instagram": {
+    "label": "Instagram",
+    "judul": "Ukuran foto profil Instagram",
+    "ringkasan": "Instagram tidak menulis angka piksel resmi. Pisahkan fakta dari angka pihak ketiga, potongan lingkaran, dan ukuran ekspor aman."
   }
 }
