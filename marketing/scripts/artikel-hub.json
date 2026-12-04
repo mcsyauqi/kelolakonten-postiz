@@ -340,5 +340,10 @@
     "label": "Instagram",
     "judul": "Ukuran foto profil Instagram",
     "ringkasan": "Instagram tidak menulis angka piksel resmi. Pisahkan fakta dari angka pihak ketiga, potongan lingkaran, dan ukuran ekspor aman."
+  },
+  "ukuran-header-twitter": {
+    "label": "X (Twitter)",
+    "judul": "Ukuran header Twitter",
+    "ringkasan": "Header X 1500 x 500 piksel, area aman 380 piksel, foto profil 400 x 400, format dan batas berkas, serta cara memasangnya."
   }
 }
