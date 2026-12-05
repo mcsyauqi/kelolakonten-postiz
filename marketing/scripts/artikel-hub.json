@@ -345,5 +345,10 @@
     "label": "X (Twitter)",
     "judul": "Ukuran header Twitter",
     "ringkasan": "Header X 1500 x 500 piksel, area aman 380 piksel, foto profil 400 x 400, format dan batas berkas, serta cara memasangnya."
+  },
+  "ukuran-sampul-facebook": {
+    "label": "Facebook",
+    "judul": "Ukuran sampul Facebook",
+    "ringkasan": "Sampul Halaman 851 x 315 piksel, minimal 400 x 150, rasio tampil 16:9 dan 2,4:1, foto profil 320 x 320, format dan cara memasangnya."
   }
 }
