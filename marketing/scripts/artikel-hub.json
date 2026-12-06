@@ -350,5 +350,10 @@
     "label": "Facebook",
     "judul": "Ukuran sampul Facebook",
     "ringkasan": "Sampul Halaman 851 x 315 piksel, minimal 400 x 150, rasio tampil 16:9 dan 2,4:1, foto profil 320 x 320, format dan cara memasangnya."
+  },
+  "statistik-kreator-konten-indonesia": {
+    "label": "Data",
+    "judul": "Statistik Kreator Konten Indonesia 2026",
+    "ringkasan": "Lebih dari 70 angka tentang kreator konten di Indonesia dari YouTube, BPS, APJII, DataReportal, dan Reuters Institute, lengkap dengan grafis dan CSV."
   }
 }
