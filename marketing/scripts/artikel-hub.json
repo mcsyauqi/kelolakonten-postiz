@@ -355,5 +355,10 @@
     "label": "Data",
     "judul": "Statistik Kreator Konten Indonesia 2026",
     "ringkasan": "Lebih dari 70 angka tentang kreator konten di Indonesia dari YouTube, BPS, APJII, DataReportal, dan Reuters Institute, lengkap dengan grafis dan CSV."
+  },
+  "ukuran-postingan-facebook": {
+    "label": "Facebook",
+    "judul": "Ukuran postingan Facebook",
+    "ringkasan": "Gambar dan video Beranda 1440 x 1800 (4:5), Stories 1440 x 2560 (9:16) dengan area aman, carousel minimal 1080 x 1080, plus format dan panjang teks."
   }
 }
