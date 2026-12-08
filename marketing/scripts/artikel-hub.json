@@ -360,5 +360,10 @@
     "label": "Facebook",
     "judul": "Ukuran postingan Facebook",
     "ringkasan": "Gambar dan video Beranda 1440 x 1800 (4:5), Stories 1440 x 2560 (9:16) dengan area aman, carousel minimal 1080 x 1080, plus format dan panjang teks."
+  },
+  "ukuran-postingan-twitter": {
+    "label": "X (Twitter)",
+    "judul": "Ukuran postingan Twitter",
+    "ringkasan": "Foto rasio 2:1 sampai 3:4 maksimal 5 MB, maksimal 4 foto, aturan GIF, video 1280 x 720, dan ukuran gambar iklan X."
   }
 }
