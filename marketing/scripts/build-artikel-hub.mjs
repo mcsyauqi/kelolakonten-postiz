@@ -177,6 +177,14 @@ for (let n = 1; n <= jumlahHalaman; n++) {
   entri.push(`  <url><loc>${SITE}${urlHalaman(n)}</loc><lastmod>${terbaru}</lastmod></url>${eol}`);
 }
 sitemap = sitemap.replace('</urlset>', entri.join('') + '</urlset>');
+// satu <url> per baris dan satu entri per <loc> (lastmod terbaru menang); entri ganda sempat lolos 2026-11/12
+const perLoc = new Map();
+for (const u of sitemap.match(/<url>[\s\S]*?<\/url>/g) || []) {
+  const loc = u.match(/<loc>([^<]+)<\/loc>/)[1];
+  const lama = perLoc.get(loc);
+  if (!lama || (u.match(/<lastmod>([^<]+)/)?.[1] || '') > (lama.match(/<lastmod>([^<]+)/)?.[1] || '')) perLoc.set(loc, u);
+}
+sitemap = sitemap.replace(/\s*<url>[\s\S]*<\/url>\s*/, eol + [...perLoc.values()].map((u) => '  ' + u).join(eol) + eol);
 hasil.set(fileSitemap, sitemap);
 
 let beda = [...hasil].filter(([f, isi]) => !fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== isi).map(([f]) => f);
