@@ -365,5 +365,15 @@
     "label": "X (Twitter)",
     "judul": "Ukuran postingan Twitter",
     "ringkasan": "Foto rasio 2:1 sampai 3:4 maksimal 5 MB, maksimal 4 foto, aturan GIF, video 1280 x 720, dan ukuran gambar iklan X."
+  },
+  "ide-konten-lebaran": {
+    "label": "Kalender musiman",
+    "judul": "Ide konten Lebaran",
+    "ringkasan": "Linimasa konten H-14 sampai H+7 untuk Idul Fitri 2027, 35 ide, dan contoh postingan jadwal libur toko."
+  },
+  "ide-konten-ramadan": {
+    "label": "Kalender musiman",
+    "judul": "Ide konten Ramadan",
+    "ringkasan": "Empat fase konten Ramadan, 40 ide siap jadwal, dan persiapan sebulan sebelum puasa 2027."
   }
 }
