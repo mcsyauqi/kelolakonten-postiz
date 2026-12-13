@@ -26,6 +26,16 @@ export default async function AuthLayout({
             <LogoTextComponent />
             <a className="text-[12px] text-[#9CA3AF] hover:text-white" href="https://github.com/mcsyauqi/kelolakonten-postiz" target="_blank" rel="noreferrer">Kode sumber aplikasi · AGPL-3.0</a>
             <div className="flex">{children}</div>
+            <p className="text-[12px] leading-[1.6] text-[#9CA3AF]">
+              Kelola Konten adalah ruang kerja konten media sosial berbahasa
+              Indonesia untuk UMKM, kreator, dan agensi. Susun kalender konten,
+              simpan draf, minta persetujuan klien, lalu jadwalkan posting dari
+              satu tempat. Butuh bantuan? Kunjungi{' '}
+              <a className="underline hover:text-white" href="https://kelolakonten.com/">
+                kelolakonten.com
+              </a>
+              .
+            </p>
           </div>
         </div>
         <div className="text-[36px] flex-1 pt-[88px] hidden lg:flex flex-col items-center">

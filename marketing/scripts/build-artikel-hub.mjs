@@ -41,7 +41,7 @@ const CHECK = process.argv.includes('--check');
 const JUDUL = 'Artikel media sosial';
 const H1 = 'Panduan untuk kerja konten yang dapat diperiksa.';
 const INTRO = 'Artikel ini membantu memilih rumus, menyusun kalender, dan menjelaskan batas koneksi platform.';
-const DESKRIPSI = 'Panduan praktis untuk kalender konten, engagement rate, dan workflow UMKM.';
+const DESKRIPSI = 'Panduan praktis media sosial untuk UMKM dan agensi: kalender konten, ukuran gambar, engagement rate, ide konten, dan alur kerja tim.';
 const BULAN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
 
 const attr = (s) => String(s).replace(/&(?!#?\w+;)/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');

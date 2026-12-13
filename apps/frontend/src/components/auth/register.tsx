@@ -232,17 +232,15 @@ export function RegisterAfter({
                 )}
                 &nbsp;
                 <a
-                  href={`https://kelolakonten.com/terms.html`}
+                  href={`https://kelolakonten.com/terms`}
                   className="underline hover:font-bold"
-                  rel="nofollow"
                 >
                   {t('terms_of_service', 'Terms of Service')}
                 </a>
                 &nbsp;
                 {t('and', 'and')}&nbsp;
                 <a
-                  href={`https://kelolakonten.com/privacy.html`}
-                  rel="nofollow"
+                  href={`https://kelolakonten.com/privacy`}
                   className="underline hover:font-bold"
                 >
                   {t('privacy_policy', 'Privacy Policy')}

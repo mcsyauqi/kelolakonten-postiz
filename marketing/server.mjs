@@ -2,6 +2,8 @@ import { createServer } from 'node:http';
 import { createReadStream, existsSync, mkdirSync, appendFileSync, readFileSync } from 'node:fs';
 import { join, normalize, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pipeline } from 'node:stream';
+import zlib, { createGzip, createBrotliCompress } from 'node:zlib';
 import { autoSubmit } from './scripts/indexnow.mjs';
 
 const projectRoot = fileURLToPath(new URL('.', import.meta.url));
@@ -85,18 +87,29 @@ const server = createServer(async (req, res) => {
   if (!existsSync(file)) {
     const custom404 = join(root, '404.html');
     if (existsSync(custom404)) {
-      res.writeHead(404, headers(404, 'text/html; charset=utf-8'));
-      if (req.method === 'HEAD') return res.end();
-      return createReadStream(custom404).pipe(res);
+      return sendFile(req, res, 404, headers(404, 'text/html; charset=utf-8'), custom404);
     }
     return send(res, 404, 'text/html; charset=utf-8', '<!doctype html><title>Halaman tidak ditemukan | Kelola Konten</title><p>Halaman ini belum ada. <a href="/">Kembali ke beranda</a>.</p>');
   }
   const contentType = mime[extname(file).toLowerCase()] || 'application/octet-stream';
   const cache = ['.css', '.js', '.html'].includes(extname(file).toLowerCase()) ? 'no-cache' : 'public, max-age=300';
-  res.writeHead(200, headers(200, contentType, cache));
-  if (req.method === 'HEAD') return res.end();
-  createReadStream(file).pipe(res);
+  sendFile(req, res, 200, headers(200, contentType, cache), file);
 });
+// Kompresi teks (audit Ahrefs "Not compressed"): brotli kalau diterima, lalu gzip. Gambar biner tidak dikompres ulang.
+// ponytail: kompres on-the-fly tiap request; pre-compress saat build kalau CPU jadi masalah.
+const compressible = /^(text\/|application\/(json|xml|manifest\+json)|image\/svg)/;
+function sendFile(req, res, status, hdrs, file) {
+  const ae = String(req.headers['accept-encoding'] || '');
+  const canCompress = compressible.test(hdrs['Content-Type']);
+  const enc = !canCompress ? null : /\bbr\b/.test(ae) ? 'br' : /\bgzip\b/.test(ae) ? 'gzip' : null;
+  if (canCompress) hdrs.Vary = 'Accept-Encoding';
+  if (enc) hdrs['Content-Encoding'] = enc;
+  res.writeHead(status, hdrs);
+  if (req.method === 'HEAD') return res.end();
+  if (!enc) return createReadStream(file).pipe(res);
+  const z = enc === 'br' ? createBrotliCompress({ params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 5 } }) : createGzip();
+  pipeline(createReadStream(file), z, res, () => {});
+}
 server.listen(Number(process.env.PORT || 8080), '0.0.0.0', () => {
   console.log(`Kelola Konten marketing listening on ${process.env.PORT || 8080}`);
   // IndexNow otomatis saat deploy: kirim URL sitemap yang baru atau berubah, 60 detik setelah kontainer siap.
