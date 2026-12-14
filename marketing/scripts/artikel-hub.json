@@ -420,5 +420,10 @@
     "label": "LinkedIn",
     "judul": "Cara Membuat LinkedIn Perusahaan",
     "ringkasan": "Langkah resmi, jenis Halaman, ukuran logo dan sampul, peran admin, contoh ringkasan, dan rencana konten untuk bisnis kecil."
+  },
+  "beda-feed-dan-reels": {
+    "label": "Instagram",
+    "judul": "Beda Feed dan Reels",
+    "ringkasan": "Isi, batas, rasio, tempat tampil, video carousel yang bukan reel, menambah reel ke grid, dan campuran mingguan."
   }
 }
