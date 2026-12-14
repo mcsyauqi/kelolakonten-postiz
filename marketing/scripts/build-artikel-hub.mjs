@@ -26,6 +26,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prefillHtml } from './wa-prefill.mjs';
+import { waktuTerbit } from './gerbang-terbit.mjs';
 
 export const PER_HALAMAN = 12;
 const SITE = 'https://kelolakonten.com';
@@ -37,6 +38,10 @@ const fileIndex = path.join(dirArtikel, 'index.html');
 const fileSitemap = path.join(pub, 'sitemap.xml');
 const fileManifest = path.join(root, 'scripts', 'artikel-hub.json');
 const CHECK = process.argv.includes('--check');
+// Artikel ber-datePublished setelah batas ini belum tampil di hub (gerbang tanggal terbit, lihat gerbang-terbit.mjs).
+// Batas = sekarang, atau env TERBIT_SAMPAI (ISO) untuk uji. server.mjs menyusun ulang hub saat artikel terjadwal tayang.
+const SAMPAI = process.env.TERBIT_SAMPAI ? Date.parse(process.env.TERBIT_SAMPAI) : Date.now();
+let tertahan = 0;
 
 const JUDUL = 'Artikel media sosial';
 const H1 = 'Panduan untuk kerja konten yang dapat diperiksa.';
@@ -61,6 +66,7 @@ for (const f of fs.readdirSync(dirArtikel)) {
   if (/<meta[^>]+name="robots"[^>]+noindex/i.test(html)) continue;
   const tanggal = (html.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1];
   if (!tanggal) { console.warn(`[hub] lewati ${f}: tanpa datePublished`); continue; }
+  if (waktuTerbit(tanggal) > SAMPAI) { tertahan++; continue; }
   const m = manifest[slug] || {};
   const h1 = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1];
   const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || slug;
@@ -196,5 +202,5 @@ if (CHECK) {
   fs.mkdirSync(dirHalaman, { recursive: true });
   for (const f of beda) fs.writeFileSync(f, hasil.get(f));
   for (const f of stale) fs.unlinkSync(f);
-  console.log(`[hub] ${total} artikel, ${jumlahHalaman} halaman (${PER_HALAMAN}/halaman); ditulis ${beda.length}, dihapus ${stale.length}`);
+  console.log(`[hub] ${total} artikel, ${jumlahHalaman} halaman (${PER_HALAMAN}/halaman); ditulis ${beda.length}, dihapus ${stale.length}; terjadwal (belum tampil) ${tertahan}`);
 }

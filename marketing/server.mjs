@@ -4,12 +4,38 @@ import { join, normalize, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pipeline } from 'node:stream';
 import zlib, { createGzip, createBrotliCompress } from 'node:zlib';
+import { execFile } from 'node:child_process';
 import { autoSubmit } from './scripts/indexnow.mjs';
+import { jadwalArtikel, slugBelumTerbit, saringTeks } from './scripts/gerbang-terbit.mjs';
 
 const projectRoot = fileURLToPath(new URL('.', import.meta.url));
 const root = resolve(projectRoot, 'public');
 const dataDir = resolve(projectRoot, 'data');
 mkdirSync(dataDir, { recursive: true });
+
+// Gerbang tanggal terbit (scripts/gerbang-terbit.mjs): artikel ber-datePublished di masa depan sudah ada di kontainer,
+// tapi 404, tidak tampil di hub, dan disaring dari sitemap/rss/llms.txt sampai waktunya tiba. Berkas artikel tidak
+// berubah selama kontainer hidup, jadi jadwal cukup dibaca sekali.
+const dirArtikel = join(root, 'artikel');
+const jadwal = jadwalArtikel(dirArtikel);
+const disaring = { 'sitemap.xml': 'sitemap', 'rss.xml': 'rss', 'llms.txt': 'llms' };
+let tertahanTerakhir = null;
+function periksaGerbang() {
+  const kunci = slugBelumTerbit(jadwal).sort().join(',');
+  if (kunci === tertahanTerakhir) return;
+  const awal = tertahanTerakhir === null;
+  tertahanTerakhir = kunci;
+  // Hub /artikel/ disusun ulang di dalam kontainer (hanya produksi, supaya berkas kerja lokal tidak ikut berubah).
+  if (process.env.NODE_ENV !== 'production') return;
+  execFile(process.execPath, ['scripts/build-artikel-hub.mjs'], { cwd: projectRoot }, (err, out) => {
+    if (err) return console.error('[terbit] hub gagal disusun ulang:', err.message);
+    console.log(`[terbit] ${awal ? 'awal' : 'artikel terjadwal tayang'}; tertahan: ${kunci || '-'}; ${String(out).trim()}`);
+    // Artikel yang baru tayang dikirim ke IndexNow (autoSubmit hanya mengirim URL baru/berubah).
+    if (!awal && process.env.INDEXNOW_AUTO !== '0') autoSubmit().catch((e) => console.error('[indexnow] gagal:', e.message));
+  });
+}
+periksaGerbang();
+setInterval(periksaGerbang, 5 * 60 * 1000).unref();
 const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.json':'application/json; charset=utf-8', '.xml':'application/xml; charset=utf-8', '.txt':'text/plain; charset=utf-8', '.csv':'text/csv; charset=utf-8', '.svg':'image/svg+xml', '.png':'image/png', '.webp':'image/webp', '.jpg':'image/jpeg', '.jpeg':'image/jpeg', '.woff2':'font/woff2', '.ico':'image/x-icon', '.webmanifest':'application/manifest+json' };
 const attempts = new Map();
 const roles = new Set(['UMKM', 'Agensi', 'Kreator']);
@@ -84,7 +110,9 @@ const server = createServer(async (req, res) => {
   const safePath = normalize(pathname).replace(/^([.][.][/\\])+/, '');
   const file = resolve(root, `.${safePath.startsWith('/') ? safePath : `/${safePath}`}`);
   if (!file.startsWith(root + sep) && file !== root) return send(res, 403, 'text/plain; charset=utf-8', 'Forbidden');
-  if (!existsSync(file)) {
+  const slugArtikel = file.startsWith(dirArtikel + sep) && file.slice(dirArtikel.length + 1).match(/^([^\\/]+)\.html$/)?.[1];
+  const belumTerbit = slugArtikel && jadwal.get(slugArtikel) > Date.now();
+  if (belumTerbit || !existsSync(file)) {
     const custom404 = join(root, '404.html');
     if (existsSync(custom404)) {
       return sendFile(req, res, 404, headers(404, 'text/html; charset=utf-8'), custom404);
@@ -92,7 +120,12 @@ const server = createServer(async (req, res) => {
     return send(res, 404, 'text/html; charset=utf-8', '<!doctype html><title>Halaman tidak ditemukan | Kelola Konten</title><p>Halaman ini belum ada. <a href="/">Kembali ke beranda</a>.</p>');
   }
   const contentType = mime[extname(file).toLowerCase()] || 'application/octet-stream';
-  const cache = ['.css', '.js', '.html'].includes(extname(file).toLowerCase()) ? 'no-cache' : 'public, max-age=300';
+  const jenisSaring = file.startsWith(root + sep) && !file.slice(root.length + 1).includes(sep) && disaring[file.slice(root.length + 1)];
+  if (jenisSaring) {
+    const isi = saringTeks(readFileSync(file, 'utf8'), slugBelumTerbit(jadwal), jenisSaring);
+    return sendText(req, res, headers(200, contentType, 'public, max-age=300'), isi);
+  }
+  const cache =['.css', '.js', '.html'].includes(extname(file).toLowerCase()) ? 'no-cache' : 'public, max-age=300';
   sendFile(req, res, 200, headers(200, contentType, cache), file);
 });
 // Kompresi teks (audit Ahrefs "Not compressed"): brotli kalau diterima, lalu gzip. Gambar biner tidak dikompres ulang.
@@ -109,6 +142,15 @@ function sendFile(req, res, status, hdrs, file) {
   if (!enc) return createReadStream(file).pipe(res);
   const z = enc === 'br' ? createBrotliCompress({ params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 5 } }) : createGzip();
   pipeline(createReadStream(file), z, res, () => {});
+}
+function sendText(req, res, hdrs, teks) {
+  const ae = String(req.headers['accept-encoding'] || '');
+  const enc = /\bbr\b/.test(ae) ? 'br' : /\bgzip\b/.test(ae) ? 'gzip' : null;
+  hdrs.Vary = 'Accept-Encoding';
+  if (enc) hdrs['Content-Encoding'] = enc;
+  const body = enc === 'br' ? zlib.brotliCompressSync(teks, { params: { [zlib.constants.BROTLI_PARAM_QUALITY]: 5 } }) : enc === 'gzip' ? zlib.gzipSync(teks) : Buffer.from(teks);
+  res.writeHead(200, hdrs);
+  res.end(req.method === 'HEAD' ? undefined : body);
 }
 server.listen(Number(process.env.PORT || 8080), '0.0.0.0', () => {
   console.log(`Kelola Konten marketing listening on ${process.env.PORT || 8080}`);

@@ -16,6 +16,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, writeFileSync, appendFileSync, mkdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { jadwalArtikel, slugBelumTerbit } from './gerbang-terbit.mjs';
 
 export const HOST = 'kelolakonten.com';
 export const KEY = '5a239f9249c49d8ddecc17399be7b8a4';
@@ -28,7 +29,9 @@ const logPath = join(dataDir, 'indexnow-log.ndjson');
 
 export function sitemapUrls() {
   const xml = readFileSync(join(publicDir, 'sitemap.xml'), 'utf8');
-  return [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]).filter(u => new URL(u).host === HOST);
+  // Artikel terjadwal (datePublished di masa depan) belum dikirim; server.mjs memanggil autoSubmit lagi saat tayang.
+  const tertahan = new Set(slugBelumTerbit(jadwalArtikel(join(publicDir, 'artikel'))).map(s => `/artikel/${s}`));
+  return [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]).filter(u => new URL(u).host === HOST && !tertahan.has(new URL(u).pathname));
 }
 
 function fileForUrl(u) {
