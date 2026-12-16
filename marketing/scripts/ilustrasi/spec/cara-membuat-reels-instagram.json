@@ -1,0 +1,124 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": [
+   "putar",
+   "kamera",
+   "musik",
+   "hati"
+  ],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-membuat-reels-instagram-hero-v2.webp",
+  "ganti": "cara-membuat-reels-instagram-hero.webp",
+  "alt": "Ilustrasi layar video bertombol putar di tengah lingkaran hijau, dikelilingi kamera, not musik, dan hati di atas latar biru muda berpola titik",
+  "og": "public/artikel/gambar/cara-membuat-reels-instagram-og-v2.png",
+  "ogLama": "cara-membuat-reels-instagram-og.png"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-reels-instagram-menu-v2.webp",
+  "ganti": "cara-membuat-reels-instagram-menu.webp",
+  "judul": "Menu kamera Reels",
+  "sub": "Di sisi kiri kamera. Stiker Balasan Anda lewat ikon tambah",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "musik",
+    "judul": "Musik"
+   },
+   {
+    "ikon": "kilau",
+    "judul": "Efek"
+   },
+   {
+    "ikon": "jam",
+    "judul": "Kecepatan"
+   },
+   {
+    "ikon": "map",
+    "judul": "Tata letak"
+   },
+   {
+    "ikon": "putar",
+    "judul": "Durasi"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Kamera ganda"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Selaraskan klip"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Stiker Balasan Anda"
+   }
+  ],
+  "alt": "Papan delapan menu kamera Reels: Musik, Efek, Kecepatan, Tata letak, Durasi, Kamera ganda, Selaraskan klip, dan Stiker Balasan Anda"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-reels-instagram-audio-v2.webp",
+  "ganti": "cara-membuat-reels-instagram-audio.webp",
+  "judul": "Tiga sumber audio reel",
+  "sub": "Reel yang dipromosikan: tanpa musik berlisensi, maks 90 detik, 9:16",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "chat",
+    "judul": "Audio asli",
+    "teks": "Misalnya suara pemilik toko atau penjelasan produk"
+   },
+   {
+    "ikon": "musik",
+    "judul": "Galeri audio berlisensi"
+   },
+   {
+    "ikon": "grafik",
+    "judul": "Audio tren",
+    "teks": "Daftar hingga 50 trek"
+   }
+  ],
+  "alt": "Tiga kartu sumber audio reel: audio asli, galeri audio berlisensi, dan audio tren hingga 50 trek, dengan catatan reel yang dipromosikan tidak boleh memakai musik berlisensi dan maksimal 90 detik 9:16"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/cara-membuat-reels-instagram-struktur-v2.webp",
+  "ganti": "cara-membuat-reels-instagram-struktur.webp",
+  "judul": "Kerangka reel jualan 30 detik",
+  "sub": "Praktik Kelola Konten, bukan aturan Instagram",
+  "label": "Bilah waktu reel",
+  "lebarHari": 170,
+  "baris": [
+   {
+    "hari": "0 sampai 3 dtk",
+    "ikon": "kilau",
+    "judul": "Hook",
+    "teks": "Masalah atau hasil akhir"
+   },
+   {
+    "hari": "3 sampai 18 dtk",
+    "ikon": "kaos",
+    "judul": "Isi",
+    "teks": "Proses, cara pakai, sebelum dan sesudah"
+   },
+   {
+    "hari": "18 sampai 26 dtk",
+    "ikon": "bintang",
+    "judul": "Bukti",
+    "teks": "Testimoni, foto ulasan, angka bersumber"
+   },
+   {
+    "hari": "26 sampai 30 dtk",
+    "ikon": "tautan",
+    "judul": "Ajakan"
+   }
+  ],
+  "alt": "Bilah waktu reel 30 detik: hook 0 sampai 3 detik, isi 3 sampai 18 detik, bukti 18 sampai 26 detik, dan ajakan 26 sampai 30 detik"
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": [
+   "orang",
+   "orang",
+   "hati",
+   "chat"
+  ],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/collab-instagram-hero-v2.webp",
+  "ganti": "collab-instagram-hero.webp",
+  "alt": "Ilustrasi dua sisi: dua kelompok orang di latar terang dan latar ungu dihubungkan panah putus-putus, dengan hati dan balon chat",
+  "og": "public/artikel/gambar/collab-instagram-og-v2.png",
+  "ogLama": "collab-instagram-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/collab-instagram-beda-v2.webp",
+  "ganti": "collab-instagram-beda.webp",
+  "judul": "Tag atau collab?",
+  "sub": "Siapa yang melihat postingan",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Tag",
+   "ikon": "tagar",
+   "ikon2": "orang",
+   "aksen": "blue",
+   "poin": [
+    "Tampil ke pengikut pembuat postingan",
+    "Akun yang ditandai diberi tahu"
+   ]
+  },
+  "kanan": {
+   "label": "Collab",
+   "ikon": "orang",
+   "ikon2": "hati",
+   "aksen": "violet",
+   "poin": [
+    "Tampil ke pengikut akun A dan akun B",
+    "Muncul di kedua profil"
+   ]
+  },
+  "alt": "Perbandingan tag dan collab: tag hanya tampil ke pengikut pembuat postingan dan memberi tahu akun yang ditandai, collab tampil ke pengikut akun A dan akun B serta muncul di kedua profil"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/collab-instagram-alur-v2.webp",
+  "ganti": "collab-instagram-alur.webp",
+  "judul": "Alur undangan collab",
+  "sub": "Langkah 1 sampai 4 di pembuat, 5 sampai 7 di kolaborator",
+  "latar": "pucat",
+  "langkah": [
+   {
+    "ikon": "orang",
+    "judul": "Tandai orang",
+    "teks": "Sisi pembuat"
+   },
+   {
+    "ikon": "surat",
+    "judul": "Undang kolaborator"
+   },
+   {
+    "ikon": "cari",
+    "judul": "Pilih akun"
+   },
+   {
+    "ikon": "centang",
+    "judul": "Selesai"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Buka Pesan",
+    "teks": "Sisi kolaborator"
+   },
+   {
+    "ikon": "mata",
+    "judul": "Tinjau"
+   },
+   {
+    "ikon": "balas",
+    "judul": "Terima"
+   }
+  ],
+  "alt": "Ilustrasi alur collab Instagram: sisi pembuat tandai orang, undang kolaborator, pilih akun, selesai; sisi kolaborator buka Pesan, tinjau, terima"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/collab-instagram-pemilik-v2.webp",
+  "ganti": "collab-instagram-pemilik.webp",
+  "judul": "Siapa memegang kendali",
+  "sub": "Maksimal 5 kolaborator per postingan",
+  "latar": "pucat",
+  "kiri": {
+   "label": "Kreator asli",
+   "ikon": "gembok",
+   "ikon2": "sorot",
+   "aksen": "teal",
+   "poin": [
+    "Bisa menghapus postingan",
+    "Mengatur privasi",
+    "Menghapus kolaborator"
+   ]
+  },
+  "kanan": {
+   "label": "Kolaborator",
+   "ikon": "orang",
+   "ikon2": "hati",
+   "aksen": "orange",
+   "poin": [
+    "Melihat suka dan komentar",
+    "Berhenti berbagi kapan saja"
+   ]
+  },
+  "alt": "Perbandingan hak kreator asli dan kolaborator: kreator asli bisa menghapus postingan, mengatur privasi, dan menghapus kolaborator; kolaborator bisa melihat suka dan komentar serta berhenti berbagi kapan saja; maksimal 5 kolaborator"
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/ide-konten-ramadan-fase-v2.webp",
+  "ganti": "ide-konten-ramadan-fase.webp",
+  "judul": "Empat fase konten Ramadan",
+  "sub": "Kebutuhan pelanggan berubah tiap fase",
+  "label": "Kalender Ramadan",
+  "lebarHari": 190,
+  "baris": [
+   {
+    "hari": "H-30 sampai H-1",
+    "ikon": "lampu",
+    "judul": "Persiapan",
+    "teks": "Teaser koleksi, daftar tunggu, jam operasional baru"
+   },
+   {
+    "hari": "Hari 1 sampai 10",
+    "ikon": "kopi",
+    "judul": "Awal puasa",
+    "teks": "Menu sahur cepat, tips produktif, jam buka toko"
+   },
+   {
+    "hari": "Hari 11 sampai 20",
+    "ikon": "bintang",
+    "judul": "Pertengahan",
+    "teks": "Edukasi produk, testimoni, penawaran paket"
+   },
+   {
+    "hari": "Hari 21 sampai takbiran",
+    "ikon": "tas",
+    "judul": "Menjelang Lebaran",
+    "teks": "Batas kirim, jadwal tutup, logistik"
+   }
+  ],
+  "alt": "Lembar empat fase konten Ramadan: persiapan H-30 sampai H-1 dengan teaser koleksi dan jam operasional, awal puasa hari 1 sampai 10 dengan menu sahur dan tips produktif, pertengahan hari 11 sampai 20 dengan edukasi produk dan testimoni, menjelang Lebaran hari 21 sampai takbiran dengan batas kirim dan jadwal tutup"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/ide-konten-ramadan-bisnis-v2.webp",
+  "ganti": "ide-konten-ramadan-bisnis.webp",
+  "judul": "Ide konten per jenis usaha",
+  "sub": "Awal puasa, pertengahan, menjelang Lebaran",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "kopi",
+    "judul": "Kuliner",
+    "teks": "Menu sahur 15 menit, paket bukber kantor, kue kering pesan antar"
+   },
+   {
+    "ikon": "kaos",
+    "judul": "Fashion",
+    "teks": "Padu padan baju kerja, koleksi baju Lebaran, batas kirim sebelum mudik"
+   },
+   {
+    "ikon": "gear",
+    "judul": "Jasa",
+    "teks": "Jadwal layanan baru, promo servis sebelum mudik, info libur dan buka lagi"
+   },
+   {
+    "ikon": "tas",
+    "judul": "Toko online",
+    "teks": "Bundling kebutuhan sahur, hampers dan kartu ucapan, hitung mundur ongkir"
+   }
+  ],
+  "alt": "Empat kartu ide konten Ramadan per jenis usaha di tiga fase: kuliner, fashion, jasa, dan toko online"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/ide-konten-ramadan-checklist-v2.webp",
+  "ganti": "ide-konten-ramadan-checklist.webp",
+  "judul": "Beres sebelum puasa",
+  "sub": "Enam persiapan sebulan sebelum Ramadan",
+  "latar": "grid",
+  "langkah": [
+   {
+    "ikon": "kalender",
+    "judul": "Kunci jadwal produksi"
+   },
+   {
+    "ikon": "hadiah",
+    "judul": "Siapkan stok dan paket"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Tulis 20 sampai 30 caption"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Rekam video sekaligus"
+   },
+   {
+    "ikon": "toa",
+    "judul": "Umumkan jam operasional"
+   },
+   {
+    "ikon": "jam",
+    "judul": "Tetapkan batas pesanan"
+   }
+  ],
+  "alt": "Ilustrasi enam persiapan konten sebelum Ramadan: kunci jadwal produksi, siapkan stok dan paket, tulis 20 sampai 30 caption, rekam video sekaligus, umumkan jam operasional, dan tetapkan batas pesanan"
+ }
+]

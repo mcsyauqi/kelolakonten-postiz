@@ -1,0 +1,144 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": [
+   "putar",
+   "ponsel",
+   "lampu",
+   "chat"
+  ],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/ide-konten-youtube-hero-v2.webp",
+  "ganti": "ide-konten-youtube-hero.webp",
+  "alt": "Ilustrasi layar video bertombol putar bersinar di latar biru gelap, dikelilingi ponsel, bola lampu ide, dan balon chat",
+  "og": "public/artikel/gambar/ide-konten-youtube-og-v2.png",
+  "ogLama": "ide-konten-youtube-og.png"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/ide-konten-youtube-format-v2.webp",
+  "ganti": "ide-konten-youtube-format.webp",
+  "judul": "Lima format YouTube",
+  "sub": "Berdasarkan Bantuan YouTube",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "putar",
+    "judul": "Video panjang",
+    "teks": "Untuk tutorial"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Shorts",
+    "teks": "Maksimal 3 menit, untuk tips cepat"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Postingan",
+    "teks": "Untuk polling dan pengumuman"
+   },
+   {
+    "ikon": "roket",
+    "judul": "Premiere",
+    "teks": "Untuk peluncuran"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Live",
+    "teks": "Untuk tanya jawab"
+   }
+  ],
+  "alt": "Lima kartu format YouTube: video panjang untuk tutorial, Shorts maksimal tiga menit untuk tips cepat, Postingan untuk polling dan pengumuman, Premiere untuk peluncuran, dan Live untuk tanya jawab"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/ide-konten-youtube-turunan-v2.webp",
+  "ganti": "ide-konten-youtube-turunan.webp",
+  "judul": "Satu video, enam turunan",
+  "sub": "Dari satu tutorial 12 menit dalam seminggu",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "ponsel",
+    "judul": "Shorts 1",
+    "teks": "Potongan 60 detik"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Shorts 2",
+    "teks": "Potongan 60 detik"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Shorts 3",
+    "teks": "Potongan 60 detik"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Postingan polling"
+   },
+   {
+    "ikon": "foto",
+    "judul": "Postingan gambar",
+    "teks": "Ringkasan langkah"
+   },
+   {
+    "ikon": "jam",
+    "judul": "Segmen video",
+    "teks": "Dengan stempel waktu"
+   }
+  ],
+  "alt": "Papan enam konten turunan dari satu video tutorial 12 menit: tiga Shorts potongan 60 detik, satu postingan polling, satu postingan gambar ringkasan langkah, dan segmen video dengan stempel waktu"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/ide-konten-youtube-jadwal-v2.webp",
+  "ganti": "ide-konten-youtube-jadwal.webp",
+  "judul": "Jadwal mingguan channel",
+  "sub": "Satu video panjang mengisi enam hari",
+  "label": "Minggu ini",
+  "tinggiHari": 72,
+  "baris": [
+   {
+    "hari": "Senin",
+    "ikon": "chat",
+    "judul": "Postingan polling"
+   },
+   {
+    "hari": "Selasa",
+    "ikon": "kamera",
+    "judul": "Rekam dan sunting"
+   },
+   {
+    "hari": "Rabu",
+    "ikon": "putar",
+    "judul": "Video panjang"
+   },
+   {
+    "hari": "Kamis",
+    "ikon": "ponsel",
+    "judul": "Shorts potongan pertama"
+   },
+   {
+    "hari": "Jumat",
+    "ikon": "foto",
+    "judul": "Postingan gambar ringkasan"
+   },
+   {
+    "hari": "Sabtu",
+    "ikon": "ponsel",
+    "judul": "Shorts potongan kedua"
+   },
+   {
+    "hari": "Minggu",
+    "ikon": "balas",
+    "judul": "Balas komentar, catat ide"
+   }
+  ],
+  "alt": "Lembar jadwal mingguan YouTube: Senin postingan polling, Selasa rekam dan sunting, Rabu video panjang, Kamis Shorts potongan pertama, Jumat postingan gambar ringkasan, Sabtu Shorts potongan kedua, Minggu balas komentar dan catat ide"
+ }
+]

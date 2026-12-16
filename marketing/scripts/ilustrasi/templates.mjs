@@ -99,7 +99,7 @@ function kalender(sp) {
   const rows = sp.baris.map((r, i) => {
     const ak = r.aksen || aksenKe(i, sp.mulai || 0);
     return `<div style="display:flex;align-items:center;gap:22px;padding:18px 26px;border-top:${i ? `2px dashed ${C.line}` : '0'}">
-      <div style="flex:0 0 ${sp.lebarHari || 150}px;height:${sp.tinggiHari || 92}px;border-radius:18px;background:${warna[ak]};color:${ak === 'yellow' || ak === 'soft' ? C.ink : '#fff'};border:3px solid ${C.ink};display:grid;place-items:center;text-align:center;font-weight:800;font-size:32px;line-height:1.05;padding:0 8px">${T(r.hari, '', '')}</div>
+      <div style="flex:0 0 ${sp.lebarHari || 150}px;min-height:${sp.tinggiHari || 92}px;padding:8px 8px;border-radius:18px;background:${warna[ak]};color:${ak === 'yellow' || ak === 'soft' ? C.ink : '#fff'};border:3px solid ${C.ink};display:grid;place-items:center;text-align:center;font-weight:800;font-size:32px;line-height:1.05;padding:0 8px">${T(r.hari, '', '')}</div>
       ${obj(r.ikon, 84, ak)}
       <div style="flex:1">${T(r.judul, '', 'font-weight:800;font-size:34px;line-height:1.15')}${r.teks ? T(r.teks, '', 'font-size:32px;line-height:1.28;margin-top:6px;opacity:.85') : ''}</div></div>`;
   }).join('');
