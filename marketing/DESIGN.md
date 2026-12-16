@@ -34,3 +34,13 @@ The header is 73px desktop and 69px mobile. Hero is 660px at 1440 and 556px at 3
 ## Motion
 
 Use short tile lift and arrow nudge transitions; no content should depend on scroll or animation. Disable transforms and animations for reduced motion.
+
+## Aplikasi (app.kelolakonten.com)
+
+Ditambahkan 2026-12-17 (E2E test): panduan ini sebelumnya hanya mencakup situs marketing, padahal aplikasi (fork Postiz) masih memakai sisa ungu upstream `#612BD3` di tombol utama, tab Agent, onboarding, dan grafik.
+
+- Aplikasi memakai tema gelap bawaan (terang tersedia lewat tombol tema). Warna aksi utama = Brand blue `#1E5BD8` (`--new-btn-primary` di `apps/frontend/src/app/colors.scss`); aksen sekunder `#3A74E8`. Jangan memakai ungu `#612BD3`/`#8b5cf6` lagi.
+- Hijau dipakai hanya untuk status berhasil, merah hanya untuk aksi yang menghapus atau error.
+- Font aplikasi mengikuti font bawaan Postiz (Plus Jakarta Sans); Figtree/Be Vietnam Pro khusus marketing.
+- Judul state kosong maksimal 32px (24px di HP); ilustrasi state kosong tidak boleh menampilkan platform yang tidak ditawarkan.
+- Kontrol ikon (tema, bahasa, notifikasi, hapus media) wajib berupa `<button>` dengan `aria-label`.
