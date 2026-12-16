@@ -28,12 +28,18 @@ export const LogoutComponent: FC<{ isIcon?: boolean }> = ({ isIcon }) => {
           method: 'POST',
         });
       }
-      window.location.href = '/';
+      // Back to sign-in, not the sign-up page that '/' redirects to.
+      window.location.href = '/auth/login';
     }
   }, []);
   return (
     <>
-      <div className="cursor-pointer" onClick={logout}>
+      <button
+        type="button"
+        className="cursor-pointer text-start"
+        onClick={logout}
+        aria-label={isIcon ? t('logout', 'Logout') : undefined}
+      >
         {isIcon ? (
           <svg
             width="24"
@@ -57,7 +63,7 @@ export const LogoutComponent: FC<{ isIcon?: boolean }> = ({ isIcon }) => {
             {t('logout', 'Logout')}
           </span>
         )}
-      </div>
+      </button>
     </>
   );
 };
