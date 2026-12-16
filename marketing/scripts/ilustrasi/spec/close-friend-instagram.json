@@ -1,0 +1,165 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": [
+   "orang",
+   "sorot",
+   "hati",
+   "gembok"
+  ],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/close-friend-instagram-hero-v2.webp",
+  "ganti": "close-friend-instagram-hero.webp",
+  "alt": "Ilustrasi dua sisi: kelompok orang di latar kotak-kotak terang dihubungkan panah putus-putus ke lencana bintang di latar hijau",
+  "og": "public/artikel/gambar/close-friend-instagram-og-v2.png",
+  "ogLama": "close-friend-instagram-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/close-friend-instagram-langkah-v2.webp",
+  "ganti": "close-friend-instagram-langkah.webp",
+  "judul": "Membuat daftar Teman Dekat",
+  "sub": "Enam langkah di aplikasi Instagram",
+  "latar": "grid",
+  "langkah": [
+   {
+    "ikon": "orang",
+    "judul": "Ketuk Profil",
+    "teks": "Di kanan bawah"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Ketuk Menu",
+    "teks": "Di kanan atas"
+   },
+   {
+    "ikon": "sorot",
+    "judul": "Ketuk Teman Dekat",
+    "teks": "Di bawah Siapa yang bisa melihat konten Anda"
+   },
+   {
+    "ikon": "cari",
+    "judul": "Ketuk Pilih",
+    "teks": "Di samping nama, atau pakai Cari"
+   },
+   {
+    "ikon": "silang",
+    "judul": "Hapus nama",
+    "teks": "Ketuk Selesai di samping nama"
+   },
+   {
+    "ikon": "centang",
+    "judul": "Simpan",
+    "teks": "Ketuk Selesai di bawah"
+   }
+  ],
+  "alt": "Ilustrasi enam langkah membuat daftar Teman Dekat: ketuk Profil di kanan bawah, ketuk Menu di kanan atas, ketuk Teman Dekat di bawah Siapa yang bisa melihat konten Anda, ketuk Pilih di samping nama atau pakai Cari, ketuk Selesai di samping nama untuk menghapus, lalu ketuk Selesai di bawah untuk menyimpan"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/close-friend-instagram-bagikan-v2.webp",
+  "ganti": "close-friend-instagram-bagikan.webp",
+  "judul": "Membagikan Story ke Teman Dekat",
+  "sub": "Bedanya dengan Story biasa hanya di tombol terakhir",
+  "latar": "pucat",
+  "kolom": 1,
+  "rowH": 200,
+  "langkah": [
+   {
+    "ikon": "kilau",
+    "judul": "Ketuk Buat",
+    "teks": "Atau usap ke kanan di Kabar"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Ketuk Cerita"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Rekam atau pilih dari galeri"
+   },
+   {
+    "ikon": "sorot",
+    "judul": "Ketuk Teman Dekat",
+    "teks": "Di bagian bawah. Hilang setelah 24 jam"
+   }
+  ],
+  "alt": "Ilustrasi empat langkah membagikan Story ke Teman Dekat: ketuk Buat atau usap ke kanan di Kabar, ketuk Cerita, rekam atau pilih dari galeri, lalu ketuk Teman Dekat di bagian bawah; Story hilang setelah 24 jam"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/close-friend-instagram-banding-v2.webp",
+  "ganti": "close-friend-instagram-banding.webp",
+  "judul": "Story biasa dan Teman Dekat",
+  "sub": "Dicek 16 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Story biasa",
+   "ikon": "mata",
+   "ikon2": "toa",
+   "aksen": "blue",
+   "poin": [
+    "Semua yang boleh melihat akun Anda",
+    "Lingkaran Story biasa",
+    "24 jam, kecuali masuk sorotan",
+    "Cocok untuk promo umum dan info toko"
+   ]
+  },
+  "kanan": {
+   "label": "Teman Dekat",
+   "ikon": "sorot",
+   "ikon2": "hati",
+   "aksen": "teal",
+   "poin": [
+    "Hanya orang di daftar",
+    "Label Teman dekat dan lingkaran hijau",
+    "24 jam",
+    "Cocok untuk pelanggan setia, reseller, tim, uji ide"
+   ]
+  },
+  "alt": "Perbandingan Story biasa dan Story Teman Dekat: penonton semua yang boleh melihat akun dibanding hanya orang di daftar, lingkaran biasa dibanding label Teman dekat dan lingkaran hijau, masa tayang 24 jam, cocok untuk promo umum dibanding pelanggan setia, reseller, tim, dan uji ide"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/close-friend-instagram-bisnis-v2.webp",
+  "ganti": "close-friend-instagram-bisnis.webp",
+  "judul": "Teman Dekat untuk bisnis",
+  "sub": "Enam pola pemakaian",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "sorot",
+    "judul": "Pelanggan VIP",
+    "teks": "Info stok terbatas lebih dulu"
+   },
+   {
+    "ikon": "hadiah",
+    "judul": "Bocoran pre-order"
+   },
+   {
+    "ikon": "lampu",
+    "judul": "Uji ide konten",
+    "teks": "Ke kelompok kecil"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Tim dan reseller",
+    "teks": "Koordinasi"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Komunitas",
+    "teks": "Anggota kelas atau peserta event"
+   },
+   {
+    "ikon": "hati",
+    "judul": "Terima kasih",
+    "teks": "Ucapan untuk pelanggan"
+   }
+  ],
+  "alt": "Papan enam cara bisnis memakai Teman Dekat: pelanggan VIP mendapat info stok terbatas lebih dulu, bocoran pre-order, uji ide konten ke kelompok kecil, koordinasi tim dan reseller, komunitas anggota kelas atau peserta event, dan ucapan terima kasih untuk pelanggan"
+ }
+]

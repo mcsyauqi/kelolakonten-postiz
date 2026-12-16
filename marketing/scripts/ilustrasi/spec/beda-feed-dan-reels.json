@@ -1,0 +1,132 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": [
+   "putar",
+   "foto",
+   "hati",
+   "musik"
+  ],
+  "aksen": "orange",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/beda-feed-dan-reels-hero-v2.webp",
+  "ganti": "beda-feed-dan-reels-hero.webp",
+  "alt": "Ilustrasi layar video dengan tombol putar di tengah lingkaran jingga, dikelilingi bingkai foto, hati, dan not musik di atas latar biru muda berpola titik",
+  "og": "public/artikel/gambar/beda-feed-dan-reels-og-v2.png",
+  "ogLama": "beda-feed-dan-reels-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/beda-feed-dan-reels-perbandingan-v2.webp",
+  "ganti": "beda-feed-dan-reels-perbandingan.webp",
+  "judul": "Feed dan Reels",
+  "sub": "Menurut Pusat Bantuan Instagram (dicek 14 Des 2026)",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Feed",
+   "ikon": "foto",
+   "ikon2": "bintang",
+   "aksen": "blue",
+   "poin": [
+    "Satu foto, atau hingga 20 foto dan video",
+    "Rasio 1,91:1 sampai 3:4",
+    "Tampil di kabar pengikut dan grid profil"
+   ]
+  },
+  "kanan": {
+   "label": "Reels",
+   "ikon": "putar",
+   "ikon2": "musik",
+   "aksen": "violet",
+   "poin": [
+    "Video dengan audio, efek, dan teks",
+    "Total klip hingga 20 menit",
+    "Rasio 9:16 layar penuh",
+    "Tab Reels, dan grid profil bila ditambahkan"
+   ]
+  },
+  "alt": "Perbandingan feed dan Reels: feed berisi satu foto atau hingga 20 foto dan video, rasio 1,91:1 sampai 3:4, tampil di kabar dan grid; Reels berisi video dengan audio, efek, dan teks, total klip hingga 20 menit, rasio 9:16, tampil di tab Reels dan grid bila ditambahkan"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/beda-feed-dan-reels-kapan-v2.webp",
+  "ganti": "beda-feed-dan-reels-kapan.webp",
+  "judul": "Kapan feed, kapan Reels",
+  "sub": "Panduan cepat. Ini praktik Kelola Konten",
+  "latar": "pucat",
+  "kiri": {
+   "label": "Feed atau carousel",
+   "ikon": "daftar",
+   "ikon2": "foto",
+   "aksen": "teal",
+   "poin": [
+    "Tips langkah demi langkah",
+    "Katalog",
+    "Daftar harga",
+    "Testimoni tertulis"
+   ]
+  },
+  "kanan": {
+   "label": "Reels",
+   "ikon": "kamera",
+   "ikon2": "kilau",
+   "aksen": "orange",
+   "poin": [
+    "Produk sedang dipakai",
+    "Sebelum dan sesudah",
+    "Wajah pemilik dan tim",
+    "Menjangkau orang baru"
+   ]
+  },
+  "alt": "Dua panel bergambar: pilih feed atau carousel untuk tips langkah demi langkah, katalog, daftar harga, dan testimoni tertulis; pilih Reels untuk produk dipakai, sebelum dan sesudah, wajah pemilik dan tim, dan menjangkau orang baru"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/beda-feed-dan-reels-mingguan-v2.webp",
+  "ganti": "beda-feed-dan-reels-mingguan.webp",
+  "judul": "Contoh campuran mingguan",
+  "sub": "Dua postingan feed, tiga reel, dan Story di hari lain",
+  "label": "Minggu ini",
+  "tinggiHari": 72,
+  "baris": [
+   {
+    "hari": "Senin",
+    "ikon": "daftar",
+    "judul": "Carousel tips"
+   },
+   {
+    "hari": "Selasa",
+    "ikon": "putar",
+    "judul": "Reel produk"
+   },
+   {
+    "hari": "Rabu",
+    "ikon": "ponsel",
+    "judul": "Story saja"
+   },
+   {
+    "hari": "Kamis",
+    "ikon": "kamera",
+    "judul": "Reel proses"
+   },
+   {
+    "hari": "Jumat",
+    "ikon": "bintang",
+    "judul": "Testimoni"
+   },
+   {
+    "hari": "Sabtu",
+    "ikon": "musik",
+    "judul": "Reel santai"
+   },
+   {
+    "hari": "Minggu",
+    "ikon": "kopi",
+    "judul": "Libur"
+   }
+  ],
+  "alt": "Lembar rencana tujuh hari: Senin carousel tips, Selasa reel produk, Rabu Story saja, Kamis reel proses, Jumat testimoni, Sabtu reel santai, Minggu libur"
+ }
+]

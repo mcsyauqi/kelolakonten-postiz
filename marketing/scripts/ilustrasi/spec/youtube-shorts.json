@@ -1,0 +1,180 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": [
+   "putar",
+   "jam",
+   "grafik",
+   "centang"
+  ],
+  "aksen": "orange",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/youtube-shorts-hero-v2.webp",
+  "ganti": "youtube-shorts-hero.webp",
+  "alt": "Ilustrasi layar video bertombol putar bersinar di latar biru gelap, dikelilingi jam, grafik naik, dan tanda centang",
+  "og": "public/artikel/gambar/youtube-shorts-og-v2.png",
+  "ogLama": "youtube-shorts-og.png"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/youtube-shorts-aturan-v2.webp",
+  "ganti": "youtube-shorts-aturan.webp",
+  "judul": "Aturan teknis Shorts",
+  "sub": "Menurut Bantuan YouTube (dicek 16 Des 2026)",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "jam",
+    "judul": "Durasi",
+    "teks": "Hingga 3 menit"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Rasio",
+    "teks": "Persegi atau vertikal"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Resolusi",
+    "teks": "Maksimum 1080p dari kamera Shorts"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Judul",
+    "teks": "Maksimal 100 karakter"
+   },
+   {
+    "ikon": "musik",
+    "judul": "Musik dari YouTube",
+    "teks": "Hingga 90 detik, tergantung lagu"
+   },
+   {
+    "ikon": "gembok",
+    "judul": "Content ID",
+    "teks": "Di atas 1 menit dengan klaim aktif diblokir global"
+   }
+  ],
+  "alt": "Papan enam aturan teknis YouTube Shorts: durasi hingga 3 menit, rasio persegi atau vertikal, resolusi maksimum 1080p dari kamera Shorts, judul maksimal 100 karakter, musik dari YouTube hingga 90 detik tergantung lagu, dan Shorts di atas 1 menit dengan klaim Content ID diblokir global"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/youtube-shorts-langkah-v2.webp",
+  "ganti": "youtube-shorts-langkah.webp",
+  "judul": "Membuat Shorts di aplikasi YouTube",
+  "sub": "Tujuh langkah dari login sampai upload",
+  "latar": "pucat",
+  "langkah": [
+   {
+    "ikon": "orang",
+    "judul": "Login"
+   },
+   {
+    "ikon": "kilau",
+    "judul": "Ketuk Buat",
+    "teks": "Lalu Video Shorts"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Rekam",
+    "teks": "Tahan atau ketuk, hingga 3 menit"
+   },
+   {
+    "ikon": "musik",
+    "judul": "Musik, filter, efek",
+    "teks": "Lalu Selesai"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Teks dan voiceover",
+    "teks": "Lalu Berikutnya"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Judul dan privasi",
+    "teks": "Judul maks 100 karakter, atur audiens"
+   },
+   {
+    "ikon": "roket",
+    "judul": "Upload",
+    "teks": "Atau Simpan draf"
+   }
+  ],
+  "alt": "Ilustrasi tujuh langkah membuat Shorts di aplikasi YouTube: login, ketuk Buat lalu Video Shorts, rekam hingga 3 menit, tambah musik filter efek lalu Selesai, tambah teks dan voiceover lalu Berikutnya, isi judul maksimal 100 karakter privasi dan audiens, lalu upload atau simpan draf"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/youtube-shorts-ide-v2.webp",
+  "ganti": "youtube-shorts-ide.webp",
+  "judul": "Enam format Shorts untuk UMKM",
+  "sub": "Cukup direkam dengan HP oleh satu orang",
+  "latar": "pucat",
+  "kartu": [
+   {
+    "ikon": "kilau",
+    "judul": "Sebelum dan sesudah"
+   },
+   {
+    "ikon": "kaos",
+    "judul": "Cara pakai"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Jawab pertanyaan pelanggan"
+   },
+   {
+    "ikon": "kamera",
+    "judul": "Di balik layar"
+   },
+   {
+    "ikon": "putar",
+    "judul": "Potongan video panjang"
+   },
+   {
+    "ikon": "lampu",
+    "judul": "Mitos vs fakta"
+   }
+  ],
+  "alt": "Papan enam format Shorts untuk UMKM: sebelum dan sesudah, cara pakai, jawab pertanyaan pelanggan, di balik layar, potongan video panjang, dan mitos vs fakta"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/youtube-shorts-alur-v2.webp",
+  "ganti": "youtube-shorts-alur.webp",
+  "judul": "Alur Shorts mingguan",
+  "sub": "Satu sesi rekam untuk beberapa Shorts",
+  "label": "Minggu ini",
+  "baris": [
+   {
+    "hari": "Senin",
+    "ikon": "lampu",
+    "judul": "Pilih 3 sampai 5 ide",
+    "teks": "Tulis hook"
+   },
+   {
+    "hari": "Selasa",
+    "ikon": "kamera",
+    "judul": "Rekam semua",
+    "teks": "Dalam satu sesi"
+   },
+   {
+    "hari": "Rabu",
+    "ikon": "pensil",
+    "judul": "Edit",
+    "teks": "Cek musik aman hak cipta"
+   },
+   {
+    "hari": "Kamis",
+    "ikon": "jam",
+    "judul": "Upload dan jadwalkan",
+    "teks": "Lewat YouTube Studio"
+   },
+   {
+    "hari": "Jumat",
+    "ikon": "grafik",
+    "judul": "Baca analytics"
+   }
+  ],
+  "alt": "Lembar rencana Shorts mingguan: Senin pilih 3 sampai 5 ide dan tulis hook, Selasa rekam semua dalam satu sesi, Rabu edit dan cek musik aman hak cipta, Kamis upload dan jadwalkan lewat YouTube Studio, Jumat baca analytics"
+ }
+]

@@ -35,7 +35,7 @@ body{background:#fff;font-family:Figtree,sans-serif;color:${C.ink};-webkit-font-
 const merek = '<span class="merek"><i><b></b><b></b><b></b><b></b></i>kelolakonten.com</span>';
 const kaki = (kredit) => `<div class="kaki">${kredit ? `<span class="kredit" data-teks>${esc(kredit)}</span>` : '<span></span>'}${merek}</div>`;
 const kepala = (sp) => `<div class="kepala">${T(sp.judul, 'h')}${sp.sub ? T(sp.sub, 'sub') : ''}</div>`;
-const tinggiKepala = (sp) => (sp.sub ? 210 : 150) + (String(sp.judul).length > 32 ? 64 : 0);
+const tinggiKepala = (sp) => (sp.sub ? 210 : 150) + (String(sp.judul).length > 30 ? 64 : 0);
 
 // ---------- langkah: jalur langkah bergambar ----------
 function langkah(sp) {

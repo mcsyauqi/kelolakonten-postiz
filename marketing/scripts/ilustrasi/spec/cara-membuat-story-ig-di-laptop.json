@@ -1,0 +1,126 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": [
+   "laptop",
+   "ponsel",
+   "jam",
+   "kalender"
+  ],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-membuat-story-ig-di-laptop-hero-v2.webp",
+  "ganti": "cara-membuat-story-ig-di-laptop-hero.webp",
+  "alt": "Ilustrasi meja kerja di atas latar biru: laptop besar di tengah, ponsel, jam, dan kalender di sekelilingnya",
+  "og": "public/artikel/gambar/cara-membuat-story-ig-di-laptop-og-v2.png",
+  "ogLama": "cara-membuat-story-ig-di-laptop-og.png"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-story-ig-di-laptop-jalur-v2.webp",
+  "ganti": "cara-membuat-story-ig-di-laptop-jalur.webp",
+  "judul": "Tiga jalur membuat Story dari laptop",
+  "sub": "Pilih sesuai akses akun dan kebutuhan jadwal",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "laptop",
+    "judul": "Meta Business Suite",
+    "teks": "Langsung dari browser di laptop"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Desain di laptop",
+    "teks": "Lalu unggah dari HP"
+   },
+   {
+    "ikon": "kalender",
+    "judul": "Tools penjadwal",
+    "teks": "Pihak ketiga, cek dulu dukungannya"
+   }
+  ],
+  "alt": "Tiga kartu bergambar jalur membuat Story dari laptop: Meta Business Suite di browser, desain di laptop lalu unggah dari HP, dan tools penjadwal pihak ketiga yang perlu dicek dukungannya"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cara-membuat-story-ig-di-laptop-langkah-v2.webp",
+  "ganti": "cara-membuat-story-ig-di-laptop-langkah.webp",
+  "judul": "Story lewat Meta Business Suite",
+  "sub": "Tujuh langkah yang bisa disimpan untuk tim",
+  "latar": "grid",
+  "langkah": [
+   {
+    "ikon": "laptop",
+    "judul": "Buka Meta Business Suite"
+   },
+   {
+    "ikon": "kilau",
+    "judul": "Klik Buat cerita"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Pilih Posting ke",
+    "teks": "Instagram atau Halaman"
+   },
+   {
+    "ikon": "foto",
+    "judul": "Tambahkan media",
+    "teks": "Hingga 10 foto atau video"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Edit"
+   },
+   {
+    "ikon": "tautan",
+    "judul": "Tambahkan tautan",
+    "teks": "Opsional"
+   },
+   {
+    "ikon": "jam",
+    "judul": "Bagikan sekarang",
+    "teks": "Atau Jadwalkan"
+   }
+  ],
+  "alt": "Ilustrasi tujuh langkah membuat Story lewat Meta Business Suite: buka Meta Business Suite, klik Buat cerita, pilih Posting ke Instagram atau Halaman, tambahkan hingga 10 foto atau video, edit, opsional tambahkan tautan, lalu bagikan sekarang atau jadwalkan"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/cara-membuat-story-ig-di-laptop-banding-v2.webp",
+  "ganti": "cara-membuat-story-ig-di-laptop-banding.webp",
+  "judul": "Laptop atau aplikasi?",
+  "sub": "Dicek 14 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Meta Business Suite",
+   "ikon": "laptop",
+   "ikon2": "jam",
+   "aksen": "blue",
+   "poin": [
+    "Browser di komputer",
+    "Hingga 10 foto atau video per unggahan",
+    "Bisa dijadwalkan",
+    "Butuh kontrol penuh atau izin konten",
+    "Cocok untuk promo terencana dan tim"
+   ]
+  },
+  "kanan": {
+   "label": "Aplikasi Instagram",
+   "ikon": "ponsel",
+   "ikon2": "chat",
+   "aksen": "orange",
+   "poin": [
+    "Android, Lite, iPhone, iPad",
+    "Rekam langsung atau dari galeri",
+    "Ketuk Cerita Anda untuk membagikan",
+    "Cukup masuk ke akun",
+    "Cocok untuk momen spontan, polling, tanya jawab"
+   ]
+  },
+  "alt": "Perbandingan membuat Story lewat Meta Business Suite dan aplikasi Instagram: browser komputer versus Android, Lite, iPhone, iPad; hingga 10 media versus rekam langsung atau galeri; bisa dijadwalkan versus ketuk Cerita Anda; butuh kontrol penuh atau izin konten versus cukup masuk akun; cocok untuk promo terencana atau momen spontan"
+ }
+]
