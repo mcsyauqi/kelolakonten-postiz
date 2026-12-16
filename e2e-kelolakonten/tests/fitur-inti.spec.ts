@@ -24,7 +24,9 @@ test('tanda tangan: buat, ubah, hapus', async ({ page }) => {
   await openSettingsTab(page, 'Tanda Tangan');
   await page.getByRole('button', { name: 'Tambah tanda tangan' }).click();
   await expect(page.getByText('Tambah tanda tangan').nth(1)).toBeVisible();
-  const editor = page.getByPlaceholder('Tulis tanda tangan Anda...');
+  // CopilotTextarea: contenteditable, placeholder dirender sebagai teks.
+  await expect(page.getByText('Tulis tanda tangan Anda...')).toBeVisible();
+  const editor = page.locator('[contenteditable="true"]').last();
   await editor.click();
   await editor.pressSequentially(isi);
   await page.getByRole('button', { name: 'Simpan' }).click();
