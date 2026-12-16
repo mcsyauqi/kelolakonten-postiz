@@ -16,7 +16,6 @@
       "toko",
       "grafik"
     ],
-    "ganti": "cara-menambah-link-di-story-ig-hero.webp",
     "og": "public/artikel/gambar/cara-menambah-link-di-story-ig-og-v2.png",
     "ogLama": "cara-menambah-link-di-story-ig-og.png",
     "alt": "Ponsel miring menampilkan tangkapan layar resmi Instagram: Story foto makanan dengan stiker tautan bertuliskan LITTLELEMON.COM, dikelilingi ikon tautan, toko, dan grafik di atas latar biru Kelola Konten",
@@ -24,7 +23,7 @@
   },
   {
     "template": "tangkapan",
-    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-alur-v2.webp",
+    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-alur-v3.webp",
     "judul": "Memasang stiker tautan di Story",
     "sub": "Diberi tanda di tangkapan layar resmi Instagram",
     "kredit": "Tangkapan layar: Instagram, about.instagram.com (27 Okt 2021)",
@@ -87,7 +86,7 @@
         "teks": "Ketuk untuk ganti warna, lalu bagikan"
       }
     ],
-    "ganti": "cara-menambah-link-di-story-ig-alur.webp",
+    "ganti": "cara-menambah-link-di-story-ig-alur-v2.webp",
     "alt": "Tiga tangkapan layar resmi Instagram yang diberi lingkaran kuning: ikon stiker di bilah atas Story, stiker LINK di daftar stiker, dan stiker tautan LITTLELEMON.COM yang sudah diletakkan di Story",
     "keterangan": "Langkah memasang stiker tautan, ditandai di tangkapan layar resmi Instagram. Sumber: <a href=\"https://about.instagram.com/blog/announcements/expanding-sharing-links-in-stories-to-everyone\" rel=\"nofollow noopener\" target=\"_blank\">about.instagram.com</a> (27 Oktober 2021)."
   },
@@ -123,7 +122,6 @@
         "Kosongkan sekitar 14% atas dan 20% bawah dari teks dan logo"
       ]
     },
-    "ganti": "cara-menambah-link-di-story-ig-iklan.webp",
     "alt": "Ilustrasi perbandingan: Story organik memakai stiker Tautan untuk semua akun kecuali akun baru dan akun yang berulang kali melanggar; Story iklan tidak memakai stiker tautan, memakai tombol ajakan bawaan di bawah, dan mengosongkan sekitar 14 persen atas dan 20 persen bawah"
   },
   {
@@ -164,7 +162,6 @@
         "ikon": "kalender"
       }
     ],
-    "ganti": "cara-menambah-link-di-story-ig-utm.webp",
     "alt": "Bilah alamat peramban berisi tokoanda.com/promo dengan utm_source=instagram, utm_medium=story, dan utm_campaign=promo_desember yang diberi warna berbeda, beserta kartu penjelasan tiap parameter"
   },
   {
@@ -203,7 +200,6 @@
         "aksen": "teal"
       }
     ],
-    "ganti": "cara-menambah-link-di-story-ig-rangkaian.webp",
     "alt": "Empat bingkai ponsel berisi rangkaian Story jualan: hook Kaos cepat melar, produk dipakai seharian, bukti ulasan pembeli, dan ajakan Cek ukuran di sini dengan stiker tautan"
   }
 ]

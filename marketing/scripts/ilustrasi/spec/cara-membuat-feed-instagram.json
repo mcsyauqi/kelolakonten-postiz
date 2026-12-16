@@ -1,0 +1,134 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": [
+   "ponsel",
+   "foto",
+   "pensil",
+   "kilau"
+  ],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-membuat-feed-instagram-hero-v2.webp",
+  "ganti": "cara-membuat-feed-instagram-hero.webp",
+  "alt": "Ilustrasi ponsel besar di tengah lingkaran ungu, dikelilingi bingkai foto, pensil, dan kilau di atas latar biru muda berpola titik",
+  "og": "public/artikel/gambar/cara-membuat-feed-instagram-og-v2.png",
+  "ogLama": "cara-membuat-feed-instagram-og.png"
+ },
+ {
+  "template": "ukuran",
+  "out": "public/artikel/gambar/cara-membuat-feed-instagram-rasio-v2.webp",
+  "ganti": "cara-membuat-feed-instagram-rasio.webp",
+  "judul": "Empat bentuk foto feed",
+  "sub": "Dalam rentang yang didukung Instagram",
+  "latar": "grid",
+  "kolom": 2,
+  "tinggiMaks": 300,
+  "item": [
+   {
+    "nama": "Lanskap",
+    "rasio": "1,91:1",
+    "px": "1080 x 566",
+    "w": 1080,
+    "h": 566
+   },
+   {
+    "nama": "Persegi",
+    "rasio": "1:1",
+    "px": "1080 x 1080",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "nama": "Potret",
+    "rasio": "4:5",
+    "px": "1080 x 1350",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "nama": "Potret tinggi",
+    "rasio": "3:4",
+    "px": "1080 x 1440",
+    "w": 1080,
+    "h": 1440
+   }
+  ],
+  "alt": "Empat bingkai foto sesuai rasio: lanskap 1,91:1 ukuran 1080 x 566, persegi 1:1 ukuran 1080 x 1080, potret 4:5 ukuran 1080 x 1350, dan potret tinggi 3:4 ukuran 1080 x 1440"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cara-membuat-feed-instagram-langkah-v2.webp",
+  "ganti": "cara-membuat-feed-instagram-langkah.webp",
+  "judul": "Menyusun feed bisnis",
+  "sub": "Dari strategi sampai jadwal",
+  "latar": "pucat",
+  "langkah": [
+   {
+    "ikon": "target",
+    "judul": "Tujuan profil"
+   },
+   {
+    "ikon": "map",
+    "judul": "Pilar konten"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Palet dan font"
+   },
+   {
+    "ikon": "dokumen",
+    "judul": "Template"
+   },
+   {
+    "ikon": "foto",
+    "judul": "Pola grid"
+   },
+   {
+    "ikon": "kalender",
+    "judul": "Rencana 9 postingan"
+   },
+   {
+    "ikon": "sorot",
+    "judul": "Sematkan 3 postingan"
+   },
+   {
+    "ikon": "jam",
+    "judul": "Jadwal tetap"
+   }
+  ],
+  "alt": "Ilustrasi delapan langkah membuat feed dengan objek: tujuan profil, pilar konten, palet dan font, template, pola grid, rencana 9 postingan, sematkan 3 postingan, dan jadwal tetap"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-feed-instagram-pola-v2.webp",
+  "ganti": "cara-membuat-feed-instagram-pola.webp",
+  "judul": "Empat pola grid",
+  "sub": "Paling mudah dijaga oleh tim kecil",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "foto",
+    "judul": "Selang-seling",
+    "teks": "Foto dan teks bergantian"
+   },
+   {
+    "ikon": "map",
+    "judul": "Baris tema",
+    "teks": "Satu warna per baris"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Kolom",
+    "teks": "Satu jenis konten per kolom"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Palet tetap",
+    "teks": "Warna bebas, tetap konsisten"
+   }
+  ],
+  "alt": "Papan empat pola grid feed: selang-seling foto dan teks, baris tema dengan satu warna per baris, kolom dengan satu jenis konten per kolom, dan palet tetap dengan warna bebas namun konsisten"
+ }
+]

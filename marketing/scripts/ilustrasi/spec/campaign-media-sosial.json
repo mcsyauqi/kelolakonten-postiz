@@ -1,0 +1,135 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": [
+   "kalender",
+   "grafik",
+   "toa",
+   "target"
+  ],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/campaign-media-sosial-hero-v2.webp",
+  "ganti": "campaign-media-sosial-hero.webp",
+  "alt": "Ilustrasi meja kerja di atas latar biru: kalender konten besar di tengah, toa, grafik naik, dan papan target di sekelilingnya",
+  "og": "public/artikel/gambar/campaign-media-sosial-og-v2.png",
+  "ogLama": "campaign-media-sosial-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/campaign-media-sosial-langkah-v2.webp",
+  "ganti": "campaign-media-sosial-langkah.webp",
+  "judul": "Tujuh langkah merencanakan campaign",
+  "sub": "Brief siap sebelum produksi konten",
+  "latar": "grid",
+  "langkah": [
+   {
+    "ikon": "target",
+    "judul": "Tujuan",
+    "teks": "Satu angka yang dikejar"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Audiens",
+    "teks": "Siapa yang ingin dijangkau"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Pesan utama",
+    "teks": "Satu kalimat inti"
+   },
+   {
+    "ikon": "ponsel",
+    "judul": "Kanal dan format"
+   },
+   {
+    "ikon": "kalender",
+    "judul": "Jadwal",
+    "teks": "Mulai dan selesai"
+   },
+   {
+    "ikon": "koin",
+    "judul": "Anggaran"
+   },
+   {
+    "ikon": "grafik",
+    "judul": "Ukur",
+    "teks": "Brief siap, baru produksi"
+   }
+  ],
+  "alt": "Ilustrasi tujuh langkah merencanakan campaign dengan objek: target untuk tujuan, orang untuk audiens, balon chat untuk pesan utama, ponsel untuk kanal dan format, kalender untuk jadwal, koin untuk anggaran, dan grafik untuk ukur, lalu brief siap sebelum produksi"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/campaign-media-sosial-fase-v2.webp",
+  "ganti": "campaign-media-sosial-fase.webp",
+  "judul": "Campaign empat minggu",
+  "sub": "Contoh praktik Kelola Konten, bukan aturan platform",
+  "label": "Rencana campaign",
+  "lebarHari": 170,
+  "baris": [
+   {
+    "ikon": "kilau",
+    "judul": "Pemanasan",
+    "teks": "Teaser dan tanya jawab",
+    "hari": "Minggu 1"
+   },
+   {
+    "ikon": "roket",
+    "judul": "Puncak",
+    "teks": "Peluncuran, reel bukti, dan iklan",
+    "hari": "Minggu 2"
+   },
+   {
+    "ikon": "roket",
+    "judul": "Puncak",
+    "teks": "Lanjutan peluncuran dan iklan",
+    "hari": "Minggu 3"
+   },
+   {
+    "ikon": "hadiah",
+    "judul": "Penutup",
+    "teks": "Pengingat batas waktu, terima kasih, evaluasi",
+    "hari": "Minggu 4"
+   }
+  ],
+  "alt": "Lembar rencana campaign empat minggu: minggu 1 pemanasan berisi teaser dan tanya jawab, minggu 2 dan 3 puncak berisi peluncuran, reel bukti, dan iklan, minggu 4 penutup berisi pengingat batas waktu, terima kasih, dan evaluasi"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/campaign-media-sosial-kpi-v2.webp",
+  "ganti": "campaign-media-sosial-kpi.webp",
+  "judul": "Satu campaign, satu KPI utama",
+  "sub": "Tujuan, angka utama, dan tempat melihatnya",
+  "latar": "pucat",
+  "kartu": [
+   {
+    "ikon": "mata",
+    "judul": "Dikenal",
+    "teks": "Jangkauan, dilihat di Insight"
+   },
+   {
+    "ikon": "tautan",
+    "judul": "Dikunjungi",
+    "teks": "Klik tautan, di Insight dan Google Analytics"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Diajak bicara",
+    "teks": "DM dan komentar, di kotak masuk"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Prospek",
+    "teks": "Formulir terisi"
+   },
+   {
+    "ikon": "tas",
+    "judul": "Penjualan",
+    "teks": "Pesanan di kasir, marketplace, atau situs"
+   }
+  ],
+  "alt": "Papan lima kartu tujuan campaign dan KPI utamanya: dikenal diukur dari jangkauan di Insight, dikunjungi dari klik tautan di Insight dan Google Analytics, diajak bicara dari DM dan komentar di kotak masuk, prospek dari formulir terisi, penjualan dari pesanan di kasir, marketplace, atau situs"
+ }
+]

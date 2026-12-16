@@ -17,9 +17,11 @@ const ukuran = (p) => execFileSync('python', ['-c', 'import sys;from PIL import 
 const escAttr = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 for (const sp of JSON.parse(fs.readFileSync(specPath, 'utf8'))) {
+  if (sp.og && sp.ogLama && html.includes(`/artikel/gambar/${sp.ogLama}`)) { html = html.split(`/artikel/gambar/${sp.ogLama}`).join('/' + sp.og.replace(/^public\//, '')); console.log('og', sp.ogLama, '->', sp.og); }
   if (!sp.ganti) continue;
   const baru = '/' + sp.out.replace(/^public\//, '');
   const lama = `/artikel/gambar/${sp.ganti}`;
+  if (!html.includes(lama) && html.includes(baru)) { console.log('sudah terpasang', baru); continue; }
   if (!html.includes(lama)) { console.error('TIDAK DITEMUKAN di artikel:', lama); process.exitCode = 1; continue; }
   const [w, h] = ukuran(path.join(root, sp.out));
   // tag img yang memuat gambar lama
@@ -34,7 +36,6 @@ for (const sp of JSON.parse(fs.readFileSync(specPath, 'utf8'))) {
   }
   // sisa rujukan (JSON-LD image, dll.) ke berkas lama
   html = html.split(`https://kelolakonten.com${lama}`).join(`https://kelolakonten.com${baru}`).split(lama).join(baru);
-  if (sp.og && sp.ogLama) html = html.split(`/artikel/gambar/${sp.ogLama}`).join('/' + sp.og.replace(/^public\//, ''));
   console.log('pasang', sp.ganti, '->', baru, `${w}x${h}`);
 }
 fs.writeFileSync(fArt, html);

@@ -5,7 +5,7 @@
 // Spec = array objek { "template": "...", "out": "public/artikel/gambar/<slug>-<nama>-v2.webp", ...data }.
 // Template: hero (5 gaya bergiliran) | langkah | banding | papan | kalender | tangkapan | tautan | storyboard.
 // Font = berkas font situs (public/fonts), bukan font sistem. Gagal (exit 1) kalau font tidak termuat,
-// teks bertumpuk, teks meluber, atau ada teks di bawah 25px pada kanvas 1080 (tidak terbaca di layar 390px).
+// teks bertumpuk, teks meluber, atau ada teks isi di bawah 32px (kredit di kaki 25px) pada kanvas 1080 (tidak terbaca di layar 390px).
 // Playwright tidak dipasang di repo (jangan tambah paket): dicari dari env PLAYWRIGHT_FROM, default workspace Creativism.
 // WebP dibuat lewat Python Pillow (python -c ...), karena sharp juga tidak dipasang.
 import fs from 'node:fs';
@@ -67,7 +67,7 @@ ${baseCss}</style></head><body><div id="kanvas" style="width:${width}px;height:$
         if (a.left < b.right - 2 && b.left < a.right - 2 && a.top < b.bottom - 2 && b.top < a.bottom - 2) tindih.push(els[i][0].textContent.slice(0, 24) + ' / ' + els[j][0].textContent.slice(0, 24));
       }
       const luber = els.filter(([e, r]) => r.right > k.right + 1 || r.left < k.left - 1 || r.bottom > k.bottom + 1 || e.scrollWidth > e.clientWidth + 2).map(([e]) => e.textContent.trim().slice(0, 40));
-      const kecil = els.filter(([e]) => parseFloat(getComputedStyle(e).fontSize) < 25).map(([e]) => e.textContent.trim().slice(0, 30));
+      const kecil = els.filter(([e]) => parseFloat(getComputedStyle(e).fontSize) < (e.closest('.kaki') ? 25 : 32)).map(([e]) => e.textContent.trim().slice(0, 30));
       return { tindih, luber, kecil };
     });
     for (const [k, v] of Object.entries(cek)) if (v.length) { console.error(`TEKS ${k.toUpperCase()}:`, spec.out, v); gagal++; }

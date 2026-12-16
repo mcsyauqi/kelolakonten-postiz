@@ -1,0 +1,120 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": [
+   "orang",
+   "toko",
+   "kilau",
+   "grafik"
+  ],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-membuat-linkedin-perusahaan-hero-v2.webp",
+  "ganti": "cara-membuat-linkedin-perusahaan-hero.webp",
+  "alt": "Ilustrasi dua sisi: ikon orang di latar kotak-kotak terang dihubungkan panah putus-putus ke gedung toko di latar biru",
+  "og": "public/artikel/gambar/cara-membuat-linkedin-perusahaan-og-v2.png",
+  "ogLama": "cara-membuat-linkedin-perusahaan-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/cara-membuat-linkedin-perusahaan-beda-v2.webp",
+  "ganti": "cara-membuat-linkedin-perusahaan-beda.webp",
+  "judul": "Profil pribadi dan Halaman",
+  "sub": "Peran keduanya di LinkedIn berbeda",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Profil pribadi",
+   "ikon": "orang",
+   "ikon2": "chat",
+   "aksen": "blue",
+   "poin": [
+    "Mewakili satu orang",
+    "Dikelola pemilik akun",
+    "Membangun koneksi",
+    "Analitik profil",
+    "Lowongan kerja dibagikan"
+   ]
+  },
+  "kanan": {
+   "label": "Halaman",
+   "ikon": "toko",
+   "ikon2": "grafik",
+   "aksen": "teal",
+   "poin": [
+    "Mewakili bisnis",
+    "Dikelola beberapa admin",
+    "Mengumpulkan pengikut",
+    "Tab Analitik",
+    "Lowongan diposting atas nama perusahaan"
+   ]
+  },
+  "alt": "Perbandingan profil pribadi dan Halaman perusahaan LinkedIn: satu orang atau bisnis, dikelola pemilik akun atau beberapa admin, koneksi atau pengikut, analitik profil atau tab Analitik, lowongan kerja dibagikan atau diposting atas nama perusahaan"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-linkedin-perusahaan-jenis-v2.webp",
+  "ganti": "cara-membuat-linkedin-perusahaan-jenis.webp",
+  "judul": "Tiga jenis Halaman LinkedIn",
+  "sub": "Pilihan di langkah ketiga pembuatan",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "toko",
+    "judul": "Perusahaan",
+    "teks": "Untuk bisnis dan organisasi"
+   },
+   {
+    "ikon": "sorot",
+    "judul": "Showcase",
+    "teks": "Untuk satu merek atau unit"
+   },
+   {
+    "ikon": "lampu",
+    "judul": "Lembaga pendidikan",
+    "teks": "Untuk sekolah dan kampus"
+   }
+  ],
+  "alt": "Tiga kartu jenis Halaman LinkedIn: Perusahaan untuk bisnis dan organisasi, Showcase untuk satu merek atau unit, dan Lembaga pendidikan untuk sekolah dan kampus"
+ },
+ {
+  "template": "ukuran",
+  "out": "public/artikel/gambar/cara-membuat-linkedin-perusahaan-ukuran-v2.webp",
+  "ganti": "cara-membuat-linkedin-perusahaan-ukuran.webp",
+  "judul": "Ukuran gambar Halaman",
+  "sub": "Menurut Pusat Bantuan LinkedIn",
+  "latar": "grid",
+  "kolom": 1,
+  "tinggiMaks": 260,
+  "item": [
+   {
+    "nama": "Logo, minimum 268 x 268",
+    "rasio": "Logo",
+    "px": "400 x 400 piksel",
+    "w": 400,
+    "h": 400,
+    "ikon": "toko"
+   },
+   {
+    "nama": "Detail penting di tengah",
+    "rasio": "Sampul",
+    "px": "1512 x 256 piksel",
+    "w": 1512,
+    "h": 256,
+    "ikon": "foto"
+   },
+   {
+    "nama": "Rasio 1,91:1",
+    "rasio": "Posting bertautan",
+    "px": "1200 x 627 piksel",
+    "w": 1200,
+    "h": 627,
+    "ikon": "tautan"
+   }
+  ],
+  "alt": "Bingkai ukuran gambar Halaman LinkedIn: logo 400 x 400 piksel dengan minimum 268 x 268, sampul 1512 x 256 piksel dengan detail penting di tengah, dan gambar posting bertautan 1200 x 627 piksel rasio 1,91:1"
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": [
+   "toko",
+   "orang",
+   "centang",
+   "chat"
+  ],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-membuat-facebook-page-hero-v2.webp",
+  "ganti": "cara-membuat-facebook-page-hero.webp",
+  "alt": "Ilustrasi toko besar bersinar di latar biru gelap, dikelilingi ikon orang, tanda centang, dan balon chat",
+  "og": "public/artikel/gambar/cara-membuat-facebook-page-og-v2.png",
+  "ogLama": "cara-membuat-facebook-page-og.png"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-facebook-page-beda-v2.webp",
+  "ganti": "cara-membuat-facebook-page-beda.webp",
+  "judul": "Halaman, mode pro, dan Grup",
+  "sub": "Tiga fitur Facebook dengan fungsi berbeda",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "toko",
+    "judul": "Halaman (fanpage)",
+    "teks": "Untuk bisnis, merek, organisasi, dan tokoh publik. Bisa dikelola bersama"
+   },
+   {
+    "ikon": "gear",
+    "judul": "Mode pro",
+    "teks": "Pengaturan tools kreator di profil pribadi"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Grup",
+    "teks": "Diskusi orang dengan minat yang sama"
+   }
+  ],
+  "alt": "Tiga kartu bergambar: Halaman atau fanpage untuk bisnis, merek, organisasi, dan tokoh publik yang bisa dikelola bersama; mode pro sebagai pengaturan tools kreator di profil pribadi; Grup untuk diskusi minat yang sama"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-facebook-page-kelengkapan-v2.webp",
+  "ganti": "cara-membuat-facebook-page-kelengkapan.webp",
+  "judul": "Enam kelengkapan Halaman",
+  "sub": "Dicek sebelum Halaman diumumkan",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "dokumen",
+    "judul": "Nama dan kategori"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Bio singkat"
+   },
+   {
+    "ikon": "lokasi",
+    "judul": "Kontak, lokasi, jam"
+   },
+   {
+    "ikon": "foto",
+    "judul": "Foto profil dan sampul 851 x 315"
+   },
+   {
+    "ikon": "tautan",
+    "judul": "Tombol tindakan"
+   },
+   {
+    "ikon": "gembok",
+    "judul": "Akses tim: dua pemegang kontrol penuh"
+   }
+  ],
+  "alt": "Papan enam kelengkapan Halaman bisnis: nama dan kategori, bio singkat, kontak lokasi dan jam, foto profil dan sampul 851 x 315, tombol tindakan, dan akses tim dengan dua pemegang kontrol penuh"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-facebook-page-akses-jenis-v2.webp",
+  "ganti": "cara-membuat-facebook-page-akses-jenis.webp",
+  "judul": "Jenis akses Halaman",
+  "sub": "Kolom \"cocok untuk\" adalah saran Kelola Konten",
+  "latar": "pucat",
+  "kolom": 1,
+  "miring": false,
+  "kartu": [
+   {
+    "ikon": "gembok",
+    "judul": "Kontrol penuh",
+    "teks": "Akses Facebook. Cocok untuk pemilik"
+   },
+   {
+    "ikon": "gear",
+    "judul": "Kontrol parsial",
+    "teks": "Akses Facebook. Cocok untuk admin harian"
+   },
+   {
+    "ikon": "map",
+    "judul": "Akses tugas",
+    "teks": "Lewat Meta Business Suite atau Pengelola Iklan. Cocok untuk agensi"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Manajer Komunitas",
+    "teks": "Moderasi obrolan siaran langsung"
+   }
+  ],
+  "alt": "Empat kartu jenis akses Halaman Facebook: kontrol penuh untuk pemilik, kontrol parsial untuk admin harian, akses tugas lewat Meta Business Suite atau Pengelola Iklan untuk agensi, dan Manajer Komunitas untuk moderasi obrolan siaran langsung"
+ }
+]
