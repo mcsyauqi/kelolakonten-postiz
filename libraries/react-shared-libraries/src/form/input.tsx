@@ -6,6 +6,7 @@ import {
   InputHTMLAttributes,
   ReactNode,
   useEffect,
+  useId,
   useMemo,
   useState,
 } from 'react';
@@ -40,6 +41,10 @@ export const localizeFormError = (
     return t('validation_url', 'Enter a valid URL');
   if (msg === 'Invalid user name or password')
     return t('invalid_email_or_password', 'Incorrect email or password');
+  if (msg === 'Email already exists')
+    return t('email_already_registered', 'This email is already registered. Sign in instead.');
+  if (msg === 'Registration is disabled')
+    return t('registration_disabled', 'Registration is currently closed');
   if (msg === 'Passwords do not match')
     return t('validation_passwords_do_not_match', 'Passwords do not match');
   return msg;
@@ -74,6 +79,8 @@ export const Input: FC<
   const form = useFormContext();
   const isPassword = rest.type === 'password';
   const [revealed, setRevealed] = useState(false);
+  const generatedId = useId();
+  const inputId = rest.id || generatedId;
   const err = useMemo(() => {
     if (error) return error;
     if (!form || !form.formState.errors[props?.name!]) return;
@@ -88,13 +95,13 @@ export const Input: FC<
   return (
     <div className="flex flex-col gap-[6px]">
       {!!label && (
-        <div className={`text-[14px]`}>
+        <label htmlFor={inputId} className="text-[14px]">
           <TranslatedLabel
             label={label}
             translationKey={translationKey}
             translationParams={translationParams}
           />
-        </div>
+        </label>
       )}
       <div
         className={clsx(
@@ -110,6 +117,8 @@ export const Input: FC<
             isPassword && 'pe-[4px]'
           )}
           {...(disableForm ? {} : form.register(props.name))}
+          id={inputId}
+          aria-invalid={err ? true : undefined}
           {...rest}
           {...(isPassword ? { type: revealed ? 'text' : 'password' } : {})}
         />

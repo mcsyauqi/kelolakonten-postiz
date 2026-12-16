@@ -1148,5 +1148,9 @@
   "date_metrics": "Format waktu",
   "date_metric_ampm": "12 jam (AM/PM)",
   "date_metric_24h": "24 jam",
-  "day_view_empty": "Belum ada slot posting. Hubungkan channel untuk melihat jadwal hariannya di sini, atau pindah ke tampilan Minggu."
+  "day_view_empty": "Belum ada slot posting. Hubungkan channel untuk melihat jadwal hariannya di sini, atau pindah ke tampilan Minggu.",
+  "email_already_registered": "Email ini sudah terdaftar. Silakan masuk.",
+  "registration_disabled": "Pendaftaran sedang ditutup",
+  "switch_to_light_mode": "Ganti ke mode terang",
+  "switch_to_dark_mode": "Ganti ke mode gelap"
 }

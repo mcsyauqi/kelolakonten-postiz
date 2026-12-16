@@ -1148,5 +1148,9 @@
   "date_metrics": "Date Metrics",
   "date_metric_ampm": "AM:PM",
   "date_metric_24h": "24 hours",
-  "day_view_empty": "No posting slots yet. Connect a channel to see its daily schedule here, or switch to the Week view."
+  "day_view_empty": "No posting slots yet. Connect a channel to see its daily schedule here, or switch to the Week view.",
+  "email_already_registered": "This email is already registered. Sign in instead.",
+  "registration_disabled": "Registration is currently closed",
+  "switch_to_light_mode": "Switch to light mode",
+  "switch_to_dark_mode": "Switch to dark mode"
 }

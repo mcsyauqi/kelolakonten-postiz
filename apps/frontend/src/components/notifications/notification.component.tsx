@@ -103,6 +103,7 @@ export const NotificationOpenComponent = () => {
   );
 };
 const NotificationComponent = () => {
+  const t = useT();
   const fetch = useFetch();
   const [show, setShow] = useState(false);
   const loadNotifications = useCallback(async () => {
@@ -124,7 +125,13 @@ const NotificationComponent = () => {
   const ref = useClickAway<HTMLDivElement>(() => setShow(false));
   return (
     <div className="relative cursor-pointer select-none" ref={ref}>
-      <div onClick={changeShow}>
+      <button
+        type="button"
+        onClick={changeShow}
+        aria-label={t('notifications', 'Notifications')}
+        aria-expanded={show}
+        className="flex"
+      >
         <svg
           xmlns="http://www.w3.org/2000/svg"
           width="24"
@@ -151,7 +158,7 @@ const NotificationComponent = () => {
             />
           )}
         </svg>
-      </div>
+      </button>
       {show && <NotificationOpenComponent />}
     </div>
   );
