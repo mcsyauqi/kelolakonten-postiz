@@ -14,6 +14,37 @@ import { useFormContext, useWatch } from 'react-hook-form';
 import { TranslatedLabel } from '../translation/translated-label';
 import { useT } from '../translation/get.transation.service.client';
 
+// ponytail: class-validator and a few backend errors arrive in English; map the common
+// shapes here so every form that uses <Input> shows them in the user's language.
+export const localizeFormError = (
+  msg: string | undefined,
+  t: ReturnType<typeof useT>
+) => {
+  if (!msg || typeof msg !== 'string') return msg;
+  let m: RegExpMatchArray | null;
+  if (/ must be an email$/.test(msg))
+    return t('validation_email', 'Enter a valid email address');
+  if ((m = msg.match(/ must be longer than or equal to (\d+) characters?$/)))
+    return t('validation_min_length', 'Must be at least {{n}} characters', {
+      n: m[1],
+    });
+  if ((m = msg.match(/ must be shorter than or equal to (\d+) characters?$/)))
+    return t('validation_max_length', 'Must be at most {{n}} characters', {
+      n: m[1],
+    });
+  if (/ should not be empty$| must be a string$/.test(msg))
+    return t('validation_required', 'This field is required');
+  if (/ must be one of the following values/.test(msg))
+    return t('validation_choose_option', 'Choose one of the options');
+  if (/ must be a URL address$/.test(msg))
+    return t('validation_url', 'Enter a valid URL');
+  if (msg === 'Invalid user name or password')
+    return t('invalid_email_or_password', 'Incorrect email or password');
+  if (msg === 'Passwords do not match')
+    return t('validation_passwords_do_not_match', 'Passwords do not match');
+  return msg;
+};
+
 export const Input: FC<
   DetailedHTMLProps<InputHTMLAttributes<HTMLInputElement>, HTMLInputElement> & {
     removeError?: boolean;
@@ -113,7 +144,9 @@ export const Input: FC<
         )}
       </div>
       {!removeError && (
-        <div className="text-red-400 text-[12px]">{err || <>&nbsp;</>}</div>
+        <div className="text-red-400 text-[12px]" role={err ? 'alert' : undefined}>
+          {localizeFormError(err, t) || <>&nbsp;</>}
+        </div>
       )}
     </div>
   );

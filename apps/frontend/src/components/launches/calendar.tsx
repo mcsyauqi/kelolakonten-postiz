@@ -263,6 +263,7 @@ const usePostActions = (onMutate?: () => void) => {
 
 export const DayView = () => {
   const calendar = useCalendar();
+  const t = useT();
   const { integrations, posts, startDate } = calendar;
 
   // Set dayjs locale based on current language
@@ -308,6 +309,15 @@ export const DayView = () => {
   return (
     <div className="flex flex-col gap-[10px] flex-1 relative">
       <div className="absolute start-0 top-0 w-full h-full flex flex-col overflow-auto scrollbar scrollbar-thumb-fifth scrollbar-track-newBgColor">
+        {!options.length && (
+          // Day view only lists the posting slots of connected channels; say so instead of a blank page.
+          <div className="m-auto max-w-[360px] text-center text-[14px] text-newTextColor/[0.6] px-[20px]">
+            {t(
+              'day_view_empty',
+              'No posting slots yet. Connect a channel to see its daily schedule here, or switch to the Week view.'
+            )}
+          </div>
+        )}
         {options.map((option) => (
           <Fragment key={option[0].time}>
             <div className="text-center text-[14px] min-h-[21px] shrink-0">
@@ -857,7 +867,7 @@ export const CalendarColumn: FC<{
       <div
         className={clsx(
           'relative flex flex-col flex-1 text-white rounded-[8px] min-h-[70px]',
-          canDrop && 'border border-[#612BD3]'
+          canDrop && 'border border-[#1E5BD8]'
         )}
       >
         <div

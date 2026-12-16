@@ -20,6 +20,7 @@ export const SignaturesComponent: FC<{
   const fetch = useFetch();
   const modal = useModals();
   const toaster = useToaster();
+  const t = useT();
   const load = useCallback(async () => {
     return (await fetch('/signatures')).json();
   }, []);
@@ -27,12 +28,14 @@ export const SignaturesComponent: FC<{
   const addSignature = useCallback(
     (data?: any) => () => {
       modal.openModal({
-        title: data ? 'Edit Signature' : 'Add Signature',
+        title: data
+          ? t('edit_signature', 'Edit Signature')
+          : t('add_signature', 'Add Signature'),
         withCloseButton: true,
         children: <AddOrRemoveSignature data={data} reload={mutate} />,
       });
     },
-    [mutate]
+    [mutate, t]
   );
 
   const deleteSignature = useCallback(
@@ -56,7 +59,6 @@ export const SignaturesComponent: FC<{
     []
   );
 
-  const t = useT();
 
   return (
     <div className="flex flex-col">
@@ -93,7 +95,7 @@ export const SignaturesComponent: FC<{
                   </div>
                   <div className="flex flex-col justify-center relative me-[20px]">
                     <div className="text-center w-full absolute start-0 line-clamp-1 top-[50%] -translate-y-[50%]">
-                      {p.autoAdd ? 'Yes' : 'No'}
+                      {p.autoAdd ? t('yes', 'Yes') : t('no', 'No')}
                     </div>
                   </div>
                   {!!appendSignature && (
@@ -144,6 +146,7 @@ const AddOrRemoveSignature: FC<{
 }> = (props) => {
   const { data, reload } = props;
   const toast = useToaster();
+  const t = useT();
   const fetch = useFetch();
   const form = useForm({
     resolver: yupResolver(details),
@@ -163,8 +166,8 @@ const AddOrRemoveSignature: FC<{
       });
       toast.show(
         data?.id
-          ? 'Signature updated successfully'
-          : 'Signature added successfully',
+          ? t('signature_updated_successfully', 'Signature updated successfully')
+          : t('signature_added_successfully', 'Signature added successfully'),
         'success'
       );
       modal.closeCurrent();
@@ -173,7 +176,6 @@ const AddOrRemoveSignature: FC<{
     [data, modal]
   );
 
-  const t = useT();
 
   return (
     <FormProvider {...form}>
@@ -204,13 +206,13 @@ const AddOrRemoveSignature: FC<{
             <CopilotTextarea
               disableBranding={true}
               className={clsx(
-                '!min-h-40 !max-h-80 p-2 overflow-x-hidden scrollbar scrollbar-thumb-[#612AD5] bg-bigStrip outline-none'
+                '!min-h-40 !max-h-80 p-2 overflow-x-hidden scrollbar scrollbar-thumb-[#1E5BD8] bg-bigStrip outline-none'
               )}
               value={text}
               onChange={(e) => {
                 form.setValue('content', e.target.value);
               }}
-              placeholder="Write your signature..."
+              placeholder={t('write_your_signature', 'Write your signature...')}
               autosuggestionsConfig={{
                 textareaPurpose: `Assist me in writing social media signature`,
                 chatApiConfigs: {},

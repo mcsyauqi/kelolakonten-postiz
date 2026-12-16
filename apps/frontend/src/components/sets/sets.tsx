@@ -41,7 +41,7 @@ const SaveSetModal: FC<{
           value={name}
           disableForm={true}
           onChange={(e) => setName(e.target.value)}
-          placeholder="Enter a name for this set"
+          placeholder={t('enter_a_name_for_this_set', 'Enter a name for this set')}
           autoFocus
         />
       </div>
@@ -62,6 +62,7 @@ export const Sets: FC = () => {
   const user = useUser();
   const modal = useModals();
   const toaster = useToaster();
+  const t = useT();
 
   const load = useCallback(async (path: string) => {
     return (await (await fetch(path)).json()).integrations;
@@ -92,6 +93,17 @@ export const Sets: FC = () => {
 
   const addSet = useCallback(
     (params?: { id?: string; name?: string; content?: string }) => () => {
+      // The post editor renders nothing without a channel, leaving an empty blurred screen.
+      if (!integrations?.length) {
+        toaster.show(
+          t(
+            'sets_need_channel',
+            'Connect a channel first, then you can save a set of posts.'
+          ),
+          'warning'
+        );
+        return;
+      }
       modal.openModal({
         id: 'add-edit-modal',
         closeOnClickOutside: false,
@@ -111,7 +123,7 @@ export const Sets: FC = () => {
             {...(params?.id ? { set: JSON.parse(params.content) } : {})}
             addEditSets={(data) => {
               modal.openModal({
-                title: 'Save as Set',
+                title: t('save_as_set', 'Save as Set'),
                 children: (
                   <SaveSetModal
                     initialValue={params?.name || ''}
@@ -128,9 +140,9 @@ export const Sets: FC = () => {
                         });
                         modal.closeAll();
                         mutate();
-                        toaster.show('Set saved successfully', 'success');
+                        toaster.show(t('set_saved_successfully', 'Set saved successfully'), 'success');
                       } catch (error) {
-                        toaster.show('Failed to save set', 'warning');
+                        toaster.show(t('failed_to_save_set', 'Failed to save set'), 'warning');
                       }
                     }}
                     onCancel={() => modal.closeAll()}
@@ -147,29 +159,38 @@ export const Sets: FC = () => {
         title: ``,
       });
     },
-    [integrations]
+    [integrations, t]
   );
 
   const deleteSet = useCallback(
     (data: any) => async () => {
-      if (await deleteDialog(`Are you sure you want to delete ${data.name}?`)) {
+      if (
+        await deleteDialog(
+          t('are_you_sure_you_want_to_delete', 'Are you sure you want to delete {{name}}?', {
+            name: data.name,
+          })
+        )
+      ) {
         await fetch(`/sets/${data.id}`, {
           method: 'DELETE',
         });
         mutate();
-        toaster.show('Set deleted successfully', 'success');
+        toaster.show(t('set_deleted_successfully', 'Set deleted successfully'), 'success');
       }
     },
     []
   );
 
-  const t = useT();
-
   return (
     <div className="flex flex-col">
-      <h3 className="text-[20px]">Sets ({data?.length || 0})</h3>
+      <h3 className="text-[20px]">
+        {t('sets', 'Sets')} ({data?.length || 0})
+      </h3>
       <div className="text-customColor18 mt-[4px]">
-        Manage your content sets for easy reuse across posts.
+        {t(
+          'sets_description',
+          'Manage your content sets for easy reuse across posts.'
+        )}
       </div>
       <div className="my-[16px] mt-[16px] bg-sixth border-fifth items-center border rounded-[4px] p-[24px] flex gap-[24px]">
         <div className="flex flex-col w-full">
@@ -202,7 +223,7 @@ export const Sets: FC = () => {
               onClick={addSet()}
               className={clsx((data?.length || 0) > 0 && 'my-[16px]')}
             >
-              Add a set
+              {t('add_a_set', 'Add a set')}
             </Button>
           </div>
         </div>

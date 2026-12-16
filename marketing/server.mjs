@@ -41,7 +41,7 @@ const attempts = new Map();
 const roles = new Set(['UMKM', 'Agensi', 'Kreator']);
 
 function headers(status, type, cache = 'no-store') {
-  return { 'Content-Type': type, 'Cache-Control': cache, 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()' };
+  return { 'Content-Type': type, 'Cache-Control': cache, 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'strict-origin-when-cross-origin', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()', 'Strict-Transport-Security': 'max-age=31536000' };
 }
 function send(res, status, type, body, cache) { res.writeHead(status, headers(status, type, cache)); res.end(body); }
 function readBody(req) { return new Promise((resolveBody, reject) => { let raw = ''; req.on('data', chunk => { raw += chunk; if (raw.length > 20000) reject(new Error('too_large')); }); req.on('end', () => resolveBody(raw)); req.on('error', reject); }); }

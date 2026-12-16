@@ -98,7 +98,7 @@ export const Plugs = () => {
         <div>
           <img src="/peoplemarketplace.svg" />
         </div>
-        <div className="text-[48px]">
+        <div className="text-[24px] md:text-[32px] font-[600] text-center max-w-[720px] text-balance">
           {t(
             'there_are_not_plugs_matching_your_channels',
             'There are not plugs matching your channels'

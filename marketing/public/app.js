@@ -80,7 +80,7 @@ document.querySelectorAll('[data-engagement-form]').forEach((form) => form.addEv
   if (!result) return;
   result.replaceChildren();
   const strong = document.createElement('strong');
-  strong.textContent = `${rate}%`;
+  strong.textContent = `${Number(rate).toLocaleString('id-ID', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}%`;
   const text = document.createElement('span');
   text.textContent = `Interaksi dibagi ${hasReach ? 'reach' : 'pengikut'} x 100. Bandingkan hanya dengan penyebut, komponen interaksi, dan periode yang sama.`;
   result.append(strong, document.createElement('br'), text);

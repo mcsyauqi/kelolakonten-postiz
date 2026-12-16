@@ -52,6 +52,10 @@ export class CopilotController {
       process.env.OPENAI_API_KEY === ''
     ) {
       Logger.warn('OpenAI API key not set, chat functionality will not work');
+      // Answer right away: an unanswered @Res() request hangs until the proxy returns 504.
+      res
+        .status(503)
+        .json({ message: 'Fitur AI belum diaktifkan di server ini.' });
       return;
     }
 
@@ -79,6 +83,10 @@ export class CopilotController {
       process.env.OPENAI_API_KEY === ''
     ) {
       Logger.warn('OpenAI API key not set, chat functionality will not work');
+      // Answer right away: an unanswered @Res() request hangs until the proxy returns 504.
+      res
+        .status(503)
+        .json({ message: 'Fitur AI belum diaktifkan di server ini.' });
       return;
     }
     const mastra = await this._mastraService.mastra();
