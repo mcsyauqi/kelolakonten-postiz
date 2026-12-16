@@ -499,7 +499,9 @@ const OnboardingStep2: FC<{ onBack: () => void; onNext: () => void }> = ({
         </div>
         <div className="flex flex-col gap-[8px]">
           <div className="text-[12px] text-customColor18 font-[500]">
-            {hint}
+            {t(`mcp_hint_${String(agent).replace(/\W/g, '_')}`, {
+              defaultValue: hint,
+            })}
             {auth === 'oauth' &&
               ` ${t(
                 'oauth_sign_in_hint',
