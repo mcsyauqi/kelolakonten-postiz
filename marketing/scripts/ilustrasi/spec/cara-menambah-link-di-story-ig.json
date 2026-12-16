@@ -1,0 +1,209 @@
+[
+  {
+    "template": "hero",
+    "gaya": "asli",
+    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-hero-v2.webp",
+    "src": "scripts/ilustrasi/sumber/ig-stiker-tautan-resmi.png",
+    "lebarSumber": 1080,
+    "crop": [
+      757,
+      82,
+      230,
+      470
+    ],
+    "objek": [
+      "tautan",
+      "toko",
+      "grafik"
+    ],
+    "ganti": "cara-menambah-link-di-story-ig-hero.webp",
+    "og": "public/artikel/gambar/cara-menambah-link-di-story-ig-og-v2.png",
+    "ogLama": "cara-menambah-link-di-story-ig-og.png",
+    "alt": "Ponsel miring menampilkan tangkapan layar resmi Instagram: Story foto makanan dengan stiker tautan bertuliskan LITTLELEMON.COM, dikelilingi ikon tautan, toko, dan grafik di atas latar biru Kelola Konten",
+    "keterangan": "Stiker tautan mengantar penonton Story langsung ke halaman yang Anda pilih. Tangkapan layar di ponsel: Instagram, <a href=\"https://about.instagram.com/blog/announcements/expanding-sharing-links-in-stories-to-everyone\" rel=\"nofollow noopener\" target=\"_blank\">about.instagram.com</a>."
+  },
+  {
+    "template": "tangkapan",
+    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-alur-v2.webp",
+    "judul": "Memasang stiker tautan di Story",
+    "sub": "Diberi tanda di tangkapan layar resmi Instagram",
+    "kredit": "Tangkapan layar: Instagram, about.instagram.com (27 Okt 2021)",
+    "panel": [
+      {
+        "src": "scripts/ilustrasi/sumber/ig-stiker-tautan-resmi.png",
+        "lebarSumber": 1080,
+        "crop": [
+          80,
+          40,
+          266,
+          530
+        ],
+        "penanda": [
+          {
+            "x": 251,
+            "y": 104,
+            "r": 26
+          }
+        ],
+        "judul": "Ketuk ikon stiker",
+        "teks": "Di bilah atas, setelah foto atau video siap"
+      },
+      {
+        "src": "scripts/ilustrasi/sumber/ig-stiker-tautan-resmi.png",
+        "lebarSumber": 1080,
+        "crop": [
+          408,
+          40,
+          266,
+          530
+        ],
+        "penanda": [
+          {
+            "x": 538,
+            "y": 336,
+            "r": 42
+          }
+        ],
+        "judul": "Pilih Tautan",
+        "teks": "Tempel URL, lalu ketuk Selesai"
+      },
+      {
+        "src": "scripts/ilustrasi/sumber/ig-stiker-tautan-resmi.png",
+        "lebarSumber": 1080,
+        "crop": [
+          738,
+          40,
+          266,
+          530
+        ],
+        "penanda": [
+          {
+            "x": 866,
+            "y": 180,
+            "r": 78
+          }
+        ],
+        "judul": "Letakkan stiker",
+        "teks": "Ketuk untuk ganti warna, lalu bagikan"
+      }
+    ],
+    "ganti": "cara-menambah-link-di-story-ig-alur.webp",
+    "alt": "Tiga tangkapan layar resmi Instagram yang diberi lingkaran kuning: ikon stiker di bilah atas Story, stiker LINK di daftar stiker, dan stiker tautan LITTLELEMON.COM yang sudah diletakkan di Story",
+    "keterangan": "Langkah memasang stiker tautan, ditandai di tangkapan layar resmi Instagram. Sumber: <a href=\"https://about.instagram.com/blog/announcements/expanding-sharing-links-in-stories-to-everyone\" rel=\"nofollow noopener\" target=\"_blank\">about.instagram.com</a> (27 Oktober 2021)."
+  },
+  {
+    "template": "banding",
+    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-iklan-v2.webp",
+    "latar": "grid",
+    "judul": "Story biasa dan Story iklan",
+    "sub": "Cara memasang tautannya berbeda",
+    "tengah": "VS",
+    "kiri": {
+      "label": "Story organik",
+      "ikon": "stiker",
+      "ikon2": "hati",
+      "aksen": "blue",
+      "poin": [
+        "Pakai stiker Tautan",
+        "Bisa dipakai semua akun, kecuali akun baru dan akun yang berulang kali melanggar",
+        "Taruh di tengah layar"
+      ]
+    },
+    "kanan": {
+      "label": "Story iklan",
+      "ikon": "toa",
+      "ikon2": "koin",
+      "aksen": "orange",
+      "poin": [
+        [
+          "silang",
+          "Tidak memakai stiker tautan"
+        ],
+        "Tombol ajakan bawaan di bagian bawah",
+        "Kosongkan sekitar 14% atas dan 20% bawah dari teks dan logo"
+      ]
+    },
+    "ganti": "cara-menambah-link-di-story-ig-iklan.webp",
+    "alt": "Ilustrasi perbandingan: Story organik memakai stiker Tautan untuk semua akun kecuali akun baru dan akun yang berulang kali melanggar; Story iklan tidak memakai stiker tautan, memakai tombol ajakan bawaan di bawah, dan mengosongkan sekitar 14 persen atas dan 20 persen bawah"
+  },
+  {
+    "template": "tautan",
+    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-utm-v2.webp",
+    "latar": "pucat",
+    "judul": "Klik dari Story jadi terukur",
+    "sub": "Tiga parameter UTM yang paling sering dipakai",
+    "segmen": [
+      {
+        "teks": "tokoanda.com/promo?"
+      },
+      {
+        "teks": "utm_source=instagram",
+        "aksen": "blue",
+        "label": "utm_source",
+        "ket": "Asal pengunjung, misalnya instagram",
+        "ikon": "globe"
+      },
+      {
+        "teks": "&"
+      },
+      {
+        "teks": "utm_medium=story",
+        "aksen": "teal",
+        "label": "utm_medium",
+        "ket": "Jenis kanal, misalnya story, agar terpisah dari klik bio",
+        "ikon": "ponsel"
+      },
+      {
+        "teks": "&"
+      },
+      {
+        "teks": "utm_campaign=promo_desember",
+        "aksen": "orange",
+        "label": "utm_campaign",
+        "ket": "Nama promo, misalnya promo_desember",
+        "ikon": "kalender"
+      }
+    ],
+    "ganti": "cara-menambah-link-di-story-ig-utm.webp",
+    "alt": "Bilah alamat peramban berisi tokoanda.com/promo dengan utm_source=instagram, utm_medium=story, dan utm_campaign=promo_desember yang diberi warna berbeda, beserta kartu penjelasan tiap parameter"
+  },
+  {
+    "template": "storyboard",
+    "out": "public/artikel/gambar/cara-menambah-link-di-story-ig-rangkaian-v2.webp",
+    "latar": "grid",
+    "judul": "Rangkaian Story jualan",
+    "sub": "Stiker tautan di frame terakhir. Ini praktik Kelola Konten, bukan aturan Instagram",
+    "frame": [
+      {
+        "ikon": "kaos",
+        "layar": "Kaos cepat melar?",
+        "label": "Hook",
+        "teks": "Masalah yang dikenali pembeli",
+        "aksen": "orange"
+      },
+      {
+        "ikon": "foto",
+        "layar": "Dipakai seharian",
+        "label": "Produk",
+        "teks": "Produk sedang dipakai",
+        "aksen": "blue"
+      },
+      {
+        "ikon": "bintang",
+        "layar": "Kata pembeli",
+        "label": "Bukti",
+        "teks": "Ulasan pelanggan, dengan izin",
+        "aksen": "yellow"
+      },
+      {
+        "ikon": "stiker",
+        "layar": "Cek ukuran di sini",
+        "label": "Ajakan",
+        "teks": "Satu kalimat di atas stiker",
+        "aksen": "teal"
+      }
+    ],
+    "ganti": "cara-menambah-link-di-story-ig-rangkaian.webp",
+    "alt": "Empat bingkai ponsel berisi rangkaian Story jualan: hook Kaos cepat melar, produk dipakai seharian, bukti ulasan pembeli, dan ajakan Cek ukuran di sini dengan stiker tautan"
+  }
+]

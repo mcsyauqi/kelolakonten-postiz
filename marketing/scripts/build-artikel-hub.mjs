@@ -72,6 +72,8 @@ for (const f of fs.readdirSync(dirArtikel)) {
   const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || slug;
   const desc = (html.match(/<meta\s+name="description"\s+content="([^"]*)"/i) || [])[1] || '';
   let gambar = m.gambar;
+  // 2026-12-16: gambar kartu = gambar hero yang benar-benar dipakai artikel (nama berkas hero bisa berversi, mis. -hero-v2.webp)
+  if (!gambar) gambar = (html.match(/<figure class="kk-fig kk-hero-fig"><img src="([^"]+)"/) || [])[1];
   if (!gambar && fs.existsSync(path.join(dirArtikel, 'gambar', `${slug}-hero.webp`))) gambar = `/artikel/gambar/${slug}-hero.webp`;
   if (!gambar) gambar = ((html.match(/property="og:image"\s+content="([^"]*)"/) || [])[1] || '/og-default.png').replace(SITE, '');
   artikel.push({
