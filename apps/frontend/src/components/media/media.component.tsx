@@ -556,11 +556,11 @@ export const MediaBox: FC<{
                         {selected.findIndex((z: any) => z.id === media.id) + 1}
                       </div>
                     ) : (
-                      // Real button: hover-only SVG was unreachable by keyboard and on touch screens.
+                      // Real button, hidden with opacity (not display:none) so Tab can still reach it.
                       <button
                         type="button"
                         aria-label={t('delete_media', 'Delete media')}
-                        className="cursor-pointer hidden z-[100] group-hover:block group-focus-within:block focus-visible:block [@media(hover:none)]:block absolute -top-[12px] -end-[12px] p-[7px]"
+                        className="cursor-pointer opacity-0 z-[100] group-hover:opacity-100 focus-visible:opacity-100 [@media(hover:none)]:opacity-100 transition-opacity absolute -top-[12px] -end-[12px] p-[7px]"
                         onClick={deleteImage(media)}
                       >
                         <DeleteCircleIcon className="pointer-events-none" />
