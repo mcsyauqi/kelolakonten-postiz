@@ -556,10 +556,15 @@ export const MediaBox: FC<{
                         {selected.findIndex((z: any) => z.id === media.id) + 1}
                       </div>
                     ) : (
-                      <DeleteCircleIcon
-                        className="cursor-pointer hidden z-[100] group-hover:block absolute -top-[5px] -end-[5px]"
+                      // Real button: hover-only SVG was unreachable by keyboard and on touch screens.
+                      <button
+                        type="button"
+                        aria-label={t('delete_media', 'Delete media')}
+                        className="cursor-pointer hidden z-[100] group-hover:block group-focus-within:block focus-visible:block [@media(hover:none)]:block absolute -top-[12px] -end-[12px] p-[7px]"
                         onClick={deleteImage(media)}
-                      />
+                      >
+                        <DeleteCircleIcon className="pointer-events-none" />
+                      </button>
                     )}
                     <div className="absolute bottom-[10px] start-[10px] end-[10px] z-[100] truncate text-end mobile:text-[12px]">
                       {media.originalName}

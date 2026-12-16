@@ -1152,5 +1152,6 @@
   "email_already_registered": "Email ini sudah terdaftar. Silakan masuk.",
   "registration_disabled": "Pendaftaran sedang ditutup",
   "switch_to_light_mode": "Ganti ke mode terang",
-  "switch_to_dark_mode": "Ganti ke mode gelap"
+  "switch_to_dark_mode": "Ganti ke mode gelap",
+  "delete_media": "Hapus media"
 }

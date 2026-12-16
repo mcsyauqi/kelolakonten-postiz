@@ -1152,5 +1152,6 @@
   "email_already_registered": "This email is already registered. Sign in instead.",
   "registration_disabled": "Registration is currently closed",
   "switch_to_light_mode": "Switch to light mode",
-  "switch_to_dark_mode": "Switch to dark mode"
+  "switch_to_dark_mode": "Switch to dark mode",
+  "delete_media": "Delete media"
 }
