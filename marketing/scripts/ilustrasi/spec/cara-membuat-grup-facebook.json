@@ -1,0 +1,87 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": ["orang", "chat", "gembok", "toko"],
+  "aksen": "teal",
+  "aksen2": "orange",
+  "out": "public/artikel/gambar/cara-membuat-grup-facebook-hero-v2.webp",
+  "ganti": "cara-membuat-grup-facebook-hero.webp",
+  "alt": "Ilustrasi meja kerja dengan sekelompok orang, gelembung percakapan, gembok, dan toko kecil",
+  "og": "public/artikel/gambar/cara-membuat-grup-facebook-og-v2.png",
+  "ogLama": "cara-membuat-grup-facebook-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cara-membuat-grup-facebook-langkah-v2.webp",
+  "ganti": "cara-membuat-grup-facebook-langkah.webp",
+  "judul": "Membuat grup Facebook",
+  "sub": "Dari komputer, sesuai Pusat Bantuan",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Klik Grup", "teks": "Di menu kiri Kabar"},
+   {"ikon": "kilau", "judul": "Buat grup baru"},
+   {"ikon": "pensil", "judul": "Isi nama grup", "teks": "Jelaskan isinya"},
+   {"ikon": "gembok", "judul": "Pilih privasi", "teks": "Publik atau privat"},
+   {"ikon": "surat", "judul": "Undang orang", "teks": "Mulai dari tim dan pelanggan setia"},
+   {"ikon": "centang", "judul": "Klik Buat", "teks": "Lalu pasang sampul dan deskripsi"}
+  ],
+  "alt": "Ilustrasi enam langkah membuat grup Facebook dari komputer: klik Grup di menu kiri Kabar, klik Buat grup baru, isi nama grup, pilih privasi publik atau privat, undang orang mulai dari tim dan pelanggan setia, klik Buat lalu pasang foto sampul dan deskripsi"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/cara-membuat-grup-facebook-privasi-v2.webp",
+  "ganti": "cara-membuat-grup-facebook-privasi.webp",
+  "judul": "Grup publik dan privat",
+  "sub": "Pusat Bantuan Facebook, dicek 18 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Publik",
+   "ikon": "mata",
+   "ikon2": "toa",
+   "aksen": "blue",
+   "poin": ["Isi terlihat di dalam dan luar Facebook", "Bergabung tanpa persetujuan", "Konten bisa dibagikan", "Cocok untuk komunitas topik"]
+  },
+  "kanan": {
+   "label": "Privat",
+   "ikon": "gembok",
+   "ikon2": "orang",
+   "aksen": "teal",
+   "poin": ["Isi hanya untuk anggota", "Bergabung perlu persetujuan", "Bisa terlihat atau disembunyikan", "Cocok untuk pelanggan dan tim"]
+  },
+  "alt": "Perbandingan grup Facebook publik dan privat: grup publik isinya terlihat di dalam dan luar Facebook, bergabung tanpa persetujuan, konten bisa dibagikan, cocok untuk komunitas topik; grup privat isinya hanya untuk anggota, bergabung perlu persetujuan, bisa terlihat atau disembunyikan, cocok untuk pelanggan dan tim"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-grup-facebook-setelan-v2.webp",
+  "ganti": "cara-membuat-grup-facebook-setelan.webp",
+  "judul": "Setelan awal grup",
+  "sub": "Rapikan sebelum mengundang banyak orang",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "foto", "judul": "Foto sampul", "teks": "Nama grup dan manfaatnya"},
+   {"ikon": "dokumen", "judul": "Deskripsi", "teks": "Untuk siapa, siapa pengelola"},
+   {"ikon": "daftar", "judul": "Aturan grup", "teks": "Tiga sampai lima poin"},
+   {"ikon": "chat", "judul": "Pertanyaan anggota", "teks": "Saring akun tak relevan"},
+   {"ikon": "gear", "judul": "Bantuan Admin", "teks": "Setujui atau tolak otomatis"},
+   {"ikon": "hati", "judul": "Postingan sambutan", "teks": "Ajak anggota berkenalan"}
+  ],
+  "alt": "Papan enam setelan awal grup Facebook: foto sampul dengan nama grup dan manfaatnya, deskripsi untuk siapa dan siapa pengelolanya, aturan grup tiga sampai lima poin, pertanyaan keanggotaan untuk menyaring akun tak relevan, Bantuan Admin untuk menyetujui atau menolak otomatis, dan postingan sambutan"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/cara-membuat-grup-facebook-ritme-v2.webp",
+  "ganti": "cara-membuat-grup-facebook-ritme.webp",
+  "judul": "Ritme grup mingguan",
+  "sub": "Anggota tahu kapan harus kembali",
+  "label": "Minggu ini",
+  "baris": [
+   {"hari": "Senin", "ikon": "chat", "judul": "Pertanyaan pembuka", "teks": "Sesuai topik grup"},
+   {"hari": "Rabu", "ikon": "balas", "judul": "Sesi tanya jawab", "teks": "Tim menjawab anggota"},
+   {"hari": "Jumat", "ikon": "foto", "judul": "Anggota berbagi hasil", "teks": "Minta izin sebelum dipakai ulang"},
+   {"hari": "Sabtu", "ikon": "toa", "judul": "Rangkuman minggu", "teks": "Pengumuman dan promo ringan"}
+  ],
+  "alt": "Ritme konten grup Facebook mingguan: Senin pertanyaan pembuka sesuai topik grup, Rabu sesi tanya jawab tim menjawab anggota, Jumat anggota berbagi hasil dengan izin sebelum dipakai ulang, Sabtu rangkuman minggu serta pengumuman dan promo ringan"
+ }
+]
