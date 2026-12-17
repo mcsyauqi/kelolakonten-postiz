@@ -1,0 +1,89 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["chat", "orang", "toa", "tagar"],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/threads-instagram-hero-v2.webp",
+  "ganti": "threads-instagram-hero.webp",
+  "alt": "Ilustrasi panggung dengan gelembung percakapan, sekelompok orang, pengeras suara, dan tanda pagar di atas latar biru",
+  "og": "public/artikel/gambar/threads-instagram-og-v2.png",
+  "ogLama": "threads-instagram-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/threads-instagram-langkah-v2.webp",
+  "ganti": "threads-instagram-langkah.webp",
+  "judul": "Membuat profil Threads",
+  "sub": "Login dengan akun Instagram",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "ponsel", "judul": "Unduh Threads", "teks": "App Store atau Google Play"},
+   {"ikon": "putar", "judul": "Buka aplikasinya"},
+   {"ikon": "orang", "judul": "Lanjutkan dengan Instagram"},
+   {"ikon": "gembok", "judul": "Login", "teks": "Nama pengguna dan kata sandi"},
+   {"ikon": "mata", "judul": "Pilih publik atau privat", "teks": "Lalu Lanjutkan"},
+   {"ikon": "centang", "judul": "Gabung ke Threads", "teks": "Profil siap dipakai"}
+  ],
+  "alt": "Ilustrasi langkah membuat profil Threads: unduh Threads dari App Store atau Google Play, buka aplikasinya, ketuk Lanjutkan dengan Instagram, login dengan nama pengguna dan kata sandi, pilih profil publik atau privat lalu Lanjutkan, dan ketuk Gabung ke Threads"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/threads-instagram-privasi-v2.webp",
+  "ganti": "threads-instagram-privasi.webp",
+  "judul": "Profil publik dan pribadi",
+  "sub": "Pusat Bantuan Threads, dicek 18 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Publik",
+   "ikon": "globe",
+   "ikon2": "toa",
+   "aksen": "blue",
+   "poin": ["Siapa saja bisa mengikuti", "Postingan terlihat di dalam dan luar Threads", "Bisa dibagikan ke cerita", "Cocok untuk merek"]
+  },
+  "kanan": {
+   "label": "Pribadi",
+   "ikon": "gembok",
+   "ikon2": "orang",
+   "aksen": "teal",
+   "poin": ["Pengikut harus Anda setujui", "Hanya pengikut dan orang yang dibalas", "Tidak bisa dibagikan ke cerita", "Cocok untuk akun pribadi"]
+  },
+  "alt": "Perbandingan profil Threads publik dan pribadi: publik bisa diikuti siapa saja, postingan terlihat di dalam dan luar Threads, bisa dibagikan ke cerita, cocok untuk merek; pribadi butuh persetujuan pengikut, hanya terlihat oleh pengikut dan orang yang dibalas, tidak bisa dibagikan ke cerita, cocok untuk akun pribadi"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/threads-instagram-ide-v2.webp",
+  "ganti": "threads-instagram-ide.webp",
+  "judul": "Ide konten Threads",
+  "sub": "Enam pola tanpa desain",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "lampu", "judul": "Tips satu napas", "teks": "Satu masalah, satu jawaban"},
+   {"ikon": "kamera", "judul": "Di balik layar", "teks": "Proses dan kendala"},
+   {"ikon": "chat", "judul": "Pertanyaan terbuka", "teks": "Minta pendapat"},
+   {"ikon": "balas", "judul": "Jawab pelanggan", "teks": "Pertanyaan yang sering masuk"},
+   {"ikon": "toa", "judul": "Pendapat industri", "teks": "Singkat dan sopan"},
+   {"ikon": "hadiah", "judul": "Pengumuman ringan", "teks": "Produk baru, jam libur"}
+  ],
+  "alt": "Papan enam ide konten Threads untuk bisnis: tips satu napas, cerita di balik layar, pertanyaan terbuka, jawaban pertanyaan pelanggan, pendapat soal industri, dan pengumuman ringan"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/threads-instagram-ritme-v2.webp",
+  "ganti": "threads-instagram-ritme.webp",
+  "judul": "Ritme Threads mingguan",
+  "sub": "Tulis sekaligus, posting bertahap",
+  "label": "Minggu ini",
+  "baris": [
+   {"hari": "Senin", "ikon": "cari", "judul": "Kumpulkan bahan", "teks": "Pertanyaan dan komentar"},
+   {"hari": "Selasa", "ikon": "pensil", "judul": "Tulis 5 sampai 7 postingan", "teks": "Di bawah 500 karakter"},
+   {"hari": "Rabu", "ikon": "chat", "judul": "Posting dan balas", "teks": "15 menit membalas"},
+   {"hari": "Kamis", "ikon": "chat", "judul": "Posting dan balas"},
+   {"hari": "Jumat", "ikon": "chat", "judul": "Posting dan balas"},
+   {"hari": "Sabtu", "ikon": "grafik", "judul": "Catat yang paling dibalas"}
+  ],
+  "alt": "Rencana Threads mingguan: Senin kumpulkan bahan dari pertanyaan dan komentar, Selasa tulis 5 sampai 7 postingan di bawah 500 karakter, Rabu sampai Jumat posting dan sisihkan 15 menit untuk membalas, Sabtu catat postingan yang paling banyak dibalas"
+ }
+]
