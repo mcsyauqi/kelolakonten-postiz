@@ -1,0 +1,79 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": ["foto", "gembok", "mata", "balas"],
+  "aksen": "purple",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-mengarsipkan-postingan-ig-hero.webp",
+  "alt": "Ilustrasi bingkai foto bersinar di latar biru gelap, dikelilingi gembok, mata, dan panah balik",
+  "og": "public/artikel/gambar/cara-mengarsipkan-postingan-ig-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cara-mengarsipkan-postingan-ig-langkah.webp",
+  "judul": "Mengarsipkan satu postingan",
+  "sub": "Aplikasi Instagram, sesuai Pusat Bantuan",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Buka profil", "teks": "Ketuk foto profil di kanan bawah"},
+   {"ikon": "foto", "judul": "Ketuk postingan", "teks": "Yang ingin disembunyikan"},
+   {"ikon": "daftar", "judul": "Ketuk Opsi", "teks": "Ikon titik tiga di kanan atas"},
+   {"ikon": "gembok", "judul": "Pilih Arsipkan", "teks": "Postingan hilang dari profil"}
+  ],
+  "alt": "Ilustrasi empat langkah mengarsipkan satu postingan Instagram: buka profil dengan mengetuk foto profil di kanan bawah, ketuk postingan yang ingin disembunyikan, ketuk Opsi ikon titik tiga di kanan atas, pilih Arsipkan sehingga postingan hilang dari profil"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/cara-mengarsipkan-postingan-ig-banding.webp",
+  "judul": "Arsipkan atau hapus",
+  "sub": "Pusat Bantuan Instagram, dicek 20 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Arsipkan",
+   "ikon": "gembok",
+   "ikon2": "balas",
+   "aksen": "teal",
+   "poin": ["Hilang dari profil", "Suka dan komentar disimpan", "Hanya Anda yang melihat", "Bisa ditampilkan lagi kapan saja"]
+  },
+  "kanan": {
+   "label": "Hapus",
+   "ikon": "silang",
+   "ikon2": "jam",
+   "aksen": "orange",
+   "poin": ["Pindah ke Baru Saja Dihapus", "Bisa dipulihkan 30 hari", "Lewat 30 hari terhapus otomatis", "Untuk konten yang memang salah"]
+  },
+  "alt": "Perbandingan mengarsipkan dan menghapus postingan Instagram: arsip menghilangkan postingan dari profil, suka dan komentar disimpan, hanya Anda yang melihat, bisa ditampilkan lagi kapan saja; hapus memindahkan postingan ke Baru Saja Dihapus, bisa dipulihkan dalam 30 hari, lewat 30 hari terhapus otomatis, cocok untuk konten yang memang salah"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cara-mengarsipkan-postingan-ig-kembali.webp",
+  "judul": "Menampilkan lagi postingan",
+  "sub": "Kembali ke tempat semula di profil",
+  "latar": "pucat",
+  "langkah": [
+   {"ikon": "orang", "judul": "Buka profil", "teks": "Lalu ketuk Menu"},
+   {"ikon": "dokumen", "judul": "Ketuk Arsip", "teks": "Di Cara Anda menggunakan Instagram"},
+   {"ikon": "foto", "judul": "Arsip postingan", "teks": "Ganti dari Arsip cerita"},
+   {"ikon": "centang", "judul": "Tampilkan di Profil", "teks": "Dari menu Opsi, lalu konfirmasi"}
+  ],
+  "alt": "Ilustrasi empat langkah menampilkan lagi postingan Instagram yang diarsipkan: buka profil lalu ketuk Menu, ketuk Arsip di bagian Cara Anda menggunakan Instagram, ganti tampilan dari Arsip cerita ke Arsip postingan, pilih postingan lalu Tampilkan di Profil dari menu Opsi dan konfirmasi"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-mengarsipkan-postingan-ig-kapan.webp",
+  "judul": "Kapan postingan diarsipkan",
+  "sub": "Enam situasi yang sering dialami akun bisnis",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "koin", "judul": "Harga sudah berubah", "teks": "Promo lama bikin salah paham"},
+   {"ikon": "kalender", "judul": "Promo musiman lewat", "teks": "Simpan untuk tahun depan"},
+   {"ikon": "toko", "judul": "Produk habis", "teks": "Tampilkan lagi saat restok"},
+   {"ikon": "kilau", "judul": "Ganti identitas visual", "teks": "Feed lama tidak serasi"},
+   {"ikon": "chat", "judul": "Komentar memanas", "teks": "Redakan dulu, putuskan nanti"},
+   {"ikon": "target", "judul": "Kampanye baru", "teks": "Profil menonjolkan yang sedang jalan"}
+  ],
+  "alt": "Papan enam situasi akun bisnis mengarsipkan postingan Instagram: harga sudah berubah, promo musiman sudah lewat, produk habis dan ditampilkan lagi saat restok, ganti identitas visual, komentar sedang memanas, dan kampanye baru yang ingin ditonjolkan di profil"
+ }
+]
