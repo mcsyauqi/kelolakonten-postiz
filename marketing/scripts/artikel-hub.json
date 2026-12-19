@@ -450,5 +450,15 @@
     "label": "Facebook",
     "judul": "Cara membuat grup Facebook",
     "ringkasan": "Langkah membuat grup dari laptop dan HP, grup publik atau privat, grup atas nama Halaman, dan cara menyaring anggota."
+  },
+  "cara-mengarsipkan-postingan-ig": {
+    "label": "Instagram",
+    "judul": "Cara mengarsipkan postingan IG",
+    "ringkasan": "Sembunyikan postingan dari profil tanpa menghapus suka dan komentarnya, lalu tampilkan lagi kapan saja."
+  },
+  "akun-bisnis-tiktok": {
+    "label": "TikTok",
+    "judul": "Akun bisnis TikTok",
+    "ringkasan": "Cara beralih ke akun bisnis, isi Business Suite, dan aturan musik yang perlu dipahami UMKM."
   }
 }

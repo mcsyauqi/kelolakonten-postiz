@@ -1,0 +1,80 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": ["toko", "musik", "grafik", "chat"],
+  "aksen": "blue",
+  "aksen2": "orange",
+  "out": "public/artikel/gambar/akun-bisnis-tiktok-hero.webp",
+  "alt": "Ilustrasi dua sisi: toko kecil dan not musik di latar kotak-kotak terang dihubungkan panah putus-putus ke grafik naik dan gelembung percakapan di latar berwarna",
+  "og": "public/artikel/gambar/akun-bisnis-tiktok-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/akun-bisnis-tiktok-langkah.webp",
+  "judul": "Beralih ke Akun Bisnis",
+  "sub": "Aplikasi TikTok, sesuai Akademi Kreator",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Buka profil", "teks": "Ketuk menu tiga garis di kanan atas"},
+   {"ikon": "gear", "judul": "Pengaturan dan privasi"},
+   {"ikon": "dokumen", "judul": "Ketuk Akun", "teks": "Di dalam Pengaturan dan privasi"},
+   {"ikon": "toko", "judul": "Alihkan ke Akun Bisnis", "teks": "Lalu pilih kategori bisnis"}
+  ],
+  "alt": "Ilustrasi empat langkah beralih ke Akun Bisnis TikTok: buka profil dan ketuk menu tiga garis di kanan atas, ketuk Pengaturan dan privasi, ketuk Akun di dalam Pengaturan dan privasi, pilih Alihkan ke Akun Bisnis lalu pilih kategori bisnis"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/akun-bisnis-tiktok-banding.webp",
+  "judul": "Akun Pribadi atau Bisnis",
+  "sub": "Akademi Kreator TikTok, dicek 20 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Pribadi",
+   "ikon": "orang",
+   "ikon2": "bintang",
+   "aksen": "purple",
+   "poin": ["Untuk kreator dan tokoh", "Creator Rewards Program", "Langganan dan Hadiah LIVE", "Semua suara di pustaka"]
+  },
+  "kanan": {
+   "label": "Bisnis",
+   "ikon": "toko",
+   "ikon2": "grafik",
+   "aksen": "blue",
+   "poin": ["Untuk merek dan toko", "Business Suite dan Analitik Bisnis", "Pesan otomatis dan prospek", "Pustaka Musik Komersial"]
+  },
+  "alt": "Perbandingan akun TikTok Pribadi dan Bisnis: akun Pribadi untuk kreator dan tokoh, bisa ikut Creator Rewards Program, Langganan dan Hadiah LIVE, memakai semua suara di pustaka; akun Bisnis untuk merek dan toko, punya Business Suite dan Analitik Bisnis, pesan otomatis dan penghasil prospek, serta memakai Pustaka Musik Komersial"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/akun-bisnis-tiktok-fitur.webp",
+  "judul": "Isi Business Suite TikTok",
+  "sub": "Menurut Akademi Kreator TikTok",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "surat", "judul": "Atribut profil", "teks": "Email, telepon, alamat bisnis"},
+   {"ikon": "toko", "judul": "Halaman Bisnis", "teks": "Galeri foto dan info bisnis"},
+   {"ikon": "corong", "judul": "Penghasil Prospek", "teks": "Dari profil, video, dan LIVE"},
+   {"ikon": "chat", "judul": "Pesan Otomatis", "teks": "Sambutan dan balasan kata kunci"},
+   {"ikon": "target", "judul": "TikTok Ads Manager", "teks": "Spark Ads sampai Shopping Ads"},
+   {"ikon": "musik", "judul": "Musik Komersial", "teks": "Lebih dari satu juta lagu"}
+  ],
+  "alt": "Papan enam fitur Business Suite TikTok: atribut profil berupa email, telepon, dan alamat bisnis; Halaman Bisnis dengan galeri foto dan info bisnis; Penghasil Prospek dari profil, video, dan LIVE; Pesan Otomatis berupa sambutan dan balasan berdasarkan kata kunci; TikTok Ads Manager dari Spark Ads sampai Shopping Ads; Pustaka Musik Komersial berisi lebih dari satu juta lagu"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/akun-bisnis-tiktok-minggu.webp",
+  "judul": "Minggu pertama Akun Bisnis",
+  "sub": "Rapikan profil sebelum mengejar FYP",
+  "label": "Minggu ini",
+  "baris": [
+   {"hari": "Senin", "ikon": "pensil", "judul": "Lengkapi profil", "teks": "Nama, bio, kategori, kontak"},
+   {"hari": "Selasa", "ikon": "centang", "judul": "Pendaftaran Bisnis", "teks": "Verifikasi kepemilikan usaha"},
+   {"hari": "Rabu", "ikon": "chat", "judul": "Atur pesan otomatis", "teks": "Sambutan dan pertanyaan umum"},
+   {"hari": "Kamis", "ikon": "musik", "judul": "Rekam dua video", "teks": "Pakai musik komersial"},
+   {"hari": "Jumat", "ikon": "grafik", "judul": "Baca analitik", "teks": "Catat angka awal"}
+  ],
+  "alt": "Rencana minggu pertama setelah beralih ke Akun Bisnis TikTok: Senin lengkapi profil berupa nama, bio, kategori, dan kontak; Selasa Pendaftaran Bisnis untuk verifikasi kepemilikan usaha; Rabu atur pesan otomatis untuk sambutan dan pertanyaan umum; Kamis rekam dua video dengan musik komersial; Jumat baca analitik dan catat angka awal"
+ }
+]
