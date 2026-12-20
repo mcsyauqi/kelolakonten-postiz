@@ -1,0 +1,14 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": ["putar", "grafik", "toko", "hati"],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/statistik-tiktok-indonesia-hero-v2.webp",
+  "ganti": "statistik-tiktok-indonesia-hero.webp",
+  "alt": "Ilustrasi layar video bertombol putar di latar biru gelap, dikelilingi grafik batang, toko kecil, dan hati",
+  "og": "public/artikel/gambar/statistik-tiktok-indonesia-og-v2.png",
+  "ogLama": "statistik-tiktok-indonesia-og.png"
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": ["orang", "putar", "koin", "grafik"],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/statistik-kreator-konten-indonesia-hero-v2.webp",
+  "ganti": "statistik-kreator-konten-indonesia-hero.webp",
+  "alt": "Ilustrasi dua orang kreator di sisi terang dan layar video bertombol putar dengan koin dan grafik naik di sisi biru",
+  "og": "public/artikel/gambar/statistik-kreator-konten-indonesia-og-v2.png",
+  "ogLama": "statistik-kreator-konten-indonesia-og.png"
+ }
+]

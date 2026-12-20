@@ -1,0 +1,12 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["foto", "hati", "grafik", "kilau"],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/statistik-instagram-indonesia-hero-v2.webp",
+  "alt": "Ilustrasi bingkai foto di tengah lingkaran, dikelilingi hati, grafik batang, dan kilau di atas latar biru muda berpola titik",
+  "og": "public/artikel/gambar/statistik-instagram-indonesia-og-v2.png"
+ }
+]
