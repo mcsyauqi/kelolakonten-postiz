@@ -1,0 +1,80 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": ["grafik", "ponsel", "mata", "target"],
+  "aksen": "teal",
+  "aksen2": "violet",
+  "out": "public/artikel/gambar/tiktok-analytics-hero.webp",
+  "alt": "Ilustrasi meja kerja berisi ponsel, grafik naik, ikon mata, dan papan target",
+  "og": "public/artikel/gambar/tiktok-analytics-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/tiktok-analytics-langkah.webp",
+  "judul": "Membuka Analitik TikTok",
+  "sub": "Di aplikasi TikTok, menurut Pusat Bantuan",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Ketuk Profil", "teks": "Di bagian bawah layar"},
+   {"ikon": "daftar", "judul": "Ketuk Menu", "teks": "Tiga garis di bagian atas"},
+   {"ikon": "gear", "judul": "Pilih TikTok Studio"},
+   {"ikon": "grafik", "judul": "Ketuk Analitik", "teks": "Lalu Tampilkan semua"}
+  ],
+  "alt": "Ilustrasi empat langkah membuka Analitik di aplikasi TikTok: ketuk Profil di bagian bawah, ketuk tombol Menu tiga garis di bagian atas, pilih TikTok Studio, lalu ketuk Analitik dan Tampilkan semua"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/tiktok-analytics-tab.webp",
+  "judul": "Lima tab Analitik TikTok",
+  "sub": "Akademi Kreator TikTok, diperbarui 14 Okt 2026",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "grafik", "judul": "Ringkasan", "teks": "Tayangan, profil, suka, komentar"},
+   {"ikon": "putar", "judul": "Konten", "teks": "10 postingan paling populer"},
+   {"ikon": "mata", "judul": "Penonton", "teks": "Penonton unik dan yang kembali"},
+   {"ikon": "orang", "judul": "Pengikut", "teks": "Gender, usia, lokasi, jam aktif"},
+   {"ikon": "kamera", "judul": "LIVE", "teks": "Tayangan, durasi, pengikut baru"},
+   {"ikon": "kalender", "judul": "Rentang data", "teks": "7, 28, 60, 365 hari, atau khusus"}
+  ],
+  "alt": "Papan isi Analitik TikTok: tab Ringkasan berisi tayangan postingan, tampilan profil, suka, dan komentar; tab Konten berisi 10 postingan paling populer; tab Penonton berisi penonton unik dan penonton yang kembali; tab Pengikut berisi gender, usia, lokasi, dan jam aktif; tab LIVE berisi tayangan, durasi, dan pengikut baru; rentang data 7, 28, 60, 365 hari terakhir, atau laporan khusus"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/tiktok-analytics-banding.webp",
+  "judul": "Penonton atau Pengikut",
+  "sub": "Dua tab yang sering tertukar",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Penonton",
+   "ikon": "mata",
+   "ikon2": "globe",
+   "aksen": "teal",
+   "poin": ["Semua yang menonton", "Penonton unik dan kembali", "Akun lain yang mereka ikuti", "Jam aktif 7 hari terakhir"]
+  },
+  "kanan": {
+   "label": "Pengikut",
+   "ikon": "orang",
+   "ikon2": "hati",
+   "aksen": "violet",
+   "poin": ["Orang yang sudah follow", "Gender, usia, lokasi", "Aktivitas per jam dan hari", "Lebih lengkap di 100 pengikut"]
+  },
+  "alt": "Perbandingan tab Penonton dan Pengikut di Analitik TikTok: Penonton mencakup semua orang yang menonton, jumlah penonton unik dan yang kembali, akun lain yang juga mereka ikuti, dan jam aktif 7 hari terakhir; Pengikut mencakup orang yang sudah follow, gender, usia, lokasi, aktivitas per jam dan hari, dan wawasannya lebih lengkap setelah 100 pengikut"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/tiktok-analytics-rutin.webp",
+  "judul": "Rutinitas baca analitik",
+  "sub": "Cukup 20 menit tiap Senin (praktik Kelola Konten)",
+  "label": "Tiap Senin",
+  "baris": [
+   {"hari": "1", "ikon": "kalender", "judul": "Pilih 28 hari terakhir", "teks": "Bandingkan dengan periode lalu"},
+   {"hari": "2", "ikon": "putar", "judul": "Buka 3 video teratas", "teks": "Catat retensi dan sumber"},
+   {"hari": "3", "ikon": "jam", "judul": "Cek titik penurunan", "teks": "Detik ke berapa orang pergi"},
+   {"hari": "4", "ikon": "cari", "judul": "Baca kueri pencarian", "teks": "Jadikan ide video berikut"},
+   {"hari": "5", "ikon": "pensil", "judul": "Tulis satu keputusan", "teks": "Ubah satu hal minggu ini"}
+  ],
+  "alt": "Rutinitas membaca Analitik TikTok tiap Senin selama sekitar 20 menit: pilih rentang 28 hari terakhir dan bandingkan dengan periode lalu, buka tiga video teratas dan catat retensi serta sumber lalu lintas, cek di detik ke berapa penonton pergi, baca kueri pencarian untuk ide video berikutnya, lalu tulis satu keputusan untuk minggu ini"
+ }
+]
