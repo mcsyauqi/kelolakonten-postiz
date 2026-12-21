@@ -1,0 +1,81 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["putar", "kamera", "orang", "centang"],
+  "aksen": "orange",
+  "aksen2": "blue",
+  "out": "public/artikel/gambar/cara-membuat-channel-youtube-hero.webp",
+  "alt": "Ilustrasi layar video bertombol putar di atas panggung, dikelilingi kamera, ikon orang, dan tanda centang",
+  "og": "public/artikel/gambar/cara-membuat-channel-youtube-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cara-membuat-channel-youtube-langkah.webp",
+  "judul": "Membuat channel pribadi",
+  "sub": "Dari komputer atau situs seluler YouTube",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Login ke YouTube", "teks": "Pakai Akun Google Anda"},
+   {"ikon": "gear", "judul": "Foto profil, lalu Setelan"},
+   {"ikon": "daftar", "judul": "Tambahkan atau kelola channel", "teks": "Di bagian Akun"},
+   {"ikon": "kamera", "judul": "Klik Buat channel", "teks": "Isi foto, nama, nama sebutan"},
+   {"ikon": "centang", "judul": "Klik Buat channel lagi", "teks": "Channel langsung aktif"}
+  ],
+  "alt": "Ilustrasi lima langkah membuat channel YouTube pribadi: login ke YouTube dengan Akun Google, klik foto profil lalu Setelan, pilih Tambahkan atau kelola channel di bagian Akun, klik Buat channel lalu isi foto profil, nama, dan nama sebutan, terakhir klik Buat channel"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/cara-membuat-channel-youtube-banding.webp",
+  "judul": "Channel pribadi atau nama bisnis",
+  "sub": "Bantuan YouTube, dicek 22 Desember 2026",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Pribadi",
+   "ikon": "orang",
+   "ikon2": "gembok",
+   "aksen": "violet",
+   "poin": ["Hanya Anda yang mengelola", "Nama mengikuti pilihan Anda", "Cocok untuk kreator solo", "Dibuat lewat Setelan"]
+  },
+  "kanan": {
+   "label": "Nama bisnis",
+   "ikon": "toko",
+   "ikon2": "orang",
+   "aksen": "blue",
+   "poin": ["Tertaut ke Akun Bisnis", "Nama beda dari Akun Google", "Bisa punya banyak pengelola", "Dibuat dari daftar channel"]
+  },
+  "alt": "Perbandingan channel YouTube pribadi dan channel dengan nama bisnis: channel pribadi hanya dikelola Anda, cocok untuk kreator solo, dibuat lewat Setelan; channel nama bisnis tertaut ke Akun Bisnis, namanya bisa berbeda dari Akun Google, bisa punya banyak pengelola, dan dibuat dari daftar channel"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cara-membuat-channel-youtube-fitur.webp",
+  "judul": "Tiga tingkat fitur channel",
+  "sub": "Menurut Bantuan YouTube",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "putar", "judul": "Standar", "teks": "Upload video, Shorts, dan playlist"},
+   {"ikon": "ponsel", "judul": "Menengah", "teks": "Buka dengan verifikasi telepon"},
+   {"ikon": "jam", "judul": "Video panjang", "teks": "Lebih dari 15 menit (menengah)"},
+   {"ikon": "foto", "judul": "Thumbnail kustom", "teks": "Termasuk fitur menengah"},
+   {"ikon": "bintang", "judul": "Lanjutan", "teks": "Histori channel atau verifikasi ID"},
+   {"ikon": "koin", "judul": "Monetisasi", "teks": "Diajukan di tingkat lanjutan"}
+  ],
+  "alt": "Papan tiga tingkat fitur channel YouTube: fitur standar berupa upload video, Shorts, dan playlist; fitur menengah dibuka dengan verifikasi nomor telepon dan mencakup video lebih dari 15 menit serta thumbnail kustom; fitur lanjutan dibuka lewat histori channel atau verifikasi tanda pengenal dan mencakup pengajuan monetisasi"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/cara-membuat-channel-youtube-minggu.webp",
+  "judul": "Lima hari pertama channel",
+  "sub": "Rencana praktis Kelola Konten",
+  "label": "Minggu pertama",
+  "baris": [
+   {"hari": "Hari 1", "ikon": "pensil", "judul": "Buat channel", "teks": "Nama dan nama sebutan"},
+   {"hari": "Hari 2", "ikon": "foto", "judul": "Foto profil dan banner", "teks": "Lewat Penyesuaian di Studio"},
+   {"hari": "Hari 3", "ikon": "ponsel", "judul": "Verifikasi telepon", "teks": "Buka fitur menengah"},
+   {"hari": "Hari 4", "ikon": "orang", "judul": "Undang tim", "teks": "Setelan, lalu Izin"},
+   {"hari": "Hari 5", "ikon": "putar", "judul": "Upload video pertama", "teks": "Plus satu Shorts"}
+  ],
+  "alt": "Rencana lima hari pertama channel YouTube baru: hari 1 buat channel dengan nama dan nama sebutan, hari 2 pasang foto profil dan banner lewat Penyesuaian di YouTube Studio, hari 3 verifikasi nomor telepon untuk membuka fitur menengah, hari 4 undang tim lewat Setelan lalu Izin, hari 5 upload video pertama plus satu Shorts"
+ }
+]
