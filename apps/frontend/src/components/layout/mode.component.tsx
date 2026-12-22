@@ -8,7 +8,7 @@ import { useT } from '@gitroom/react/translation/get.transation.service.client';
 export const modeEmitter = new EventEmitter();
 
 const ModeComponent = () => {
-  const [mode, setMode] = useCookie('mode', 'dark');
+  const [mode, setMode] = useCookie('mode', 'light');
   const t = useT();
 
   const changeMode = useCallback(() => {

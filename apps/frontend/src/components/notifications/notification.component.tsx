@@ -153,7 +153,7 @@ const NotificationComponent = () => {
               cy="5"
               r="4"
               fill="#FF3EA2"
-              stroke="#1A1919"
+              stroke="var(--new-bgColorInner)"
               strokeWidth="2"
             />
           )}

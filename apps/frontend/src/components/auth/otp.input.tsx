@@ -98,7 +98,7 @@ export const OtpInput: FC<{
           />
         ))}
       </div>
-      <div className="text-red-400 text-[12px]">{error || <>&nbsp;</>}</div>
+      <div className="text-red-600 dark:text-red-400 text-[12px]">{error || <>&nbsp;</>}</div>
     </div>
   );
 };

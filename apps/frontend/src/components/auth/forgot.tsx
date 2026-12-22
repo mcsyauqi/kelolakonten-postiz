@@ -203,7 +203,7 @@ export function Forgot() {
       )}
 
       {step === 'done' && (
-        <div className="text-start text-green-400">
+        <div className="text-start text-green-700 dark:text-green-400">
           {t(
             'password_reset_success',
             'Your password has been changed. You can now sign in with your new password.'

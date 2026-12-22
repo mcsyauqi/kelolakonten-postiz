@@ -66,7 +66,7 @@ export const Select: FC<
         {...rest}
       />
       {!hideErrors && (
-        <div className="text-red-400 text-[12px]">
+        <div className="text-red-600 dark:text-red-400 text-[12px]">
           {localizeFormError(err, t) || <>&nbsp;</>}
         </div>
       )}

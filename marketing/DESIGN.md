@@ -57,10 +57,15 @@ Hanya perubahan warna dan geser panah 3 sampai 4px. Semua mati untuk `prefers-re
 
 ## Aplikasi (app.kelolakonten.com)
 
-Ditambahkan 2026-12-17 (E2E test): panduan ini sebelumnya hanya mencakup situs marketing, padahal aplikasi (fork Postiz) masih memakai sisa ungu upstream `#612BD3` di tombol utama, tab Agent, onboarding, dan grafik.
+Disamakan dengan gaya "Kalender Sebulan" pada redesign 2026-12-22 (termasuk halaman masuk, daftar, lupa kata sandi, dan aktivasi).
 
-- Aplikasi memakai tema gelap bawaan (terang tersedia lewat tombol tema). Warna aksi utama = Brand blue `#1E5BD8` (`--new-btn-primary` di `apps/frontend/src/app/colors.scss`); aksen sekunder `#3A74E8`. Jangan memakai ungu `#612BD3`/`#8b5cf6` lagi.
+- Tema bawaan terang. Tema gelap tetap ada lewat tombol tema; pilihan pengguna disimpan di cookie `mode`.
+- Warna diatur di `apps/frontend/src/app/colors.scss`. Terang: kanvas `#FBFCFE`, bidang putih, garis `#D7DEEA`, tinta `#172338`. Gelap berbasis navy: `#0F1728`, `#161E2D`, garis `#2B3549`. Aksi utama `#1E5BD8`, saat disentuh `#1849AD`, menu aktif pastel `#C9DAFF`.
+- Huruf: Figtree untuk isi, Be Vietnam Pro 500 untuk h1 sampai h3 (`apps/frontend/src/app/fonts/kelola.ts`).
+- Kalender minggu dan bulan: garis 1px tanpa jarak antarsel, kepala kolom hari memakai warna hari yang sama dengan artikel (Senin kuning sampai Minggu toska).
+- Halaman masuk: formulir di kiri, kisi kalender hias di kanan (`components/auth/calendar.art.tsx`), kisi disembunyikan di HP.
+- Tombol bersudut 10px, kartu dan jendela maksimal 14px, tanpa gradasi, tanpa bayangan kabur.
 - Hijau dipakai hanya untuk status berhasil, merah hanya untuk aksi yang menghapus atau error.
-- Font aplikasi mengikuti font bawaan Postiz (Plus Jakarta Sans); Figtree/Be Vietnam Pro khusus marketing.
 - Judul state kosong maksimal 32px (24px di HP); ilustrasi state kosong tidak boleh menampilkan platform yang tidak ditawarkan.
 - Kontrol ikon (tema, bahasa, notifikasi, hapus media) wajib berupa `<button>` dengan `aria-label`.
+- Bingkai email otomatis: `libraries/nestjs-libraries/src/services/email.service.ts` (latar `#C9DAFF`, kartu putih bergaris navy).

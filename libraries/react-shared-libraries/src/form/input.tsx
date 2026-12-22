@@ -153,7 +153,7 @@ export const Input: FC<
         )}
       </div>
       {!removeError && (
-        <div className="text-red-400 text-[12px]" role={err ? 'alert' : undefined}>
+        <div className="text-red-600 dark:text-red-400 text-[12px]" role={err ? 'alert' : undefined}>
           {localizeFormError(err, t) || <>&nbsp;</>}
         </div>
       )}

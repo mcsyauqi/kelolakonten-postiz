@@ -141,7 +141,7 @@ export function Activate() {
 
       <div className="mt-6 text-sm text-textColor flex flex-col gap-2">
         {resent && (
-          <div className="text-green-400">
+          <div className="text-green-700 dark:text-green-400">
             {t(
               'new_code_sent',
               'If the address has an account that is not active yet, a new code is on its way.'

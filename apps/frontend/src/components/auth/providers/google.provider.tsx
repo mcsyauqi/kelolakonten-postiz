@@ -28,7 +28,7 @@ export const GoogleProvider = () => {
         type="button"
         onClick={gotoLogin}
         aria-label="Lanjutkan dengan Google"
-        className={`cursor-pointer w-full bg-white h-[52px] rounded-[10px] flex justify-center items-center text-[#0E0E0E] gap-[5px]`}
+        className={`cursor-pointer w-full bg-white h-[52px] rounded-[10px] border border-newTableBorder flex justify-center items-center text-[#172338] gap-[5px]`}
       >
       <div>
         <svg

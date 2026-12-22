@@ -96,7 +96,7 @@ export function Login() {
               <div
                 className={`absolute z-[1] justify-center items-center w-full start-0 -top-[4px] flex`}
               >
-                <div className="px-[16px]">{t('or', 'or')}</div>
+                <div className="px-[16px] bg-newBgColorInner">{t('or', 'or')}</div>
               </div>
             </div>
             <div className="flex flex-col gap-[12px]">
@@ -119,7 +119,7 @@ export function Login() {
               </div>
               {notActivated && (
                 <div className="bg-amber-500/10 border border-amber-500/30 rounded-[10px] p-4 mb-4">
-                  <p className="text-amber-400 text-sm mb-2">
+                  <p className="text-amber-700 dark:text-amber-400 text-sm mb-2">
                     {t(
                       'account_not_activated',
                       'Your account is not activated yet. Enter the code from the activation email.'
@@ -129,7 +129,7 @@ export function Login() {
                     href={`/auth/activate?email=${encodeURIComponent(
                       form.getValues('email') || ''
                     )}`}
-                    className="text-amber-400 underline hover:font-bold text-sm"
+                    className="text-amber-700 dark:text-amber-400 underline hover:font-bold text-sm"
                   >
                     {t('enter_activation_code', 'Enter activation code')}
                   </Link>
