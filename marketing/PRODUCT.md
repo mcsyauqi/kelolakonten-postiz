@@ -18,11 +18,11 @@ Clear, capable, approachable. The surface should feel calm enough for daily plan
 
 ## Anti-references
 
-Avoid the archived green Buku Rapor direction on active marketing pages, generic SaaS card grids, copied Buffer visuals or wording, overused pills, numbered section markers, tiny UI illustration labels, em dashes, and unsupported claims about prices, approval, traffic, or active internal use.
+Avoid the archived green Buku Rapor direction on active marketing pages, generic SaaS card grids, copied Buffer visuals or wording, pill buttons, card shadows, numbered section markers, tiny UI illustration labels, em dashes, and unsupported claims about prices, approval, traffic, or active internal use.
 
 ## Design Principles
 
-- Show the workflow in one glance: platform tiles, calendar language, and a single waitlist action.
+- Show the workflow in one glance: the page itself is a month calendar with a single waitlist action.
 - Be specific about what each platform can do and label audit-dependent features.
 - Keep Indonesian copy warm and direct, with a useful next step in every section.
 - Preserve an airy canvas and committed blue identity across routes.

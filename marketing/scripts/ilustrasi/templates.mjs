@@ -1,4 +1,5 @@
 // Template ilustrasi artikel Kelola Konten. Dipanggil oleh render.mjs.
+// Gaya sejak redesign 2026-12-22 "Kalender Sebulan": sel siku bergaris navy, tanpa bayangan dan gradasi, garis kalender 7 kolom, judul Be Vietnam Pro 500.
 // Prinsip (standar Syauqi 2026-12-16): adegan/objek, komposisi kuat, bukan kotak teks polos;
 // teks minimal 30px di kanvas 1080 supaya terbaca di layar 390px; font situs (Be Vietnam Pro + Figtree).
 import { C, obj, AKSEN } from './ikon.mjs';
@@ -13,11 +14,11 @@ export const baseCss = `
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#fff;font-family:Figtree,sans-serif;color:${C.ink};-webkit-font-smoothing:antialiased}
 #kanvas{position:relative;overflow:hidden}
-.h{font-family:'Be Vietnam Pro',Figtree,sans-serif;font-weight:400;letter-spacing:-.02em;line-height:1.08}
-.lat-grid{background-color:${C.canvas};background-image:linear-gradient(${C.line} 1.5px,transparent 1.5px),linear-gradient(90deg,${C.line} 1.5px,transparent 1.5px);background-size:54px 54px}
-.lat-pucat{background-color:${C.pale};background-image:radial-gradient(${C.soft} 2px,transparent 2.5px);background-size:36px 36px}
-.lat-biru{background-color:${C.blue};background-image:linear-gradient(rgba(255,255,255,.09) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.09) 1.5px,transparent 1.5px);background-size:54px 54px;color:#fff}
-.lat-gelap{background-color:${C.dark};background-image:radial-gradient(circle at 85% 10%,rgba(30,91,216,.55),transparent 45%),radial-gradient(circle at 5% 100%,rgba(106,79,209,.35),transparent 40%);color:#fff}
+.h{font-family:'Be Vietnam Pro',Figtree,sans-serif;font-weight:500;letter-spacing:-.035em;line-height:1.08}
+.lat-grid{background-color:${C.canvas};background-image:linear-gradient(${C.line} 1.5px,transparent 1.5px),linear-gradient(90deg,${C.line} 1.5px,transparent 1.5px);background-size:154.3px 154.3px}
+.lat-pucat{background-color:#c9daff}
+.lat-biru{background-color:${C.blue};background-image:linear-gradient(rgba(255,255,255,.16) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.16) 1.5px,transparent 1.5px);background-size:154.3px 154.3px;color:#fff}
+.lat-gelap{background-color:${C.dark};color:#fff}
 .kepala{position:absolute;left:64px;right:64px;top:58px}
 .kepala .h{font-size:60px}
 .kepala .sub{font-size:33px;margin-top:16px;color:${C.muted};line-height:1.3}
@@ -29,8 +30,8 @@ body{background:#fff;font-family:Figtree,sans-serif;color:${C.ink};-webkit-font-
 .merek{display:flex;align-items:center;gap:12px;white-space:nowrap}
 .merek i{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:30px;height:30px}
 .merek i b{border-radius:4px;background:currentColor}.merek i b:nth-child(2){opacity:.55}.merek i b:nth-child(3){opacity:.75}
-.lencana{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:${C.ink};color:#fff;font-weight:800;font-size:32px;border:4px solid #fff;box-shadow:0 6px 14px rgba(23,35,56,.25)}
-.kartu{background:#fff;border:3px solid ${C.ink};border-radius:26px;box-shadow:8px 9px 0 rgba(23,35,56,.14)}
+.lencana{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:50%;background:${C.ink};color:#fff;font-weight:800;font-size:32px;border:4px solid #fff}
+.kartu{background:#fff;border:3px solid ${C.ink};border-radius:0}
 `;
 const merek = '<span class="merek"><i><b></b><b></b><b></b><b></b></i>kelolakonten.com</span>';
 const kaki = (kredit) => `<div class="kaki">${kredit ? `<span class="kredit" data-teks>${esc(kredit)}</span>` : '<span></span>'}${merek}</div>`;

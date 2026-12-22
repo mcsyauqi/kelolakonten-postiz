@@ -27,6 +27,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prefillHtml } from './wa-prefill.mjs';
 import { waktuTerbit } from './gerbang-terbit.mjs';
+import { hariDari } from './hiasan-tanggal.mjs';
 
 export const PER_HALAMAN = 12;
 const SITE = 'https://kelolakonten.com';
@@ -98,13 +99,13 @@ const after = shell.slice(iMainEnd + '</main>'.length);
 
 function tanggalTampil(iso) {
   const [y, mo, d] = iso.slice(0, 10).split('-').map(Number);
-  return `${d} ${BULAN[mo - 1]} ${y}`;
+  return `<b>${d}</b> ${BULAN[mo - 1]} ${y}`;
 }
 
 function kartu(a, i) {
   const muat = i < 3 ? 'fetchpriority="high"' : 'loading="lazy"';
   const url = `/artikel/${a.slug}`;
-  return `<article class="resource resource-has-media"><a class="resource-media" href="${url}" tabindex="-1" aria-hidden="true"><img src="${attr(a.gambar)}" alt="" width="1200" height="630" ${muat} decoding="async"></a>`
+  return `<article class="resource resource-has-media" data-hari="${hariDari(a.tanggal)}"><a class="resource-media" href="${url}" tabindex="-1" aria-hidden="true"><img src="${attr(a.gambar)}" alt="" width="1200" height="630" ${muat} decoding="async"></a>`
     + `<div class="resource-top"><span class="eyebrow">${a.label}</span><time datetime="${a.tanggal.slice(0, 10)}">${tanggalTampil(a.tanggal)}</time></div>`
     + `<h2>${a.judul}</h2><p>${a.ringkasan}</p><a class="resource-link" href="${url}" aria-label="Baca artikel: ${attr(plain(a.judul))}">Baca artikel</a></article>`;
 }

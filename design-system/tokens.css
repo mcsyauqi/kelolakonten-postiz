@@ -1,27 +1,17 @@
+/* Kelola Konten 2.0 "Kalender Sebulan" (2026-12-22). Sumber hidup: marketing/public/styles.css */
 :root {
-  --kk-canvas: #FBFCFE;
-  --kk-ink: #172338;
-  --kk-ink-secondary: #454C5C;
-  --kk-muted: #676E7B;
-  --kk-line: #E1E5EC;
-  --kk-brand-blue: #1E5BD8;
-  --kk-blue-soft: #B3CCFF;
-  --kk-blue-pale: #DCE6FB;
-  --kk-dark-panel: #161E2D;
-  --kk-footer: #14213B;
-  --kk-button-dark: #1B2A4A;
-  --kk-surface-bar: #EDF0F5;
-  --kk-shadow-card: 0 4px 12px -2px rgba(15,23,42,.1), 0 0 1px 1px rgba(15,23,42,.05);
-  --kk-shadow-tile: 0 16px 24px -8px rgba(15,23,42,.1), 0 4px 8px -4px rgba(15,23,42,.1), 0 0 1px 1px rgba(15,23,42,.05);
+  --kk-canvas: #FBFCFE; --kk-ink: #172338; --kk-ink-secondary: #454C5C; --kk-muted: #5F6676;
+  --kk-rule: #14213B; --kk-line: #D7DEEA; --kk-line-soft: #E3E8F1;
+  --kk-brand-blue: #1E5BD8; --kk-blue-soft: #B3CCFF; --kk-blue-pale: #DCE6FB;
+  --kk-dark-panel: #161E2D; --kk-footer: #14213B; --kk-surface-bar: #EDF0F5;
+  --kk-biru: #C9DAFF; --kk-persik: #FFD8BC; --kk-ungu: #DCD0FF; --kk-mint: #BFE8DA; --kk-merah-muda: #FFCFDF;
+  --kk-kuning: #FBE3A6; --kk-toska: #BDE7EF; --kk-karang: #FFCDBF; --kk-langit: #C6E4F7; --kk-nila: #D3D8FF;
   --kk-font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
   --kk-font-display: "Be Vietnam Pro", "Figtree", system-ui, sans-serif;
-  --kk-gutter: clamp(17.37px, calc(10.4469px + 1.77452vw), 36px);
-  --kk-section: clamp(34.74px, calc(20.8943px + 3.54901vw), 72px);
+  --kk-gutter: clamp(16px, 2.6vw, 36px); --kk-section: clamp(56px, 6.4vw, 92px);
 }
-
-.kk-focus:focus-visible { outline: 2px solid var(--kk-brand-blue); outline-offset: 2px; }
-.kk-card { border-radius: 20px; box-shadow: var(--kk-shadow-card); }
-.kk-panel { border-radius: 11px; }
-.kk-display { font-family: var(--kk-font-display); font-weight: 400; line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
-.kk-body { font-family: var(--kk-font-body); line-height: 1.4; }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+.kk-display { font-family: var(--kk-font-display); font-weight: 500; line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+.kk-body { font-family: var(--kk-font-body); line-height: 1.55; }
+.kk-cell { box-shadow: 0 0 0 1px var(--kk-rule); border-radius: 0; }
+.kk-button { border-radius: 10px; font-weight: 600; background: var(--kk-brand-blue); color: #fff; padding: 11px 19px; }
+.kk-focus:focus-visible { outline: 3px solid #7FA9FF; outline-offset: 3px; }

@@ -64,7 +64,7 @@
   const showBanner = () => {
     if (document.querySelector('[data-kelola-consent]')) return;
     const style = document.createElement('style');
-    style.textContent = '.kk-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:var(--ink,#172338);border:1px solid var(--line,#e1e5ec);border-radius:12px;box-shadow:0 16px 24px -8px rgba(15,23,42,.18);padding:16px 18px;font:15px/1.5 var(--body,system-ui,sans-serif)}.kk-consent p{margin:0 0 12px}.kk-consent a{color:var(--accent,#1e5bd8)}.kk-consent-actions{display:flex;gap:10px;flex-wrap:wrap}.kk-consent button{font:inherit;font-weight:600;border-radius:8px;padding:9px 16px;cursor:pointer;border:1px solid var(--accent,#1e5bd8)}.kk-consent .kk-yes{background:var(--accent,#1e5bd8);color:#fff}.kk-consent .kk-no{background:#fff;color:var(--accent,#1e5bd8)}';
+    style.textContent = '.kk-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:var(--ink,#172338);border:1px solid var(--rule,#14213b);border-radius:0;padding:16px 18px;font:15px/1.5 var(--body,system-ui,sans-serif)}.kk-consent p{margin:0 0 12px}.kk-consent a{color:var(--accent,#1e5bd8);text-decoration:underline;text-underline-offset:3px}.kk-consent-actions{display:flex;gap:10px;flex-wrap:wrap}.kk-consent button{font:inherit;font-weight:600;border-radius:10px;padding:9px 18px;cursor:pointer;border:1px solid var(--accent,#1e5bd8)}.kk-consent .kk-yes{background:var(--accent,#1e5bd8);color:#fff}.kk-consent .kk-no{background:#fff;color:var(--rule,#14213b);border-color:var(--rule,#14213b)}';
     const box = document.createElement('div');
     box.className = 'kk-consent';
     box.dataset.kelolaConsent = '';

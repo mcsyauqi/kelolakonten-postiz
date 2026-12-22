@@ -1,3 +1,5 @@
+> **ARSIP.** Spesifikasi desain 4 Oktober 2026, diganti "Kalender Sebulan" pada 22 Desember 2026. Yang berlaku: `marketing/DESIGN.md`.
+
 # Kelola Konten design system
 
 ## Source of truth

@@ -40,7 +40,7 @@ for (const sp of args) {
     const width = Math.round(r.width); const h0 = Math.round(r.height);
     const doc = `<!doctype html><html lang="id"><head><meta charset="utf-8"><style>
 @font-face{font-family:Figtree;src:url('${fontUrl('figtree-var-latin.woff2')}') format('woff2');font-weight:300 900}
-@font-face{font-family:'Be Vietnam Pro';src:url('${fontUrl('bvp-400-latin.woff2')}') format('woff2');font-weight:400}
+@font-face{font-family:'Be Vietnam Pro';src:url('${fontUrl('bvp-500-latin.woff2')}') format('woff2');font-weight:400 600}
 ${baseCss}</style></head><body><div id="kanvas" style="width:${width}px;height:${h0}px">${r.html}</div></body></html>`;
     const page = await browser.newPage({ viewport: { width, height: h0 }, deviceScaleFactor: 1 });
     const tmp = path.join(os.tmpdir(), `kk-ilustrasi-${process.pid}.html`);

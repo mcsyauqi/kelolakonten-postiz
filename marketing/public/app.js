@@ -129,6 +129,6 @@ if (!document.querySelector('script[data-ux-btt]')) {
   const uxBtt = document.createElement('script');
   uxBtt.src = '/ux-btt.js';
   uxBtt.defer = true;
-  Object.assign(uxBtt.dataset, { uxBtt: '1', color: '#1e5bd8', fg: '#ffffff', radius: '50%', label: 'Kembali ke atas' });
+  Object.assign(uxBtt.dataset, { uxBtt: '1', color: '#1e5bd8', fg: '#ffffff', radius: '10px', label: 'Kembali ke atas' });
   document.body.appendChild(uxBtt);
 }

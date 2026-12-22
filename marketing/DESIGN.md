@@ -1,39 +1,59 @@
-# Design
+# Design: Kalender Sebulan
 
-## Visual Theme
+Berlaku sejak redesign 22 Desember 2026 (pilihan Syauqi, contoh nomor 4). Desain lama (hero bergrid dengan ubin ikon mengambang, kartu putih 20px berbayangan, tombol pill, label huruf besar) sudah tidak dipakai. Jangan dikembalikan.
 
-Active marketing direction follows the approved live Kelola Konten concept: an airy near-white canvas, navy ink, and blue identity, with a faint grid behind the centered hero and dark reporting/footer panels for rhythm.
+**Redesign tidak mengubah konten.** Kata, judul, alamat halaman, title, meta, schema, tautan, dan alt gambar tetap. Perubahan gaya dikerjakan di CSS atau markup pembungkus saja.
 
-## Color Palette
+## Gagasan
 
-- Canvas #FBFCFE
-- Ink #172338
-- Ink secondary #454C5C
-- Muted #676E7B
-- Line #E1E5EC
-- Brand blue #1E5BD8
-- Blue soft #B3CCFF
-- Blue pale #DCE6FB
-- Dark panel #161E2D
-- Footer #14213B
-- Button dark #1B2A4A
-- Surface bar #EDF0F5
+Situs adalah lembar kalender: garis tipis, sel siku berwarna pastel, angka tanggal besar. Hari menentukan warna.
 
-## Typography
+## Warna
 
-Figtree is the body/UI face. Be Vietnam Pro is the display face and is self-hosted as the local `bvp-400-latin.woff2` asset. Display text uses balanced wrapping, 40–76px fluid scale, 1.1 line-height, and -0.02em tracking. Body uses 16–18px with 1.4 line-height. Besley/Gantari are archived direction assets and are not active on marketing routes.
+- Canvas `#FBFCFE`, putih `#FFFFFF`, ink `#172338`, ink kedua `#454C5C`, muted `#5F6676`
+- Garis sel navy `#14213B` (`--rule`), garis kalender `#D7DEEA` dan `#E3E8F1`
+- Biru merek `#1E5BD8` untuk tombol utama, tautan, fokus
+- Pastel sel: biru `#C9DAFF`, persik `#FFD8BC`, ungu `#DCD0FF`, mint `#BFE8DA`, merah muda `#FFCFDF`, kuning `#FBE3A6`, toska `#BDE7EF`, karang `#FFCDBF`, langit `#C6E4F7`, nila `#D3D8FF`
+- Hari terbit artikel (`data-hari`): Senin kuning, Selasa persik, Rabu merah muda, Kamis mint, Jumat biru, Sabtu ungu, Minggu toska
+- Panel gelap `#161E2D`, kaki `#14213B`
 
-## Components
+## Huruf
 
-Use the reusable definitions in `website/design-system/component-catalog.md`, CSS variables in `website/design-system/tokens.css`, and machine-readable values in `website/design-system/tokens.json`. The original mark is under `website/design-system/brand-assets/` and mirrored in `marketing/public/brand/`.
+- Judul: Be Vietnam Pro 500 (`/fonts/bvp-500-latin.woff2`), jarak huruf -0,035em sampai -0,055em, tinggi baris 1,04 sampai 1,14. H1 beranda 62px, halaman dalam 56 sampai 60px, H2 46px, judul lembar laporan 68px.
+- Isi dan antarmuka: Figtree variabel, 17px di halaman, 18px di artikel. Tanpa huruf besar semua, tanpa label monospace.
+- Angka tanggal: Be Vietnam Pro 500, 46px di hub, 52 sampai 72px di kepala artikel, 76px di angka ringkas.
 
-## Responsive Behavior
+## Komponen (kelas di `public/styles.css` dan `public/articles.css`)
 
-The header is 73px desktop and 69px mobile. Hero is 660px at 1440 and 556px at 390. Feature cards use two columns on desktop, one on mobile. Resources become a snap carousel below 1024. Test at 1440 and 390 for overflow, focus, menu, forms, and readable illustration copy.
+- **Kalender pembuka** `.kal`: 7 kolom, 5 minggu, judul di tengah (kolom 3 sampai 5). Di bawah 960px judul pindah ke atas dan hanya sel berisi yang tampil (4 kolom, lalu 3 kolom).
+- **Pembuka halaman dalam** `.hero` + `.grid-bg`: lembar kalender kosong dengan enam sel pastel.
+- **Lembar bersel** `.lembar`, `.feature-grid`, `.resource-grid`: jarak 1px, tiap sel punya garis navy 1px, sudut siku, tanpa bayangan. Contoh antarmuka duduk di dasar sel dan diberi tulisan "Contoh tampilan".
+- **Tombol** `.btn`: sudut 10px, tebal 600. `-primary` biru, `-ghost` garis navy, `-soft` biru muda di panel gelap. Tidak ada tombol pill.
+- **Kepala** `.site-nav`: putih, tinggi 74px (64px di HP), menu di tengah, tombol di kanan. Di bawah 960px menu dibuka tombol dua garis.
+- **Hub artikel**: bilah tanggal berwarna sesuai hari di atas gambar. **Artikel**: kepala berwarna sesuai hari, tanggal besar, daftar isi menempel di kiri, garis navy di atas tiap H2.
+- **Tabel** `.kk-table`, `.status-table`: garis atas navy 2px, kepala kolom biru pastel, tanpa sudut bulat.
+- **Tanya jawab**: garis pemisah, tanda tambah biru. **Slot kosong** `.kal-slot`: garis putus-putus biru 3px, untuk ajakan utama.
+- **Kaki**: navy datar, siku.
 
-## Motion
+## Gaya lama yang tertanam di artikel
 
-Use short tile lift and arrow nudge transitions; no content should depend on scroll or animation. Disable transforms and animations for reduced motion.
+Berkas artikel membawa `<style>` sendiri (`kk-fig`, `kk-table`, `kk-cta`, `kk-embed`). `articles.css` menimpanya lewat awalan `.article-shell`, jadi artikel baru yang memakai pola lama tetap tampil dengan gaya baru. `scripts/hiasan-tanggal.mjs` (jalan di Dockerfile) memberi warna hari dan angka tanggal besar.
+
+## Ilustrasi
+
+Garis navy tebal, isian datar, objek dari `scripts/ilustrasi/ikon.mjs`. Bingkai siku, tanpa bayangan, latar garis kalender. Sel gambar di beranda (`public/kalender/`) dipotong dari ilustrasi artikel yang sudah tayang.
+
+## Dilarang
+
+Bayangan kartu, gradasi, sudut kartu bulat, tombol pill, label huruf besar berjarak lebar, ubin ikon mengambang, susunan mirip Buffer, em dash.
+
+## Gerak
+
+Hanya perubahan warna dan geser panah 3 sampai 4px. Semua mati untuk `prefers-reduced-motion`.
+
+## Uji
+
+1920, 1440, 1200, 1100, 960, 900, 850, 801, 768, 390, 360px: tanpa geser samping, menu HP, alat hitung, tanya jawab.
 
 ## Aplikasi (app.kelolakonten.com)
 
