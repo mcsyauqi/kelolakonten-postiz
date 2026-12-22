@@ -5,6 +5,8 @@ import { withSentryConfig } from '@sentry/nextjs';
 const nextConfig = {
   experimental: {
     proxyTimeout: 90_000,
+    // app/global-not-found.tsx: branded 404 for addresses outside every root layout
+    globalNotFound: true,
   },
   // Document-Policy header for browser profiling
   async headers() {

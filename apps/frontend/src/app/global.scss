@@ -27,7 +27,12 @@ body * {
   outline: none !important;
 }
 
-// The chat widget ships its own font stack
+// The chat widget ships its own colours and font stack
+body.light,
+body.dark {
+  --copilot-kit-primary-color: #1e5bd8;
+  --copilot-kit-contrast-color: #ffffff;
+}
 [class*='copilotKit'],
 [class*='copilotKit'] :not(code, pre, svg *) {
   font-family: inherit !important;

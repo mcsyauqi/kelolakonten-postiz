@@ -1,6 +1,8 @@
 'use client';
 import * as Sentry from '@sentry/nextjs';
-import NextError from 'next/error';
+import './global.scss';
+import { kelolaFont } from '@gitroom/frontend/app/fonts/kelola';
+import { ErrorScreen } from '@gitroom/frontend/components/layout/error.screen';
 import { useEffect } from 'react';
 
 export default function GlobalError({
@@ -16,8 +18,8 @@ export default function GlobalError({
   }, [error]);
   return (
     <html>
-      <body>
-        <NextError statusCode={0} />
+      <body className={`${kelolaFont} light text-textColor`}>
+        <ErrorScreen message="Application error: a client-side exception has occurred (see the browser console for more information)." />
       </body>
     </html>
   );

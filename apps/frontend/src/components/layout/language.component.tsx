@@ -137,7 +137,7 @@ export const LanguageComponent = () => {
       type="button"
       onClick={openModal}
       aria-label={t('change_language', 'Change Language')}
-      className="rounded-full overflow-hidden h-[22px] w-[22px] relative cursor-pointer"
+      className="rounded-full overflow-hidden h-[22px] w-[22px] relative ring-1 ring-newTableBorder cursor-pointer"
     >
       <ReactCountryFlag
         countryCode={getCountryCodeForFlag(currentLanguage)}
