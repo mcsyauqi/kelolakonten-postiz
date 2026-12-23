@@ -1,0 +1,79 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": ["laptop", "putar", "grafik", "chat"],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/tiktok-studio-hero.webp",
+  "alt": "Ilustrasi laptop di tengah lingkaran biru muda, dikelilingi ikon video, grafik naik, dan balon komentar pada latar gelap",
+  "og": "public/artikel/gambar/tiktok-studio-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/tiktok-studio-langkah.webp",
+  "judul": "Mulai di HP",
+  "sub": "Urutan dari Pusat Bantuan TikTok",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "ponsel", "judul": "Unduh aplikasinya", "teks": "Google Play atau App Store"},
+   {"ikon": "orang", "judul": "Masuk akun TikTok", "teks": "Akun lama, bukan akun baru"},
+   {"ikon": "tautan", "judul": "Dua aplikasi tertaut", "teks": "Bisa pindah tanpa masuk ulang"},
+   {"ikon": "kamera", "judul": "Izinkan akses", "teks": "Kamera, mikrofon, foto, video"}
+  ],
+  "alt": "Empat langkah memulai TikTok Studio di HP: unduh dari Google Play atau App Store, masuk dengan akun TikTok yang sudah ada, kedua aplikasi tertaut sehingga bisa berpindah tanpa masuk ulang, lalu izinkan akses kamera, mikrofon, foto, dan video"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/tiktok-studio-menu.webp",
+  "judul": "Enam bagian TikTok Studio",
+  "sub": "Menurut Pusat Bantuan TikTok",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "lampu", "judul": "Beranda", "teks": "Cari ide dari tren dan inspirasi"},
+   {"ikon": "grafik", "judul": "Analitik", "teks": "Performa akun dan tiap video"},
+   {"ikon": "kamera", "judul": "Buat", "teks": "Subtitel, AutoCut, foto, unggah"},
+   {"ikon": "koin", "judul": "Monetisasi", "teks": "Reward, saldo, dan program"},
+   {"ikon": "daftar", "judul": "Kelola", "teks": "Postingan dan komentar"},
+   {"ikon": "surat", "judul": "Kotak masuk", "teks": "Notifikasi, bukan DM"}
+  ],
+  "alt": "Papan enam bagian TikTok Studio: Beranda untuk mencari ide dari tren dan inspirasi, Analitik untuk performa akun dan video, Buat untuk subtitel, AutoCut, editor foto, dan unggah, Monetisasi untuk reward, saldo, dan program, Kelola untuk postingan dan komentar, Kotak masuk untuk notifikasi dan bukan DM"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/tiktok-studio-banding.webp",
+  "judul": "Buka aplikasi yang mana?",
+  "sub": "Satu akun, dua kegunaan",
+  "latar": "grid",
+  "kiri": {
+   "label": "TikTok",
+   "ikon": "ponsel",
+   "ikon2": "hati",
+   "aksen": "violet",
+   "poin": ["Menonton dan mencari video", "Membalas DM pembeli", "Rekam dan unggah cepat", "Memotong durasi video"]
+  },
+  "kanan": {
+   "label": "TikTok Studio",
+   "ikon": "grafik",
+   "ikon2": "daftar",
+   "aksen": "blue",
+   "poin": ["Membaca analitik", "Menyaring semua komentar", "Mengatur banyak postingan", "Memantau reward"]
+  },
+  "alt": "Perbandingan aplikasi TikTok dan TikTok Studio: TikTok untuk menonton dan mencari video, membalas DM pembeli, rekam dan unggah cepat, serta memotong durasi video; TikTok Studio untuk membaca analitik, menyaring semua komentar, mengatur banyak postingan, dan memantau reward"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/tiktok-studio-rutin.webp",
+  "judul": "Lima hari, lima tugas",
+  "sub": "Saran Kelola Konten untuk akun usaha",
+  "label": "Rutinitas TikTok Studio",
+  "baris": [
+   {"hari": "Senin", "ikon": "grafik", "judul": "Baca analitik", "teks": "Catat satu keputusan"},
+   {"hari": "Selasa", "ikon": "lampu", "judul": "Pilih tiga ide", "teks": "Dari Inspirasi dan komentar"},
+   {"hari": "Rabu", "ikon": "kamera", "judul": "Rekam sekaligus", "teks": "Tiga video dalam satu sesi"},
+   {"hari": "Kamis", "ikon": "laptop", "judul": "Unggah dan jadwalkan", "teks": "Lewat versi web"},
+   {"hari": "Jumat", "ikon": "chat", "judul": "Bereskan komentar", "teks": "Saring yang berisi pertanyaan"}
+  ],
+  "alt": "Rutinitas lima hari memakai TikTok Studio: Senin membaca analitik dan mencatat satu keputusan, Selasa memilih tiga ide dari Inspirasi dan komentar, Rabu merekam tiga video dalam satu sesi, Kamis mengunggah dan menjadwalkan lewat versi web, Jumat membereskan komentar yang berisi pertanyaan"
+ }
+]
