@@ -1,0 +1,57 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["toa", "tautan", "chat", "tas"],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cta-adalah-hero.webp",
+  "alt": "Ilustrasi toa kuning di atas lingkaran hijau, dikelilingi ikon tautan, balon chat, dan tas belanja",
+  "og": "public/artikel/gambar/cta-adalah-og.png"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/cta-adalah-tingkat.webp",
+  "judul": "Tiga tingkat ajakan",
+  "sub": "Sesuaikan dengan kesiapan orang",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "hati", "judul": "Ringan", "teks": "Baru kenal: simpan, jawab, bagikan"},
+   {"ikon": "tautan", "judul": "Sedang", "teks": "Membandingkan: buka tautan, tanya DM"},
+   {"ikon": "tas", "judul": "Tegas", "teks": "Siap membeli: pesan, daftar, bayar"}
+  ],
+  "alt": "Tiga tingkat CTA: ringan untuk orang yang baru kenal berupa simpan, jawab, dan bagikan; sedang untuk yang membandingkan berupa buka tautan dan tanya lewat DM; tegas untuk yang siap membeli berupa pesan, daftar, dan bayar"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/cta-adalah-langkah.webp",
+  "judul": "Menulis CTA",
+  "sub": "Empat langkah, dua kalimat hasilnya",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "target", "judul": "Pilih satu tindakan", "teks": "Paling dekat dengan tujuan"},
+   {"ikon": "pensil", "judul": "Mulai dengan kata kerja", "teks": "Chat, simpan, pilih, coba"},
+   {"ikon": "jam", "judul": "Beri alasan yang nyata", "teks": "Waktu, jumlah, atau manfaat"},
+   {"ikon": "lokasi", "judul": "Sebut jalannya", "teks": "Tombol profil, bio, atau DM"}
+  ],
+  "alt": "Empat langkah menulis CTA: pilih satu tindakan yang paling dekat dengan tujuan, mulai dengan kata kerja seperti chat, simpan, pilih, dan coba, beri alasan nyata berupa waktu, jumlah, atau manfaat, lalu sebut jalannya lewat tombol profil, bio, atau DM"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/cta-adalah-letak.webp",
+  "judul": "Letak CTA per format",
+  "sub": "Praktik Kelola Konten",
+  "latar": "grid",
+  "mulai": 1,
+  "kartu": [
+   {"ikon": "dokumen", "judul": "Caption", "teks": "Kalimat terakhir, promo di baris 1"},
+   {"ikon": "foto", "judul": "Carousel", "teks": "Slide terakhir, satu ajakan"},
+   {"ikon": "putar", "judul": "Reels, TikTok", "teks": "Suara dan teks sebelum selesai"},
+   {"ikon": "stiker", "judul": "Story", "teks": "Stiker tautan berteks jelas"},
+   {"ikon": "orang", "judul": "Bio", "teks": "Tepat di atas tautan"},
+   {"ikon": "toa", "judul": "Iklan", "teks": "Tombol sesuai halaman tujuan"}
+  ],
+  "alt": "Letak CTA per format: caption di kalimat terakhir dan baris pertama untuk promo, carousel di slide terakhir dengan satu ajakan, Reels dan TikTok lewat suara dan teks sebelum video selesai, Story memakai stiker tautan berteks jelas, bio tepat di atas tautan, dan iklan memakai tombol yang sesuai halaman tujuan"
+ }
+]
