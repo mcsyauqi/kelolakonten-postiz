@@ -1,0 +1,82 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": ["chat", "toa", "hati", "jam"],
+  "aksen": "orange",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/soft-selling-dan-hard-selling-hero.webp",
+  "alt": "Ilustrasi dua sisi: balon percakapan dan ikon hati di sisi terang, toa dan jam di sisi oranye, dihubungkan panah putus-putus",
+  "og": "public/artikel/gambar/soft-selling-dan-hard-selling-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/soft-selling-dan-hard-selling-banding.webp",
+  "judul": "Halus atau tegas?",
+  "sub": "Dilihat dari cara membuka dan mengajak",
+  "latar": "grid",
+  "tengah": "VS",
+  "kiri": {
+   "label": "Soft selling",
+   "ikon": "chat",
+   "ikon2": "hati",
+   "aksen": "teal",
+   "poin": ["Buka dengan masalah pembaca", "Memberi tips atau cerita", "Ajakan ringan: simpan, tanya", "Untuk yang baru kenal"]
+  },
+  "kanan": {
+   "label": "Hard selling",
+   "ikon": "toa",
+   "ikon2": "jam",
+   "aksen": "orange",
+   "poin": ["Buka dengan harga atau promo", "Ada batas waktu atau jumlah", "Ajakan tegas: pesan sekarang", "Untuk yang siap membeli"]
+  },
+  "alt": "Perbandingan soft selling dan hard selling: soft selling membuka dengan masalah pembaca, memberi tips atau cerita, memakai ajakan ringan seperti simpan dan tanya, cocok untuk orang yang baru kenal; hard selling membuka dengan harga atau promo, punya batas waktu atau jumlah, memakai ajakan tegas pesan sekarang, cocok untuk orang yang siap membeli"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/soft-selling-dan-hard-selling-kapan.webp",
+  "judul": "Pilih sesuai keadaan",
+  "sub": "Saran praktik Kelola Konten",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "roket", "judul": "Akun baru", "teks": "Halus dulu, bangun percaya"},
+   {"ikon": "koin", "judul": "Barang mahal", "teks": "Halus lebih lama, beri perbandingan"},
+   {"ikon": "tas", "judul": "Barang harian", "teks": "Tegas boleh lebih sering"},
+   {"ikon": "jam", "judul": "Promo terbatas", "teks": "Tegas, sebut tanggal akhirnya"},
+   {"ikon": "orang", "judul": "Pelanggan lama", "teks": "Boleh langsung ke penawaran"},
+   {"ikon": "chat", "judul": "Ada keluhan", "teks": "Tunda jualan, bereskan dulu"}
+  ],
+  "alt": "Papan enam keadaan: akun baru mulai dari pendekatan halus; barang mahal butuh pendekatan halus lebih lama dengan perbandingan; barang harian boleh lebih sering tegas; promo terbatas memakai pendekatan tegas dengan tanggal akhir; pelanggan lama boleh langsung ke penawaran; saat ada keluhan tunda jualan dan bereskan dulu"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/soft-selling-dan-hard-selling-minggu.webp",
+  "judul": "Empat halus, satu tegas",
+  "sub": "Contoh usaha katering",
+  "label": "Rencana satu minggu",
+  "baris": [
+   {"hari": "Senin", "ikon": "lampu", "judul": "Tips bekal 10 menit", "teks": "Halus"},
+   {"hari": "Selasa", "ikon": "kamera", "judul": "Dapur di jam 5 pagi", "teks": "Halus"},
+   {"hari": "Rabu", "ikon": "bintang", "judul": "Cerita satu pelanggan", "teks": "Halus"},
+   {"hari": "Kamis", "ikon": "chat", "judul": "Tanya menu favorit", "teks": "Halus"},
+   {"hari": "Jumat", "ikon": "toa", "judul": "Paket minggu depan", "teks": "Tegas: harga dan batas pesan"}
+  ],
+  "alt": "Contoh rencana satu minggu usaha katering: Senin tips bekal 10 menit, Selasa suasana dapur jam 5 pagi, Rabu cerita satu pelanggan, Kamis bertanya menu favorit, semuanya halus; Jumat penawaran tegas paket minggu depan dengan harga dan batas pesan"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/soft-selling-dan-hard-selling-aturan.webp",
+  "judul": "Promo tegas yang tetap bersih",
+  "sub": "UU Nomor 8 Tahun 1999",
+  "latar": "grid",
+  "kartu": [
+   {"ikon": "koin", "judul": "Diskon nyata", "teks": "Pasal 9 dan 10: tidak menyesatkan soal harga"},
+   {"ikon": "grafik", "judul": "Harga tidak dinaikkan dulu", "teks": "Pasal 11: larangan sebelum obral"},
+   {"ikon": "jam", "judul": "Batas waktu ditepati", "teks": "Pasal 12: waktu dan jumlah sesuai iklan"},
+   {"ikon": "hadiah", "judul": "Hadiah diberikan", "teks": "Pasal 13: sesuai yang dijanjikan"},
+   {"ikon": "centang", "judul": "Tidak memaksa", "teks": "Pasal 15: tanpa paksaan atau gangguan"}
+  ],
+  "alt": "Lima aturan promo dari UU Nomor 8 Tahun 1999: diskon harus nyata menurut pasal 9 dan 10, harga tidak dinaikkan sebelum obral menurut pasal 11, batas waktu dan jumlah ditepati menurut pasal 12, hadiah diberikan sesuai janji menurut pasal 13, dan tidak memaksa menurut pasal 15"
+ }
+]
