@@ -1,0 +1,60 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["toa", "ponsel", "chat", "orang"],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/saluran-whatsapp-hero.webp",
+  "alt": "Ilustrasi pengeras suara di tengah lingkaran hijau dengan ikon ponsel, gelembung chat, dan orang di sekelilingnya",
+  "og": "public/artikel/gambar/saluran-whatsapp-og.png"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/saluran-whatsapp-banding.webp",
+  "judul": "Pakai yang mana?",
+  "sub": "Tentukan dari jenis balasannya",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "toa", "judul": "Saluran", "teks": "Kabar terbuka, balasan hanya reaksi dan polling"},
+   {"ikon": "surat", "judul": "Daftar siaran", "teks": "Sampai 256 kontak, balasan masuk chat pribadi"},
+   {"ikon": "chat", "judul": "Grup", "teks": "Sampai 1.024 anggota, semua bisa berdiskusi"}
+  ],
+  "alt": "Tiga pilihan di WhatsApp: saluran untuk kabar terbuka dengan balasan hanya reaksi dan polling, daftar siaran sampai 256 kontak dengan balasan masuk chat pribadi, dan grup sampai 1.024 anggota yang semuanya bisa berdiskusi"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "out": "public/artikel/gambar/saluran-whatsapp-isi.webp",
+  "judul": "Enam isi untuk saluran",
+  "sub": "Contoh untuk usaha kecil",
+  "latar": "grid",
+  "kartu": [
+   {"ikon": "daftar", "judul": "Menu atau stok", "teks": "Apa yang tersedia hari ini"},
+   {"ikon": "jam", "judul": "Jam buka", "teks": "Perubahan jadwal dan libur"},
+   {"ikon": "hadiah", "judul": "Promo", "teks": "Lengkap dengan tanggalnya"},
+   {"ikon": "lampu", "judul": "Tips pakai", "teks": "Cara merawat atau menyajikan"},
+   {"ikon": "centang", "judul": "Polling", "teks": "Pilih rasa atau warna baru"},
+   {"ikon": "kamera", "judul": "Di balik layar", "teks": "Proses membuat produk"}
+  ],
+  "alt": "Enam isi untuk saluran: menu atau stok hari ini, perubahan jam buka dan libur, promo lengkap dengan tanggalnya, tips merawat atau menyajikan, polling memilih rasa atau warna baru, dan proses membuat produk di balik layar"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/saluran-whatsapp-jadwal.webp",
+  "judul": "Lima kabar seminggu",
+  "sub": "Contoh katering rumahan",
+  "label": "Rencana saluran",
+  "latar": "biru",
+  "tinggiHari": 72,
+  "baris": [
+   {"hari": "Senin", "ikon": "daftar", "judul": "Menu satu minggu", "teks": "Satu gambar, harga jelas"},
+   {"hari": "Selasa", "ikon": "kamera", "judul": "Video dapur 30 detik", "teks": "Proses memasak"},
+   {"hari": "Rabu", "ikon": "centang", "judul": "Polling rasa", "teks": "Dua pilihan saja"},
+   {"hari": "Kamis", "ikon": "lampu", "judul": "Tips menghangatkan", "teks": "Teks pendek"},
+   {"hari": "Jumat", "ikon": "hadiah", "judul": "Hasil polling", "teks": "Buka pesanan pekan depan"}
+  ],
+  "alt": "Jadwal saluran katering rumahan: Senin menu satu minggu, Selasa video dapur 30 detik, Rabu polling rasa dengan dua pilihan, Kamis tips menghangatkan, Jumat hasil polling dan buka pesanan pekan depan"
+ }
+]
