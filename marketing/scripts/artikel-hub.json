@@ -590,5 +590,30 @@
     "label": "Instagram",
     "judul": "Giveaway Instagram",
     "ringkasan": "Aturan Instagram, izin undian, pajak hadiah, contoh syarat, dan alternatif tanpa mengundi pemenang."
+  },
+  "rate-card": {
+    "label": "Kerja sama kreator",
+    "judul": "Rate card",
+    "ringkasan": "Isi rate card, contoh hitungan tarif dalam rupiah, biaya hak pakai iklan, dan cara membandingkan dua penawaran kreator."
+  },
+  "cara-live-instagram": {
+    "label": "Instagram",
+    "judul": "Live Instagram",
+    "ringkasan": "Syarat, langkah live dari HP dan laptop, cara menjadwalkan, mengundang tamu, serta susunan siaran 30 menit."
+  },
+  "broadcast-channel-instagram": {
+    "label": "Instagram",
+    "judul": "Broadcast channel Instagram",
+    "ringkasan": "Syarat, langkah membuat saluran, cara mengundang anggota, contoh jadwal dua minggu, dan cara mengukur hasilnya."
+  },
+  "cara-duet-tiktok": {
+    "label": "TikTok",
+    "judul": "Duet dan Stitch TikTok",
+    "ringkasan": "Langkah duet dan Stitch, alasan tombolnya hilang, pengaturan izin, aturan musik untuk bisnis, dan contoh naskah."
+  },
+  "cara-menyembunyikan-like-instagram": {
+    "label": "Instagram",
+    "judul": "Menyembunyikan like Instagram",
+    "ringkasan": "Langkah menutup jumlah suka di postingan sendiri dan akun lain, yang tetap terlihat, serta cara mengujinya untuk bisnis."
   }
 }
