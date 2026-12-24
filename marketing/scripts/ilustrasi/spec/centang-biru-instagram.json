@@ -1,0 +1,121 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": [
+   "ponsel",
+   "centang",
+   "orang",
+   "gembok"
+  ],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/centang-biru-instagram-hero.webp",
+  "alt": "Ilustrasi ponsel di sebelah kiri dengan panah menuju tanda centang besar, ditemani ikon orang dan gembok",
+  "og": "public/artikel/gambar/centang-biru-instagram-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/centang-biru-jalur.webp",
+  "judul": "Dua jalur centang biru",
+  "sub": "Per 24 Desember 2026",
+  "latar": "pucat",
+  "kiri": {
+   "label": "Ajukan gratis",
+   "ikon": "bintang",
+   "ikon2": "dokumen",
+   "aksen": "blue",
+   "poin": [
+    "Untuk tokoh dan merek yang dikenal",
+    "Tanpa biaya",
+    "Jawaban sampai 30 hari",
+    "Bisa ditolak"
+   ]
+  },
+  "kanan": {
+   "label": "Berlangganan",
+   "ikon": "koin",
+   "ikon2": "kalender",
+   "aksen": "orange",
+   "poin": [
+    "Untuk akun yang memenuhi syarat",
+    "Dibayar berkala",
+    "Identitas diperiksa",
+    "Hilang saat berhenti"
+   ]
+  },
+  "alt": "Perbandingan dua jalur centang biru: ajukan gratis berisi untuk tokoh dan merek yang dikenal, tanpa biaya, jawaban sampai 30 hari, bisa ditolak; berlangganan berisi untuk akun yang memenuhi syarat, dibayar berkala, identitas diperiksa, hilang saat berhenti"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "mulai": 0,
+  "out": "public/artikel/gambar/centang-biru-syarat.webp",
+  "judul": "Empat syarat jalur gratis",
+  "sub": "Akun tanpa langganan",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "orang",
+    "judul": "Autentik",
+    "teks": "Orang atau usaha nyata"
+   },
+   {
+    "ikon": "target",
+    "judul": "Unik",
+    "teks": "Satu akun resmi"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Lengkap",
+    "teks": "Publik, ada bio dan foto"
+   },
+   {
+    "ikon": "cari",
+    "judul": "Terkenal",
+    "teks": "Banyak dicari, diliput media"
+   }
+  ],
+  "alt": "Empat syarat centang biru gratis: autentik (orang atau usaha nyata), unik (satu akun resmi), lengkap (publik, ada bio dan foto), terkenal (banyak dicari, diliput media)"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/centang-biru-langkah.webp",
+  "judul": "Alur berlangganan",
+  "sub": "Meta Verified untuk kreator",
+  "latar": "biru",
+  "langkah": [
+   {
+    "ikon": "ponsel",
+    "judul": "Buka menu",
+    "teks": "Pilih Verifikasi Meta"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Pilih profil",
+    "teks": "Satu atau dua profil"
+   },
+   {
+    "ikon": "koin",
+    "judul": "Bayar",
+    "teks": "Lewat toko aplikasi"
+   },
+   {
+    "ikon": "gembok",
+    "judul": "Amankan akun",
+    "teks": "Aktifkan dua faktor"
+   },
+   {
+    "ikon": "pensil",
+    "judul": "Cek profil",
+    "teks": "Nama dan foto sesuai"
+   },
+   {
+    "ikon": "dokumen",
+    "judul": "Kirim identitas",
+    "teks": "Foto depan dan belakang"
+   }
+  ],
+  "alt": "Enam langkah berlangganan Meta Verified untuk kreator: buka menu (pilih verifikasi meta), pilih profil (satu atau dua profil), bayar (lewat toko aplikasi), amankan akun (aktifkan dua faktor), cek profil (nama dan foto sesuai), kirim identitas (foto depan dan belakang)"
+ }
+]
