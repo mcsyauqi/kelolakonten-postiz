@@ -1,0 +1,53 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["pensil", "dokumen", "chat", "lampu"],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/copywriting-adalah-hero.webp",
+  "alt": "Ilustrasi pensil besar di atas lingkaran ungu, dikelilingi ikon lembar dokumen, balon chat, dan lampu ide",
+  "og": "public/artikel/gambar/copywriting-adalah-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/copywriting-adalah-banding.webp",
+  "judul": "Copywriting atau content writing?",
+  "sub": "Tugasnya berbeda, sering dipakai bersama",
+  "latar": "pucat",
+  "kiri": {"label": "Copywriting", "ikon": "toa", "ikon2": "tas", "aksen": "violet", "poin": ["Mengajak bertindak", "Pendek dan padat", "Iklan, tombol, halaman produk", "Diukur dari klik dan pesanan"]},
+  "kanan": {"label": "Content writing", "ikon": "dokumen", "ikon2": "lampu", "aksen": "teal", "poin": ["Menjelaskan dan mengajari", "Lebih panjang", "Artikel, panduan, naskah edukasi", "Diukur dari pembaca dan waktu baca"]},
+  "alt": "Perbandingan copywriting dan content writing: copywriting mengajak bertindak, pendek dan padat, dipakai di iklan, tombol, dan halaman produk, diukur dari klik dan pesanan; content writing menjelaskan dan mengajari, lebih panjang, dipakai di artikel, panduan, dan naskah edukasi, diukur dari pembaca dan waktu baca"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/copywriting-adalah-aida.webp",
+  "judul": "AIDA untuk sambal botolan",
+  "sub": "Satu kalimat untuk tiap tahap",
+  "latar": "grid",
+  "kartu": [
+   {"ikon": "mata", "judul": "Attention", "teks": "Sambal roa yang tidak bikin nasi berminyak"},
+   {"ikon": "lampu", "judul": "Interest", "teks": "Ikannya diasap dulu, minyaknya ditiriskan"},
+   {"ikon": "hati", "judul": "Desire", "teks": "Tinggal sendok, makan siang beres"},
+   {"ikon": "tas", "judul": "Action", "teks": "Pesan lewat WhatsApp, kirim besok pagi"}
+  ],
+  "alt": "Contoh AIDA untuk sambal botolan: Attention, sambal roa yang tidak bikin nasi berminyak; Interest, ikannya diasap dulu dan minyaknya ditiriskan; Desire, tinggal sendok, makan siang beres; Action, pesan lewat WhatsApp, kirim besok pagi"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/copywriting-adalah-langkah.webp",
+  "judul": "Menulis copy dalam enam langkah",
+  "sub": "Tiga langkah pertama belum menulis",
+  "latar": "pucat",
+  "langkah": [
+   {"ikon": "chat", "judul": "Kumpulkan kata pembeli", "teks": "Dari chat dan ulasan"},
+   {"ikon": "target", "judul": "Pilih satu pesan", "teks": "Satu manfaat utama"},
+   {"ikon": "dokumen", "judul": "Catat buktinya", "teks": "Angka, bahan, garansi"},
+   {"ikon": "pensil", "judul": "Tulis lima versi", "teks": "Cepat, tanpa diedit"},
+   {"ikon": "silang", "judul": "Pangkas", "teks": "Buang kata yang kosong"},
+   {"ikon": "grafik", "judul": "Uji dua versi", "teks": "Simpan yang menang"}
+  ],
+  "alt": "Enam langkah menulis copy: kumpulkan kata pembeli dari chat dan ulasan, pilih satu pesan utama, catat bukti berupa angka, bahan, dan garansi, tulis lima versi cepat tanpa diedit, pangkas kata yang kosong, lalu uji dua versi dan simpan yang menang"
+ }
+]
