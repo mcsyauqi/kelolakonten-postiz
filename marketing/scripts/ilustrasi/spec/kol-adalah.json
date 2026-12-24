@@ -1,0 +1,55 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": ["orang", "bintang", "toa", "chat"],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/kol-adalah-hero.webp",
+  "alt": "Ilustrasi dua orang di atas meja putih berlatar biru, diapit ikon bintang dan toa, dengan balon chat di sudut kanan atas",
+  "og": "public/artikel/gambar/kol-adalah-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/kol-adalah-banding.webp",
+  "judul": "KOL atau influencer?",
+  "sub": "Beda utamanya ada pada sumber kepercayaan",
+  "latar": "pucat",
+  "kiri": {"label": "KOL", "ikon": "bintang", "ikon2": "dokumen", "aksen": "blue", "poin": ["Dikenal karena keahlian", "Tidak wajib aktif di medsos", "Kuat untuk produk yang perlu penjelasan", "Audiens lebih sempit"]},
+  "kanan": {"label": "Influencer", "ikon": "hati", "ikon2": "ponsel", "aksen": "orange", "poin": ["Dikenal lewat kontennya", "Tumbuh di media sosial", "Kuat untuk gaya hidup dan tren", "Audiens lebih luas"]},
+  "alt": "Perbandingan KOL dan influencer: KOL dikenal karena keahlian, tidak wajib aktif di media sosial, kuat untuk produk yang perlu penjelasan, dan beraudiens lebih sempit; influencer dikenal lewat kontennya, tumbuh di media sosial, kuat untuk gaya hidup dan tren, dan beraudiens lebih luas"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/kol-adalah-langkah.webp",
+  "judul": "Alur kerja sama KOL",
+  "sub": "Dari tujuan sampai evaluasi",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "target", "judul": "Satu tujuan", "teks": "Kenal, percaya, atau beli"},
+   {"ikon": "cari", "judul": "Saring calon", "teks": "Baca isi dan komentarnya"},
+   {"ikon": "dokumen", "judul": "Brief dan perjanjian", "teks": "Fakta, larangan, hak pakai"},
+   {"ikon": "mata", "judul": "Periksa draf", "teks": "Klaim dan label iklan"},
+   {"ikon": "kalender", "judul": "Tayang", "teks": "Admin siap membalas"},
+   {"ikon": "grafik", "judul": "Hitung hasil", "teks": "Biaya per pesanan"}
+  ],
+  "alt": "Enam langkah kerja sama KOL: tentukan satu tujuan yaitu kenal, percaya, atau beli; saring calon dengan membaca isi dan komentarnya; susun brief dan perjanjian berisi fakta, larangan, dan hak pakai; periksa klaim dan label iklan pada draf; tayang saat admin siap membalas; lalu hitung biaya per pesanan"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/kol-adalah-saring.webp",
+  "judul": "Menyaring calon KOL",
+  "sub": "Enam hal yang bisa dicek sendiri",
+  "latar": "pucat",
+  "mulai": 2,
+  "kartu": [
+   {"ikon": "bintang", "judul": "Keahlian", "teks": "Ada bukti kerja, bukan sekadar gelar di bio"},
+   {"ikon": "chat", "judul": "Komentar", "teks": "Pertanyaan nyata, bukan emoji beruntun"},
+   {"ikon": "orang", "judul": "Audiens", "teks": "Kota dan usia cocok dengan pembeli"},
+   {"ikon": "toa", "judul": "Porsi iklan", "teks": "Konten biasa masih lebih banyak"},
+   {"ikon": "toko", "judul": "Pesaing", "teks": "Tidak baru saja memuji merek sebelah"},
+   {"ikon": "centang", "judul": "Rekam jejak", "teks": "Tepat waktu dan jujur soal data"}
+  ],
+  "alt": "Enam hal untuk menyaring calon KOL: keahlian yang punya bukti kerja, komentar berisi pertanyaan nyata, audiens yang kota dan usianya cocok, porsi iklan yang tidak mendominasi, tidak baru saja memuji merek pesaing, dan rekam jejak tepat waktu serta jujur soal data"
+ }
+]
