@@ -1,0 +1,60 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": ["foto", "pensil", "kilau", "kaos"],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/moodboard-hero.webp",
+  "alt": "Ilustrasi bingkai foto di kiri dan pensil besar di latar ungu di kanan, dihubungkan panah putus-putus",
+  "og": "public/artikel/gambar/moodboard-og.png"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "out": "public/artikel/gambar/moodboard-isi.webp",
+  "judul": "Isi satu moodboard",
+  "sub": "Cukup satu halaman",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "chat", "judul": "Kata suasana", "teks": "4 sampai 5 kata"},
+   {"ikon": "foto", "judul": "Gambar acuan", "teks": "6 sampai 10, beri alasan"},
+   {"ikon": "kilau", "judul": "Warna", "teks": "3 sampai 5, tulis kodenya"},
+   {"ikon": "dokumen", "judul": "Huruf", "teks": "Satu judul, satu isi"},
+   {"ikon": "kaos", "judul": "Tekstur", "teks": "Kain, kayu, atau kertas"},
+   {"ikon": "silang", "judul": "Larangan", "teks": "Tiga hal yang dihindari"}
+  ],
+  "alt": "Enam isi moodboard: 4 sampai 5 kata suasana, 6 sampai 10 gambar acuan dengan alasan, 3 sampai 5 warna beserta kodenya, satu huruf judul dan satu huruf isi, tekstur kain, kayu, atau kertas, serta tiga hal yang dihindari"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/moodboard-langkah.webp",
+  "judul": "Enam langkah membuat papan",
+  "sub": "Total sekitar satu jam",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "target", "judul": "Tentukan proyek", "teks": "5 menit"},
+   {"ikon": "chat", "judul": "Pilih kata", "teks": "10 menit"},
+   {"ikon": "foto", "judul": "Kumpulkan bahan", "teks": "20 menit"},
+   {"ikon": "silang", "judul": "Sisihkan", "teks": "10 menit"},
+   {"ikon": "daftar", "judul": "Susun", "teks": "10 menit"},
+   {"ikon": "pensil", "judul": "Beri catatan", "teks": "10 menit"}
+  ],
+  "alt": "Enam langkah membuat moodboard: tentukan proyek 5 menit, pilih kata 10 menit, kumpulkan bahan 20 menit, sisihkan 10 menit, susun 10 menit, dan beri catatan 10 menit"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/moodboard-terjemah.webp",
+  "judul": "Dari papan ke produksi",
+  "sub": "Contoh keputusan Roti Senja",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "lampu", "judul": "Hangat", "teks": "Cahaya jendela dari samping, tanpa lampu kilat"},
+   {"ikon": "jam", "judul": "Pelan", "teks": "Potongan video 2 sampai 3 detik"},
+   {"ikon": "kaos", "judul": "Buatan tangan", "teks": "Latar kain linen, tangan boleh terlihat"},
+   {"ikon": "centang", "judul": "Jujur", "teks": "Tampilkan harga dan ukuran asli"}
+  ],
+  "alt": "Empat kata suasana Roti Senja dan keputusannya: hangat menjadi cahaya jendela dari samping tanpa lampu kilat, pelan menjadi potongan video 2 sampai 3 detik, buatan tangan menjadi latar kain linen dengan tangan boleh terlihat, jujur menjadi harga dan ukuran asli yang ditampilkan"
+ }
+]
