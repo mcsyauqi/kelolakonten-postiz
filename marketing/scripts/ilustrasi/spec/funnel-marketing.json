@@ -1,0 +1,58 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": ["corong", "mata", "tas", "hati"],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/funnel-marketing-hero.webp",
+  "alt": "Ilustrasi berlatar gelap dengan corong di tengah, dikelilingi ikon mata, tas belanja, dan hati",
+  "og": "public/artikel/gambar/funnel-marketing-og.png"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/funnel-tahap.webp",
+  "judul": "Lima tahap funnel",
+  "sub": "Pertanyaan calon pembeli di tiap tahap",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "mata", "judul": "Kesadaran", "teks": "Ini siapa, dan apa gunanya buat saya?"},
+   {"ikon": "cari", "judul": "Pertimbangan", "teks": "Apa bedanya dengan yang lain?"},
+   {"ikon": "tas", "judul": "Keputusan", "teks": "Aman tidak kalau saya bayar sekarang?"},
+   {"ikon": "kalender", "judul": "Pembelian ulang", "teks": "Kapan saya butuh lagi?"},
+   {"ikon": "hati", "judul": "Rekomendasi", "teks": "Siapa teman saya yang perlu ini?"}
+  ],
+  "alt": "Lima tahap funnel dan pertanyaannya: kesadaran, ini siapa dan apa gunanya buat saya; pertimbangan, apa bedanya dengan yang lain; keputusan, aman tidak kalau saya bayar sekarang; pembelian ulang, kapan saya butuh lagi; rekomendasi, siapa teman saya yang perlu ini"
+ },
+ {
+  "template": "langkah",
+  "kolom": 1,
+  "out": "public/artikel/gambar/funnel-bocor.webp",
+  "judul": "Hitung dari tahap ke tahap",
+  "sub": "Contoh angka toko tanaman",
+  "latar": "biru",
+  "langkah": [
+   {"ikon": "mata", "judul": "10.000 penonton", "teks": "Melihat video dalam sebulan"},
+   {"ikon": "orang", "judul": "1.000 kunjungan profil", "teks": "10% dari penonton"},
+   {"ikon": "chat", "judul": "100 chat", "teks": "10% dari kunjungan profil"},
+   {"ikon": "tas", "judul": "25 pesanan", "teks": "25% dari chat"}
+  ],
+  "alt": "Contoh hitungan funnel toko tanaman: 10.000 penonton dalam sebulan, 1.000 kunjungan profil atau 10 persen dari penonton, 100 chat atau 10 persen dari kunjungan profil, dan 25 pesanan atau 25 persen dari chat"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/funnel-langkah.webp",
+  "judul": "Funnel pertama dalam satu sore",
+  "sub": "Pakai data bulan lalu",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "tas", "judul": "Pilih satu produk", "teks": "Dan satu jenis pembeli"},
+   {"ikon": "chat", "judul": "Catat pertanyaan", "teks": "Dari chat dan komentar"},
+   {"ikon": "stiker", "judul": "Tempelkan konten", "teks": "Lihat tahap yang kosong"},
+   {"ikon": "grafik", "judul": "Hitung persentase", "teks": "Antar tahap"},
+   {"ikon": "gear", "judul": "Perbaiki satu titik", "teks": "Selama dua minggu"}
+  ],
+  "alt": "Lima langkah membuat funnel: pilih satu produk dan satu jenis pembeli, catat pertanyaan dari chat dan komentar, tempelkan konten untuk melihat tahap yang kosong, hitung persentase antar tahap, lalu perbaiki satu titik selama dua minggu"
+ }
+]
