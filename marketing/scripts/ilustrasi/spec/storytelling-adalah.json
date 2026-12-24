@@ -1,0 +1,94 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": [
+   "chat",
+   "pensil",
+   "lampu",
+   "hati"
+  ],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/storytelling-adalah-hero.webp",
+  "alt": "Ilustrasi gelembung percakapan besar di tengah lingkaran biru dengan pensil, lampu ide, dan hati di sekelilingnya",
+  "og": "public/artikel/gambar/storytelling-adalah-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/storytelling-kerangka.webp",
+  "judul": "Kerangka lima bagian",
+  "sub": "Pakai untuk satu kejadian",
+  "latar": "biru",
+  "langkah": [
+   {
+    "ikon": "orang",
+    "judul": "Tokoh",
+    "teks": "Satu orang yang jelas"
+   },
+   {
+    "ikon": "target",
+    "judul": "Keinginan",
+    "teks": "Apa yang ingin dicapai"
+   },
+   {
+    "ikon": "silang",
+    "judul": "Hambatan",
+    "teks": "Apa yang salah"
+   },
+   {
+    "ikon": "gear",
+    "judul": "Keputusan",
+    "teks": "Apa yang dicoba"
+   },
+   {
+    "ikon": "centang",
+    "judul": "Perubahan",
+    "teks": "Apa yang kini berbeda"
+   }
+  ],
+  "alt": "Kerangka storytelling lima bagian: tokoh (satu orang yang jelas), keinginan (apa yang ingin dicapai), hambatan (apa yang salah), keputusan (apa yang dicoba), perubahan (apa yang kini berbeda)"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "mulai": 0,
+  "out": "public/artikel/gambar/storytelling-bahan.webp",
+  "judul": "Enam sumber cerita",
+  "sub": "Catat satu setiap Jumat",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "balas",
+    "judul": "Keluhan selesai",
+    "teks": "Dari masalah ke solusi"
+   },
+   {
+    "ikon": "tas",
+    "judul": "Barang gagal",
+    "teks": "Mengapa dihentikan"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Alasan aturan",
+    "teks": "Kenapa Senin tutup"
+   },
+   {
+    "ikon": "mata",
+    "judul": "Kebiasaan",
+    "teks": "Cara unik memakai produk"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Orang di balik",
+    "teks": "Siapa datang paling pagi"
+   },
+   {
+    "ikon": "jam",
+    "judul": "Benda lama",
+    "teks": "Nota atau alat pertama"
+   }
+  ],
+  "alt": "Enam sumber cerita untuk usaha: keluhan selesai (dari masalah ke solusi), barang gagal (mengapa dihentikan), alasan aturan (kenapa senin tutup), kebiasaan (cara unik memakai produk), orang di balik (siapa datang paling pagi), benda lama (nota atau alat pertama)"
+ }
+]
