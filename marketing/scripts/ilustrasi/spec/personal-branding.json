@@ -1,0 +1,109 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": [
+   "orang",
+   "sorot",
+   "bintang",
+   "chat"
+  ],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/personal-branding-hero.webp",
+  "alt": "Ilustrasi dua sosok orang di atas meja, dengan lencana bintang di kiri, bintang hijau di kanan, dan gelembung percakapan di atasnya",
+  "og": "public/artikel/gambar/personal-branding-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/personal-branding-banding.webp",
+  "judul": "Nama Anda atau nama usaha?",
+  "sub": "Pilih yang memimpin",
+  "latar": "pucat",
+  "kiri": {
+   "label": "Nama pribadi",
+   "ikon": "orang",
+   "ikon2": "chat",
+   "aksen": "violet",
+   "poin": [
+    "Jasa bergantung pada keahlian",
+    "Cepat terasa dekat",
+    "Sulit digantikan orang lain"
+   ]
+  },
+  "kanan": {
+   "label": "Nama usaha",
+   "ikon": "toko",
+   "ikon2": "tas",
+   "aksen": "teal",
+   "poin": [
+    "Produk dibeli berulang",
+    "Bisa dikerjakan banyak orang",
+    "Lebih mudah diwariskan"
+   ]
+  },
+  "alt": "Perbandingan memakai nama pribadi dan nama usaha: nama pribadi berisi jasa bergantung pada keahlian, cepat terasa dekat, sulit digantikan orang lain; nama usaha berisi produk dibeli berulang, bisa dikerjakan banyak orang, lebih mudah diwariskan"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "mulai": 0,
+  "out": "public/artikel/gambar/personal-branding-tema.webp",
+  "judul": "Tiga tema bulan pertama",
+  "sub": "Contoh untuk pekerja jasa",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "lampu",
+    "judul": "Keahlian",
+    "teks": "Kesalahan yang sering Anda perbaiki"
+   },
+   {
+    "ikon": "gear",
+    "judul": "Proses",
+    "teks": "Cara memeriksa sebelum mulai bekerja"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Cara berpikir",
+    "teks": "Alasan menolak pekerjaan tertentu"
+   }
+  ],
+  "alt": "Tiga tema konten personal branding: keahlian (kesalahan yang sering anda perbaiki), proses (cara memeriksa sebelum mulai bekerja), cara berpikir (alasan menolak pekerjaan tertentu)"
+ },
+ {
+  "template": "kalender",
+  "out": "public/artikel/gambar/personal-branding-rencana.webp",
+  "judul": "Rencana 30 hari",
+  "sub": "Tiga unggahan setiap minggu",
+  "label": "Bulan pertama",
+  "latar": "biru",
+  "baris": [
+   {
+    "hari": "Minggu 1",
+    "ikon": "cari",
+    "judul": "Kenalkan masalah",
+    "teks": "Apa yang Anda selesaikan"
+   },
+   {
+    "hari": "Minggu 2",
+    "ikon": "kamera",
+    "judul": "Tunjukkan pekerjaan",
+    "teks": "Dari awal sampai selesai"
+   },
+   {
+    "hari": "Minggu 3",
+    "ikon": "balas",
+    "judul": "Jawab keraguan",
+    "teks": "Biaya, waktu, dan risiko"
+   },
+   {
+    "hari": "Minggu 4",
+    "ikon": "daftar",
+    "judul": "Bagikan pelajaran",
+    "teks": "Lalu minta masukan"
+   }
+  ],
+  "alt": "Rencana konten 30 hari: minggu 1 kenalkan masalah, minggu 2 tunjukkan pekerjaan dari awal sampai selesai, minggu 3 jawab keraguan soal biaya, waktu, dan risiko, minggu 4 bagikan pelajaran lalu minta masukan"
+ }
+]
