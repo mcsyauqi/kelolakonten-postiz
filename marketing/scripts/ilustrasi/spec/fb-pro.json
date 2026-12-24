@@ -1,0 +1,52 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": ["ponsel", "grafik", "orang", "koin"],
+  "aksen": "blue",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/fb-pro-hero.webp",
+  "alt": "Ilustrasi ponsel di sisi kiri dengan panah putus-putus menuju grafik naik di sisi kanan berlatar biru, disertai ikon dua orang dan koin",
+  "og": "public/artikel/gambar/fb-pro-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/fb-pro-langkah.webp",
+  "judul": "Mengaktifkan mode pro",
+  "sub": "Tiga langkah resmi dan satu saran kami",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Buka profil Anda", "teks": "Profil pribadi, bukan Halaman"},
+   {"ikon": "daftar", "judul": "Ketuk Opsi", "teks": "Di bawah foto sampul"},
+   {"ikon": "centang", "judul": "Aktifkan mode profesional", "teks": "Lalu ketuk Aktifkan"},
+   {"ikon": "gembok", "judul": "Rapikan privasi", "teks": "Cek pengikut dan postingan lama"}
+  ],
+  "alt": "Empat langkah mengaktifkan mode profesional Facebook: buka profil pribadi, ketuk Opsi di bawah foto sampul, pilih Aktifkan mode profesional lalu Aktifkan, kemudian rapikan privasi dengan mengecek pengaturan pengikut dan postingan lama"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/fb-pro-banding.webp",
+  "judul": "Mode pro atau Halaman?",
+  "sub": "Menurut panduan Facebook for Creators",
+  "latar": "pucat",
+  "kiri": {"label": "Mode pro", "ikon": "orang", "ikon2": "hati", "aksen": "teal", "poin": ["Memakai profil yang sudah ada", "Teman lama tetap ada", "Cocok untuk nama pribadi", ["silang", "Sebagian fitur tidak tersedia"]]},
+  "kanan": {"label": "Halaman", "ikon": "toko", "ikon2": "toa", "aksen": "orange", "poin": ["Terpisah dari profil pribadi", "Bisa dikelola banyak admin", "Pengelola Iklan lengkap", "Commerce Manager"]},
+  "alt": "Perbandingan mode pro dan Halaman Facebook: mode pro memakai profil yang sudah ada, teman lama tetap ada, cocok untuk nama pribadi, tetapi sebagian fitur tidak tersedia; Halaman terpisah dari profil pribadi, bisa dikelola banyak admin, serta punya Pengelola Iklan lengkap dan Commerce Manager"
+ },
+ {
+  "template": "papan",
+  "out": "public/artikel/gambar/fb-pro-tayangan.webp",
+  "judul": "Tayangan yang tidak dibayar",
+  "sub": "Enam dari dua belas alasan versi Facebook",
+  "latar": "grid",
+  "kartu": [
+   {"ikon": "jam", "judul": "Terlalu singkat", "teks": "Ditonton kurang dari 5 detik"},
+   {"ikon": "putar", "judul": "Video pendek", "teks": "Durasi kurang dari 10 detik"},
+   {"ikon": "balas", "judul": "Berulang", "teks": "Orang yang sama dalam satu sesi"},
+   {"ikon": "gembok", "judul": "Bukan publik", "teks": "Konten hanya untuk teman"},
+   {"ikon": "silang", "judul": "Melanggar", "teks": "Konten ditandai melanggar kebijakan"},
+   {"ikon": "koin", "judul": "Akun bayar", "teks": "Akun pembayaran belum selesai"}
+  ],
+  "alt": "Enam alasan tayangan tidak menghasilkan uang di Facebook: ditonton kurang dari 5 detik, durasi video kurang dari 10 detik, tayangan berulang dari orang yang sama dalam satu sesi, konten bukan publik, konten ditandai melanggar kebijakan, dan akun pembayaran belum selesai disiapkan"
+ }
+]

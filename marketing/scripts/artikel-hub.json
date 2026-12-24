@@ -495,5 +495,10 @@
     "label": "Influencer",
     "judul": "KOL adalah",
     "ringkasan": "Arti key opinion leader, bedanya dengan influencer, aturan BPOM, dan cara menghitung biaya kerja samanya."
+  },
+  "fb-pro": {
+    "label": "Facebook",
+    "judul": "FB Pro",
+    "ringkasan": "Cara mengaktifkan mode profesional, yang berubah di profil, bedanya dengan Halaman, dan syarat monetisasinya."
   }
 }
