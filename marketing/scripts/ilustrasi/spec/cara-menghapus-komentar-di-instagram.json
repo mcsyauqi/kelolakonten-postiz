@@ -1,0 +1,56 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": ["chat", "ponsel", "silang", "centang"],
+  "aksen": "orange",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/cara-menghapus-komentar-di-instagram-hero.webp",
+  "alt": "Ilustrasi gelembung chat besar di atas meja biru dengan ponsel, tanda silang, dan tanda centang",
+  "og": "public/artikel/gambar/cara-menghapus-komentar-di-instagram-og.png"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/hapus-komentar-ig-pilihan.webp",
+  "judul": "Komentar ini diapakan?",
+  "sub": "Tanyakan berurutan dari atas",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "tautan", "judul": "Penipuan atau spam?", "teks": "Hapus, lalu laporkan akunnya"},
+   {"ikon": "gembok", "judul": "Ada data pribadi?", "teks": "Hapus dan jelaskan alasannya"},
+   {"ikon": "silang", "judul": "Hanya makian?", "teks": "Sembunyikan, batasi kalau berulang"},
+   {"ikon": "chat", "judul": "Keluhan atau tanya?", "teks": "Balas dan biarkan terlihat"}
+  ],
+  "alt": "Empat pertanyaan berurutan untuk memutuskan komentar: kalau penipuan atau spam, hapus lalu laporkan akunnya; kalau ada data pribadi, hapus dan jelaskan alasannya; kalau hanya makian, sembunyikan dan batasi kalau berulang; kalau keluhan atau pertanyaan, balas dan biarkan terlihat"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "out": "public/artikel/gambar/hapus-komentar-ig-kata.webp",
+  "judul": "Kata yang layak disaring",
+  "sub": "Contoh untuk toko online",
+  "latar": "grid",
+  "kartu": [
+   {"ikon": "koin", "judul": "Pinjaman", "teks": "pinjol, dana cepat, tanpa BI checking"},
+   {"ikon": "hadiah", "judul": "Judi", "teks": "slot gacor, maxwin, scatter"},
+   {"ikon": "orang", "judul": "Pengikut palsu", "teks": "jual followers, tambah like"},
+   {"ikon": "tautan", "judul": "Penipuan", "teks": "klik link bio, klaim hadiah"}
+  ],
+  "alt": "Empat kelompok kata yang layak disaring toko online: pinjaman seperti pinjol, dana cepat, tanpa BI checking; judi seperti slot gacor, maxwin, scatter; pengikut palsu seperti jual followers dan tambah like; penipuan seperti klik link bio dan klaim hadiah"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/hapus-komentar-ig-aturan.webp",
+  "judul": "Aturan moderasi satu halaman",
+  "sub": "Agar semua admin memutuskan sama",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "silang", "judul": "Hapus segera", "teks": "Penipuan, data pribadi, promosi asing"},
+   {"ikon": "mata", "judul": "Sembunyikan", "teks": "Makian tanpa isi keluhan"},
+   {"ikon": "chat", "judul": "Balas dan biarkan", "teks": "Harga, pengiriman, dan mutu"},
+   {"ikon": "orang", "judul": "Teruskan ke pemilik", "teks": "Keracunan, kecelakaan, masalah hukum"}
+  ],
+  "alt": "Empat aturan moderasi: hapus segera untuk penipuan, data pribadi, dan promosi asing; sembunyikan makian tanpa isi keluhan; balas dan biarkan keluhan harga, pengiriman, dan mutu; teruskan ke pemilik untuk keracunan, kecelakaan, dan masalah hukum"
+ }
+]
