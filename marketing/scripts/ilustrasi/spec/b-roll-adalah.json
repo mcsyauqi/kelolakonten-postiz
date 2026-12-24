@@ -1,0 +1,54 @@
+[
+ {
+  "template": "hero",
+  "gaya": "panggung",
+  "objek": ["kamera", "putar", "foto", "kopi"],
+  "aksen": "orange",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/b-roll-adalah-hero.webp",
+  "alt": "Ilustrasi kamera di tengah lingkaran oranye dengan ikon tombol putar, bingkai foto, dan cangkir kopi",
+  "og": "public/artikel/gambar/b-roll-adalah-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/b-roll-banding.webp",
+  "judul": "A roll dan b roll",
+  "sub": "Contoh video kedai kopi",
+  "latar": "pucat",
+  "kiri": {"label": "A roll", "ikon": "orang", "ikon2": "chat", "aksen": "blue", "poin": ["Pemilik bercerita ke kamera", "Suara harus jernih", "Direkam lebih dulu", "Membawa isi cerita"]},
+  "kanan": {"label": "B roll", "ikon": "kopi", "ikon2": "kamera", "aksen": "orange", "poin": ["Tangan menyeduh kopi", "Suara boleh pelan", "Mengikuti isi cerita", "Memberi bukti dan jeda"]},
+  "alt": "Perbandingan a roll dan b roll pada video kedai kopi: a roll berisi pemilik bercerita ke kamera, suara harus jernih, direkam lebih dulu, membawa isi cerita; b roll berisi tangan menyeduh kopi, suara boleh pelan, mengikuti isi cerita, memberi bukti dan jeda"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "out": "public/artikel/gambar/b-roll-daftar.webp",
+  "judul": "Daftar shot siap centang",
+  "sub": "Berlaku untuk hampir semua usaha",
+  "latar": "grid",
+  "kartu": [
+   {"ikon": "toko", "judul": "Depan toko", "teks": "Pagi, sebelum ramai"},
+   {"ikon": "orang", "judul": "Tangan bekerja", "teks": "Dari samping dan atas"},
+   {"ikon": "cari", "judul": "Detail bahan", "teks": "Sedekat mungkin"},
+   {"ikon": "putar", "judul": "Proses utuh", "teks": "Dari mulai sampai jadi"},
+   {"ikon": "tas", "judul": "Penyerahan", "teks": "Paket atau pesanan"},
+   {"ikon": "bintang", "judul": "Ciri khas", "teks": "Hanya ada di tempat Anda"}
+  ],
+  "alt": "Enam shot untuk hampir semua usaha: depan toko pada pagi hari sebelum ramai, tangan bekerja dari samping dan atas, detail bahan sedekat mungkin, proses utuh dari mulai sampai jadi, penyerahan paket atau pesanan, dan ciri khas yang hanya ada di tempat Anda"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/b-roll-langkah.webp",
+  "judul": "Sesi rekam 30 menit",
+  "sub": "Cukup dengan ponsel",
+  "latar": "biru",
+  "langkah": [
+   {"ikon": "ponsel", "judul": "Bersihkan lensa", "teks": "Lap dengan kain halus"},
+   {"ikon": "lampu", "judul": "Pilih satu cahaya", "teks": "Jendela atau lampu"},
+   {"ikon": "jam", "judul": "Tahan 10 detik", "teks": "Untuk setiap gambar"},
+   {"ikon": "kamera", "judul": "Satu gerakan", "teks": "Diam, maju, atau geser"},
+   {"ikon": "centang", "judul": "Tunggu selesai", "teks": "Rekam aksi sampai akhir"}
+  ],
+  "alt": "Lima langkah merekam b roll dengan ponsel: bersihkan lensa dengan kain halus, pilih satu cahaya dari jendela atau lampu, tahan 10 detik untuk setiap gambar, pakai satu gerakan diam, maju, atau geser, dan rekam aksi sampai akhir"
+ }
+]
