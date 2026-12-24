@@ -1,0 +1,52 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": ["ponsel", "tas", "koin", "hati"],
+  "aksen": "teal",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/affiliate-tiktok-hero.webp",
+  "alt": "Ilustrasi ponsel di atas meja bersama tas belanja, tumpukan koin, dan ikon hati",
+  "og": "public/artikel/gambar/affiliate-tiktok-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/affiliate-tiktok-banding.webp",
+  "judul": "Dua jenis akun afiliasi",
+  "sub": "Menurut Pusat Penjual Tokopedia & TikTok Shop",
+  "latar": "pucat",
+  "kiri": {"label": "Berbagi tautan", "ikon": "tautan", "ikon2": "chat", "aksen": "orange", "poin": ["Tanpa minimal pengikut", "Komisi dari tautan yang dibagikan", ["silang", "Etalase tidak tampil ke orang lain"], ["silang", "Tidak dapat komisi dari video dan LIVE"]]},
+  "kanan": {"label": "Kreator afiliasi", "ikon": "ponsel", "ikon2": "koin", "aksen": "teal", "poin": ["Minimal 600 pengikut", "Komisi dari video dan LIVE", "Etalase tampil di profil", "Bisa berbagi tautan juga"]},
+  "alt": "Perbandingan dua jenis akun afiliasi: akun berbagi tautan tanpa minimal pengikut, komisi dari tautan yang dibagikan, etalase tidak tampil ke orang lain, tidak dapat komisi dari video dan LIVE; kreator afiliasi minimal 600 pengikut, komisi dari video dan LIVE, etalase tampil di profil, bisa berbagi tautan juga"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/affiliate-tiktok-langkah.webp",
+  "judul": "Dari daftar sampai komisi cair",
+  "sub": "Urutan untuk akun baru",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "ponsel", "judul": "Ajukan di Pusat kreator", "teks": "Menu TikTok Shop untuk kreator"},
+   {"ikon": "dokumen", "judul": "Verifikasi identitas", "teks": "Nama sama dengan rekening"},
+   {"ikon": "tas", "judul": "Pilih produk", "teks": "Tambahkan ke etalase"},
+   {"ikon": "putar", "judul": "Buat konten", "teks": "Sematkan tautan dan label"},
+   {"ikon": "koin", "judul": "Tunggu penyelesaian", "teks": "3, 7, atau 15 hari kalender"}
+  ],
+  "alt": "Lima langkah afiliasi TikTok: ajukan di Pusat kreator lewat menu TikTok Shop untuk kreator, verifikasi identitas dengan nama yang sama dengan rekening, pilih produk dan tambahkan ke etalase, buat konten dengan tautan dan label, lalu tunggu penyelesaian 3, 7, atau 15 hari kalender"
+ },
+ {
+  "template": "papan",
+  "kolom": 1,
+  "out": "public/artikel/gambar/affiliate-tiktok-komisi.webp",
+  "judul": "Menghitung satu komisi",
+  "sub": "Contoh angka, tarif 8 persen",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "tas", "judul": "Harga produk", "teks": "Rp100.000"},
+   {"ikon": "silang", "judul": "Dikurangi kupon", "teks": "Rp15.000 dari platform dan penjual"},
+   {"ikon": "dokumen", "judul": "Dasar hitungan", "teks": "Rp85.000 yang dibayar pembeli"},
+   {"ikon": "koin", "judul": "Komisi 8 persen", "teks": "Rp6.800 sebelum pajak"}
+  ],
+  "alt": "Contoh hitungan komisi: harga produk Rp100.000 dikurangi kupon Rp15.000 dari platform dan penjual, dasar hitungan Rp85.000 yang dibayar pembeli, komisi 8 persen menjadi Rp6.800 sebelum pajak"
+ }
+]
