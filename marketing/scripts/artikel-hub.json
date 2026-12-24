@@ -565,5 +565,30 @@
     "label": "Strategi konten",
     "judul": "Buyer persona",
     "ringkasan": "Arti buyer persona, contoh lengkap untuk usaha makanan dan perawatan kulit, pertanyaan wawancara, serta cara memakainya untuk konten."
+  },
+  "cara-repost-instagram": {
+    "label": "Instagram",
+    "judul": "Cara repost Instagram",
+    "ringkasan": "Langkah repost postingan, reel, dan story dengan tombol resmi, cara menghapusnya, serta aturan izin untuk akun usaha."
+  },
+  "trial-reels": {
+    "label": "Instagram Reels",
+    "judul": "Trial reels",
+    "ringkasan": "Syarat 200 dan 1.000 pengikut, cara mengaktifkan mode tes, dan cara membaca hasilnya sebelum video dibagikan ke pengikut."
+  },
+  "social-listening": {
+    "label": "Strategi media sosial",
+    "judul": "Social listening",
+    "ringkasan": "Cara mengumpulkan percakapan pelanggan, memberi label, dan mengubahnya menjadi keputusan dalam 30 menit seminggu."
+  },
+  "social-proof": {
+    "label": "Strategi konten",
+    "judul": "Social proof",
+    "ringkasan": "Jenis bukti sosial, contoh konten untuk UMKM, hasil riset ulasan, dan aturan meminta testimoni yang jujur."
+  },
+  "giveaway-instagram": {
+    "label": "Instagram",
+    "judul": "Giveaway Instagram",
+    "ringkasan": "Aturan Instagram, izin undian, pajak hadiah, contoh syarat, dan alternatif tanpa mengundi pemenang."
   }
 }
