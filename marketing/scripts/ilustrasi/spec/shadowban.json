@@ -1,0 +1,54 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": ["mata", "ponsel", "cari", "gembok"],
+  "aksen": "violet",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/shadowban-hero.webp",
+  "alt": "Ilustrasi berlatar gelap dengan ikon mata, ponsel, kaca pembesar, dan gembok",
+  "og": "public/artikel/gambar/shadowban-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/shadowban-banding.webp",
+  "judul": "Dibatasi atau sekadar sepi?",
+  "sub": "Tanda yang bisa dicek sendiri",
+  "latar": "pucat",
+  "kiri": {"label": "Dibatasi", "ikon": "gembok", "ikon2": "silang", "aksen": "orange", "poin": ["Ada catatan di Status Akun", "Ada peringatan di analitik video", "Penonton nonpengikut hampir nol", "Turun serentak di banyak konten"]},
+  "kanan": {"label": "Sepi biasa", "ikon": "grafik", "ikon2": "centang", "aksen": "teal", "poin": ["Status Akun bersih", "Tidak ada peringatan", "Nonpengikut masih ada", "Sebagian konten tetap bagus"]},
+  "alt": "Perbandingan akun dibatasi dan sepi biasa: dibatasi ditandai catatan di Status Akun, peringatan di analitik video, penonton nonpengikut hampir nol, dan turun serentak di banyak konten; sepi biasa ditandai Status Akun bersih, tidak ada peringatan, nonpengikut masih ada, dan sebagian konten tetap bagus"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/shadowban-langkah.webp",
+  "judul": "Urutan memeriksa akun",
+  "sub": "Selesai dalam sekitar 15 menit",
+  "latar": "grid",
+  "langkah": [
+   {"ikon": "orang", "judul": "Buka Status Akun", "teks": "Instagram dan TikTok"},
+   {"ikon": "surat", "judul": "Baca notifikasi", "teks": "Cari alasan resminya"},
+   {"ikon": "grafik", "judul": "Pisahkan penonton", "teks": "Pengikut dan nonpengikut"},
+   {"ikon": "cari", "judul": "Cek dari akun lain", "teks": "Cari nama dan postingan"},
+   {"ikon": "daftar", "judul": "Bandingkan 10 konten", "teks": "Format dan topik yang sama"}
+  ],
+  "alt": "Lima langkah memeriksa akun: buka Status Akun di Instagram dan TikTok, baca notifikasi untuk mencari alasan resmi, pisahkan penonton pengikut dan nonpengikut, cek dari akun lain dengan mencari nama dan postingan, lalu bandingkan 10 konten dengan format dan topik yang sama"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "out": "public/artikel/gambar/shadowban-penyebab.webp",
+  "judul": "Yang membuat konten tidak disarankan",
+  "sub": "Dirangkum dari panduan resmi Instagram dan TikTok",
+  "latar": "pucat",
+  "kartu": [
+   {"ikon": "silang", "judul": "Melanggar", "teks": "Panduan atau standar komunitas"},
+   {"ikon": "foto", "judul": "Tidak asli", "teks": "Unggah ulang karya orang lain"},
+   {"ikon": "stiker", "judul": "Watermark", "teks": "Reels bertanda aplikasi lain"},
+   {"ikon": "hati", "judul": "Suka palsu", "teks": "Membeli tanda suka"},
+   {"ikon": "gembok", "judul": "Akun privat", "teks": "Tidak bisa direkomendasikan"},
+   {"ikon": "jam", "judul": "Terlalu panjang", "teks": "Reels lebih dari 3 menit"}
+  ],
+  "alt": "Enam hal yang membuat konten tidak disarankan: melanggar panduan atau standar komunitas, tidak asli karena mengunggah ulang karya orang lain, Reels dengan watermark aplikasi lain, membeli tanda suka, akun privat, dan Reels lebih dari 3 menit"
+ }
+]

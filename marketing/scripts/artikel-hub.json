@@ -510,5 +510,10 @@
     "label": "TikTok",
     "judul": "Affiliate TikTok",
     "ringkasan": "Syarat, cara daftar, rumus komisi, waktu cair, pajak, dan aturan konten program afiliasi TikTok Shop."
+  },
+  "shadowban": {
+    "label": "Algoritma",
+    "judul": "Shadowban",
+    "ringkasan": "Arti shadowban, cara memeriksanya lewat menu resmi Instagram dan TikTok, penyebab, serta langkah pemulihan."
   }
 }
