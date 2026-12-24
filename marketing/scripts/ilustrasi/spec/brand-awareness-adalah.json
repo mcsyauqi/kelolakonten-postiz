@@ -1,0 +1,119 @@
+[
+ {
+  "template": "hero",
+  "gaya": "gelap",
+  "objek": [
+   "toko",
+   "mata",
+   "toa",
+   "lampu"
+  ],
+  "aksen": "orange",
+  "aksen2": "yellow",
+  "out": "public/artikel/gambar/brand-awareness-adalah-hero.webp",
+  "alt": "Ilustrasi toko di dalam lingkaran terang berlatar gelap, dikelilingi ikon mata, pengeras suara, dan lampu ide",
+  "og": "public/artikel/gambar/brand-awareness-adalah-og.png"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/brand-awareness-tingkat.webp",
+  "judul": "Empat tingkat kesadaran",
+  "sub": "Dari belum tahu sampai disebut pertama",
+  "latar": "grid",
+  "langkah": [
+   {
+    "ikon": "silang",
+    "judul": "Tidak mengenal",
+    "teks": "Belum pernah mendengar merek Anda"
+   },
+   {
+    "ikon": "mata",
+    "judul": "Mengenali",
+    "teks": "Tahu setelah melihat nama atau kemasan"
+   },
+   {
+    "ikon": "chat",
+    "judul": "Mengingat",
+    "teks": "Menyebut merek tanpa dibantu"
+   },
+   {
+    "ikon": "bintang",
+    "judul": "Puncak pikiran",
+    "teks": "Merek Anda disebut pertama"
+   }
+  ],
+  "alt": "Empat tingkat brand awareness: tidak mengenal (belum pernah mendengar merek anda), mengenali (tahu setelah melihat nama atau kemasan), mengingat (menyebut merek tanpa dibantu), puncak pikiran (merek anda disebut pertama)"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/brand-awareness-survei.webp",
+  "judul": "Survei kecil 30 orang",
+  "sub": "Tanyakan sesuai urutan ini",
+  "latar": "biru",
+  "langkah": [
+   {
+    "ikon": "chat",
+    "judul": "Merek apa yang terpikir?",
+    "teks": "Jangan sebut nama Anda"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Ada merek lain?",
+    "teks": "Catat semua jawaban"
+   },
+   {
+    "ikon": "mata",
+    "judul": "Mana yang Anda kenal?",
+    "teks": "Baru tunjukkan daftar nama"
+   },
+   {
+    "ikon": "tas",
+    "judul": "Mana yang pernah dibeli?",
+    "teks": "Lalu tanyakan alasannya"
+   }
+  ],
+  "alt": "Urutan survei brand awareness: merek apa yang terpikir? (jangan sebut nama anda), ada merek lain? (catat semua jawaban), mana yang anda kenal? (baru tunjukkan daftar nama), mana yang pernah dibeli? (lalu tanyakan alasannya)"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "mulai": 0,
+  "out": "public/artikel/gambar/brand-awareness-konten.webp",
+  "judul": "Konten yang mudah diingat",
+  "sub": "Pilih dua untuk dimulai",
+  "latar": "pucat",
+  "kartu": [
+   {
+    "ikon": "kalender",
+    "judul": "Seri tetap",
+    "teks": "Topik sama tiap minggu"
+   },
+   {
+    "ikon": "lampu",
+    "judul": "Jawaban harian",
+    "teks": "Masalah calon pembeli"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Kolaborasi lokal",
+    "teks": "Usaha tetangga"
+   },
+   {
+    "ikon": "foto",
+    "judul": "Foto pelanggan",
+    "teks": "Dengan izin"
+   },
+   {
+    "ikon": "tas",
+    "judul": "Kemasan tampil",
+    "teks": "Logo terlihat wajar"
+   },
+   {
+    "ikon": "lokasi",
+    "judul": "Hadir langsung",
+    "teks": "Bazar dan spanduk"
+   }
+  ],
+  "alt": "Enam format konten brand awareness: seri tetap (topik sama tiap minggu), jawaban harian (masalah calon pembeli), kolaborasi lokal (usaha tetangga), foto pelanggan (dengan izin), kemasan tampil (logo terlihat wajar), hadir langsung (bazar dan spanduk)"
+ }
+]
