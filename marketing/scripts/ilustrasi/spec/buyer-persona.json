@@ -1,0 +1,124 @@
+[
+ {
+  "template": "hero",
+  "gaya": "belah",
+  "objek": [
+   "orang",
+   "dokumen",
+   "cari",
+   "chat"
+  ],
+  "aksen": "orange",
+  "aksen2": "soft",
+  "out": "public/artikel/gambar/buyer-persona-hero.webp",
+  "alt": "Ilustrasi dua sosok orang di sebelah kiri dengan panah menuju lembar dokumen, ditemani ikon kaca pembesar dan percakapan",
+  "og": "public/artikel/gambar/buyer-persona-og.png"
+ },
+ {
+  "template": "banding",
+  "out": "public/artikel/gambar/buyer-persona-banding.webp",
+  "judul": "Kelompok atau satu situasi?",
+  "sub": "Contoh toko kue",
+  "latar": "pucat",
+  "kiri": {
+   "label": "Target pasar",
+   "ikon": "target",
+   "ikon2": "map",
+   "aksen": "blue",
+   "poin": [
+    "Perempuan 25 sampai 40 tahun",
+    "Tinggal di Bandung",
+    "Menjangkau kelompok besar"
+   ]
+  },
+  "kanan": {
+   "label": "Buyer persona",
+   "ikon": "orang",
+   "ikon2": "jam",
+   "aksen": "orange",
+   "poin": [
+    "Baru ingat ulang tahun anak",
+    "Butuh kue dalam dua hari",
+    "Menjelaskan alasan membeli"
+   ]
+  },
+  "alt": "Perbandingan target pasar dan buyer persona toko kue: target pasar berisi perempuan 25 sampai 40 tahun, tinggal di bandung, menjangkau kelompok besar; buyer persona berisi baru ingat ulang tahun anak, butuh kue dalam dua hari, menjelaskan alasan membeli"
+ },
+ {
+  "template": "langkah",
+  "out": "public/artikel/gambar/buyer-persona-langkah.webp",
+  "judul": "Lima langkah membuat persona",
+  "sub": "Mulai dari catatan nyata",
+  "latar": "biru",
+  "langkah": [
+   {
+    "ikon": "chat",
+    "judul": "Baca catatan",
+    "teks": "30 percakapan terakhir"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Wawancara",
+    "teks": "Lima pembeli terbaru"
+   },
+   {
+    "ikon": "daftar",
+    "judul": "Kelompokkan",
+    "teks": "Berdasarkan situasi"
+   },
+   {
+    "ikon": "dokumen",
+    "judul": "Tulis",
+    "teks": "Cukup satu halaman"
+   },
+   {
+    "ikon": "grafik",
+    "judul": "Uji",
+    "teks": "Pada konten dan layanan"
+   }
+  ],
+  "alt": "Lima langkah membuat buyer persona: baca catatan (30 percakapan terakhir), wawancara (lima pembeli terbaru), kelompokkan (berdasarkan situasi), tulis (cukup satu halaman), uji (pada konten dan layanan)"
+ },
+ {
+  "template": "papan",
+  "kolom": 2,
+  "mulai": 0,
+  "out": "public/artikel/gambar/buyer-persona-contoh.webp",
+  "judul": "Dina yang Baru Ingat",
+  "sub": "Persona rekaan untuk toko kue",
+  "latar": "grid",
+  "kartu": [
+   {
+    "ikon": "jam",
+    "judul": "Pemicu",
+    "teks": "Ulang tahun tinggal dua hari"
+   },
+   {
+    "ikon": "hati",
+    "judul": "Dicari",
+    "teks": "Tepat waktu dan sesuai tema"
+   },
+   {
+    "ikon": "silang",
+    "judul": "Ragu karena",
+    "teks": "Takut tidak mirip foto"
+   },
+   {
+    "ikon": "toko",
+    "judul": "Pilihan lain",
+    "teks": "Kue jadi di supermarket"
+   },
+   {
+    "ikon": "cari",
+    "judul": "Mencari di",
+    "teks": "Instagram dan teman kantor"
+   },
+   {
+    "ikon": "orang",
+    "judul": "Ikut memilih",
+    "teks": "Anaknya menentukan tokoh"
+   }
+  ],
+  "alt": "Contoh buyer persona bernama Dina yang Baru Ingat: pemicu (ulang tahun tinggal dua hari), dicari (tepat waktu dan sesuai tema), ragu karena (takut tidak mirip foto), pilihan lain (kue jadi di supermarket), mencari di (instagram dan teman kantor), ikut memilih (anaknya menentukan tokoh)"
+ }
+]
