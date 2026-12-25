@@ -7,7 +7,9 @@
 .article-meta{grid-column:1;align-self:end;margin-top:30px;font-size:15.5px;color:var(--rule)}.article-meta time b{font:500 clamp(52px,5vw,72px)/.9 var(--head);letter-spacing:-.06em;margin:0 6px 0 4px}
 .article-hero .article-lead{grid-column:2;grid-row:2/4;font-size:18px;line-height:1.55;margin-top:16px;text-wrap:pretty}
 .article-shell .kk-hero-fig{margin:0 0 52px}.article-shell .kk-hero-fig img{border:1px solid var(--rule);border-top:0;border-radius:0}
-.article-layout{display:grid;grid-template-columns:250px minmax(0,780px);gap:70px;align-items:start;margin-top:48px}.kk-hero-fig+.article-layout{margin-top:0}
+/* daftar isi + artikel satu kelompok di tengah layar, kepala dan foto selebar kelompok itu */
+.article-shell:has(>.article-layout){width:min(1100px,calc(100% - 2 * var(--g)))}
+.article-layout{display:grid;grid-template-columns:260px minmax(0,780px);gap:60px;align-items:start;margin-top:48px}.kk-hero-fig+.article-layout{margin-top:0}
 .article-toc{position:sticky;top:98px;max-height:calc(100vh - 120px);overflow:auto;border-top:2px solid var(--rule);padding-top:14px;font-size:15px;line-height:1.4}
 .article-toc strong{font:500 20px/1.2 var(--head);letter-spacing:-.025em}.article-toc ol{list-style:none;padding:0;margin:10px 0 0}.article-toc li{border-bottom:1px solid var(--line)}.article-toc a{display:block;padding:9px 8px 9px 12px}.article-toc a:hover{color:var(--accent)}
 /* Bagian yang sedang dibaca. Tebal huruf tetap supaya tinggi baris (dan halaman di HP) tidak berubah. */

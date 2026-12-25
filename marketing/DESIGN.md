@@ -69,3 +69,5 @@ Disamakan dengan gaya "Kalender Sebulan" pada redesign 2026-12-22 (termasuk hala
 - Judul state kosong maksimal 32px (24px di HP); ilustrasi state kosong tidak boleh menampilkan platform yang tidak ditawarkan.
 - Kontrol ikon (tema, bahasa, notifikasi, hapus media) wajib berupa `<button>` dengan `aria-label`.
 - Bingkai email otomatis: `libraries/nestjs-libraries/src/services/email.service.ts` (latar `#C9DAFF`, kartu putih bergaris navy).
+
+**Tata letak artikel (Syauqi 2026-12-25), berlaku di 1440 dan 1920:** kelompok daftar isi + jarak + artikel di tengah layar (selisih kosong kiri dan kanan maksimal 48px), daftar isi 220-280px, jarak 40-72px, artikel 680-860px, judul/foto/teks satu garis tepi, daftar isi menempel saat scroll dan tidak menutupi elemen lain. Aturannya di `public/articles.css`.
