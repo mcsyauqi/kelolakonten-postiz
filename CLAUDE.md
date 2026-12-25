@@ -77,3 +77,5 @@ const useCommunity = () => {
 - Exposing a stored field to a new external surface (public API, MCP, webhooks) is a data-exposure decision — ask first, and check what existing production rows hold for that column before shipping it.
 - Never silently change the meaning or format of a value persisted in an existing DB column; that affects every reader and all historical rows, so ask first. 
 - Never return a raw Prisma row from a model that holds credentials (`Integration`, `User` and similar) in a controller response. Repository writes on those models must use a `select` with only the fields the caller needs (like `setTimes` with `select: { id: true }`), or the controller returns nothing. This applies even where nearby code looks different.
+
+- **Daftar isi artikel wajib menandai bagian yang sedang dibaca** (Syauqi 2026-12-25): `aria-current` lewat `marketing/public/app.js` + `.article-toc a[aria-current]` di `articles.css`, dihitung dari event scroll, bukan IntersectionObserver. Semua artikel dan templat baru wajib punya; di HP gayanya tidak boleh mengubah tinggi baris.

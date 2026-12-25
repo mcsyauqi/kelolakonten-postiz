@@ -132,3 +132,38 @@ if (!document.querySelector('script[data-ux-btt]')) {
   Object.assign(uxBtt.dataset, { uxBtt: '1', color: '#1e5bd8', fg: '#ffffff', radius: '10px', label: 'Kembali ke atas' });
   document.body.appendChild(uxBtt);
 }
+
+// Daftar isi artikel: tandai bagian yang sedang dibaca (aria-current, gaya di articles.css). Wajib di semua artikel.
+const daftarIsi = document.querySelector('.article-toc');
+if (daftarIsi) {
+  const bagian = [...daftarIsi.querySelectorAll('a[href^="#"]')]
+    .map((tautan) => ({ tautan, judul: document.getElementById(decodeURIComponent(tautan.hash.slice(1))) }))
+    .filter((b) => b.judul);
+  let raf = 0;
+  let aktif = null;
+  // Judul yang diklik mendarat di scroll-padding + scroll-margin, jadi garis baca harus di bawah titik itu.
+  const garisBaca = (judul) =>
+    Math.max(140, 16 + (parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0) + (parseFloat(getComputedStyle(judul).scrollMarginTop) || 0));
+  const tandai = () => {
+    raf = 0;
+    let kini = bagian[0];
+    for (const b of bagian) if (b.judul.getBoundingClientRect().top <= garisBaca(b.judul)) kini = b;
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) kini = bagian[bagian.length - 1];
+    if (kini.tautan === aktif) return;
+    aktif?.removeAttribute('aria-current');
+    aktif = kini.tautan;
+    aktif.setAttribute('aria-current', 'true');
+    // Geser kotak daftar isinya saja, jangan halamannya.
+    if (daftarIsi.scrollHeight > daftarIsi.clientHeight) {
+      const a = aktif.getBoundingClientRect();
+      const w = daftarIsi.getBoundingClientRect();
+      if (a.top < w.top + 40 || a.bottom > w.bottom - 40) daftarIsi.scrollTop += a.top - w.top - w.height / 2;
+    }
+  };
+  const jadwalkan = () => { if (!raf) raf = requestAnimationFrame(tandai); };
+  if (bagian.length) {
+    tandai();
+    addEventListener('scroll', jadwalkan, { passive: true });
+    addEventListener('resize', jadwalkan, { passive: true });
+  }
+}

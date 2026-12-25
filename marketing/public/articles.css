@@ -9,7 +9,9 @@
 .article-shell .kk-hero-fig{margin:0 0 52px}.article-shell .kk-hero-fig img{border:1px solid var(--rule);border-top:0;border-radius:0}
 .article-layout{display:grid;grid-template-columns:250px minmax(0,780px);gap:70px;align-items:start;margin-top:48px}.kk-hero-fig+.article-layout{margin-top:0}
 .article-toc{position:sticky;top:98px;max-height:calc(100vh - 120px);overflow:auto;border-top:2px solid var(--rule);padding-top:14px;font-size:15px;line-height:1.4}
-.article-toc strong{font:500 20px/1.2 var(--head);letter-spacing:-.025em}.article-toc ol{list-style:none;padding:0;margin:10px 0 0}.article-toc li{border-bottom:1px solid var(--line)}.article-toc a{display:block;padding:9px 0}.article-toc a:hover{color:var(--accent)}
+.article-toc strong{font:500 20px/1.2 var(--head);letter-spacing:-.025em}.article-toc ol{list-style:none;padding:0;margin:10px 0 0}.article-toc li{border-bottom:1px solid var(--line)}.article-toc a{display:block;padding:9px 8px 9px 12px}.article-toc a:hover{color:var(--accent)}
+/* Bagian yang sedang dibaca. Tebal huruf tetap supaya tinggi baris (dan halaman di HP) tidak berubah. */
+.article-toc a[aria-current]{color:var(--rule);background:var(--biru);box-shadow:inset 4px 0 0 var(--accent)}
 .article-body{min-width:0;overflow-wrap:break-word}.article-body section{margin:0 0 50px}.article-body section[id],.article-body h2[id],.article-body h3[id]{scroll-margin-top:96px}
 .article-body h2{font-size:clamp(28px,2.6vw,36px);margin-bottom:16px;border-top:1px solid var(--rule);padding-top:22px}.article-body h3{font-size:23px;line-height:1.25;margin:32px 0 10px;letter-spacing:-.025em}
 .article-body p{font-size:18px;line-height:1.7;margin:0 0 17px}.article-body ul,.article-body ol{padding-left:24px;margin:0 0 20px}.article-body li{font-size:18px;line-height:1.65;margin:8px 0}.article-body li::marker{color:var(--accent);font-weight:600}
