@@ -43,6 +43,15 @@ Berkas artikel membawa `<style>` sendiri (`kk-fig`, `kk-table`, `kk-cta`, `kk-em
 
 Garis navy tebal, isian datar, objek dari `scripts/ilustrasi/ikon.mjs`. Bingkai siku, tanpa bayangan, latar garis kalender. Sel gambar di beranda (`public/kalender/`) dipotong dari ilustrasi artikel yang sudah tayang.
 
+## Grafis isi artikel (Syauqi 2026-12-25, wajib)
+
+Satu gagasan per grafis, diceritakan lewat adegan atau benda; judul berupa kesimpulan; kata sedikit. Template lama
+`scripts/ilustrasi` (langkah, banding, papan, kalender) DITOLAK untuk gambar isi: hasilnya daftar dan kotak teks.
+Tulis naskah `scripts/grafis/naskah/<slug>.mjs` (tiru yang ada), lihat dengan
+`node scripts/grafis/render.mjs <naskah> --pratinjau <folder>`, pasang dengan `node scripts/grafis/pasang.mjs <slug>`,
+cek `node scripts/grafis/gerbang.mjs <slug>`. Artikel ber-datePublished sejak 27 Des 2026 yang grafisnya belum lolos DITAHAN
+otomatis oleh `gerbang-terbit.mjs` (404 dan tidak masuk hub) sampai diperbaiki. Aplikasi nyata tetap tangkapan layar asli.
+
 ## Dilarang
 
 Bayangan kartu, gradasi, sudut kartu bulat, tombol pill, label huruf besar berjarak lebar, ubin ikon mengambang, susunan mirip Buffer, em dash.

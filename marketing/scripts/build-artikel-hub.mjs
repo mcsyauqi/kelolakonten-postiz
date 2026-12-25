@@ -26,7 +26,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { prefillHtml } from './wa-prefill.mjs';
-import { waktuTerbit } from './gerbang-terbit.mjs';
+import { waktuTayang } from './gerbang-terbit.mjs';
 import { hariDari } from './hiasan-tanggal.mjs';
 
 export const PER_HALAMAN = 12;
@@ -67,7 +67,7 @@ for (const f of fs.readdirSync(dirArtikel)) {
   if (/<meta[^>]+name="robots"[^>]+noindex/i.test(html)) continue;
   const tanggal = (html.match(/"datePublished"\s*:\s*"([^"]+)"/) || [])[1];
   if (!tanggal) { console.warn(`[hub] lewati ${f}: tanpa datePublished`); continue; }
-  if (waktuTerbit(tanggal) > SAMPAI) { tertahan++; continue; }
+  if (waktuTayang(slug, html, tanggal) > SAMPAI) { tertahan++; continue; }
   const m = manifest[slug] || {};
   const h1 = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1];
   const title = (html.match(/<title>([^<]*)<\/title>/i) || [])[1] || slug;
