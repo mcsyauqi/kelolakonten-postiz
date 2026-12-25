@@ -988,5 +988,995 @@
    "Figtree Light"
   ],
   "sha256": "291b4dc3bd41ca192bb5877579183c853bf35839b8ee3f1b46a3f604e03786c4"
+ },
+ "grafis-undangan-masuk-tanpa-pengumuman-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Membuat daftar Teman Dekat: dari Profil ke Menu ke Teman Dekat, ketuk Pilih di samping nama untuk memasukkan orang, ketuk Selesai di samping nama untuk mengeluarkan, lalu simpan; orangnya tidak diberi tahu",
+  "teksMin": 26,
+  "kata": 37,
+  "porsiGambar": 0.161,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "cf3020f51e17042b4e477491226a5791f216a5bdd77a273d8cf2bde870588f5f"
+ },
+ "grafis-tombol-terakhir-yang-berbeda-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Story untuk Teman Dekat dibuat seperti biasa: ketuk Buat, ketuk Cerita, rekam atau pilih galeri, lalu di akhir ketuk Teman Dekat, bukan Cerita Anda; hilang setelah 24 jam",
+  "teksMin": 26,
+  "kata": 30,
+  "porsiGambar": 0.35,
+  "jumlahGambar": 9,
+  "terisi": 0.915,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "fa839e2ffd94abc38d4ca3605c201c11401cf6617424b5a2763be77bb816bc1a"
+ },
+ "grafis-etalase-atau-ruang-belakang-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Story biasa seperti etalase yang dilihat semua orang untuk promo umum, Story Teman Dekat seperti ruang belakang dengan lingkaran hijau yang hanya dimasuki orang di daftar seperti pelanggan setia, reseller, dan tim",
+  "teksMin": 28,
+  "kata": 39,
+  "porsiGambar": 0.203,
+  "jumlahGambar": 21,
+  "terisi": 0.927,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c3e6ffdde0447c5a0f695491b2c0fe0a8286978ea0e4767bed4a508f97a16a7f"
+ },
+ "grafis-enam-alasan-membisikkan-kabar-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Enam pemakaian Teman Dekat untuk bisnis: pelanggan VIP tahu stok lebih dulu, bocoran pre-order, uji ide konten, koordinasi tim dan reseller, komunitas kelas atau event, ucapan terima kasih",
+  "teksMin": 26,
+  "kata": 45,
+  "porsiGambar": 0.159,
+  "jumlahGambar": 17,
+  "terisi": 0.902,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "59eca8979a254522e04e2e85158969d597a6c6fecb15f05e877a3f9b6ef31a98"
+ },
+ "grafis-satu-pintu-dari-instagram-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Membuat profil Threads: unduh aplikasi, buka, lanjutkan dengan Instagram, login, konfirmasi, pilih profil publik atau privat, lalu gabung ke Threads",
+  "teksMin": 26,
+  "kata": 32,
+  "porsiGambar": 0.297,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "de25192dd2960100e695ab672769a3cf3b6da828d5fd875ad49877d1fac2525b"
+ },
+ "grafis-jendela-terbuka-atau-tirai-tertutup-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Profil Threads publik seperti jendela terbuka: siapa saja bisa mengikuti dan melihat; profil pribadi seperti jendela bertirai: hanya pengikut yang disetujui dan orang yang dibalas",
+  "teksMin": 29,
+  "kata": 44,
+  "porsiGambar": 0.294,
+  "jumlahGambar": 7,
+  "terisi": 0.948,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5a1b405a3e6e29fbd003fc0557b12f71b035ffda8773c3627678dc551e0c3b29"
+ },
+ "grafis-enam-obrolan-tanpa-desain-v1.webp": {
+  "w": 1600,
+  "h": 2280,
+  "alt": "Enam ide konten Threads berupa tulisan: tips satu napas, cerita di balik layar, pertanyaan terbuka, jawaban pelanggan, pendapat soal industri, pengumuman ringan",
+  "teksMin": 26,
+  "kata": 54,
+  "porsiGambar": 0.165,
+  "jumlahGambar": 24,
+  "terisi": 0.962,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "73899b96d12f70f910db1c544c8b3fb0b237423007b77bd00915bfdd56cb7c34"
+ },
+ "grafis-sekali-duduk-untuk-seminggu-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Ritme Threads mingguan: Senin kumpulkan bahan, Selasa tulis 5 sampai 7 postingan di bawah 500 karakter, Rabu sampai Jumat posting dan balas 15 menit, Sabtu catat yang paling banyak dibalas",
+  "teksMin": 26,
+  "kata": 49,
+  "porsiGambar": 0.166,
+  "jumlahGambar": 19,
+  "terisi": 0.919,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0cc76b4c49783f5fec0b083b08200c9b21760a36cccb8d0afe8de7886a9693c3"
+ },
+ "grafis-membangun-ruang-kumpul-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Membuat grup Facebook seperti menyiapkan ruang: klik Grup lalu Buat grup baru, beri nama yang menjelaskan isi, pilih privasi, undang tim dan pelanggan setia, klik Buat",
+  "teksMin": 26,
+  "kata": 50,
+  "porsiGambar": 0.318,
+  "jumlahGambar": 9,
+  "terisi": 0.986,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f59767924791ca15ba5e26cb3b9a4f737f3b40e9ffbb60977770065e5669954b"
+ },
+ "grafis-lapangan-atau-ruang-tamu-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Grup publik seperti lapangan: siapa saja melihat isi dan bergabung tanpa persetujuan; grup privat seperti ruang tamu: isi hanya untuk anggota dan bergabung perlu persetujuan",
+  "teksMin": 28,
+  "kata": 36,
+  "porsiGambar": 0.3,
+  "jumlahGambar": 22,
+  "terisi": 0.963,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "4c0a6f74342fefe482e14490d5017d76c9bb112cae5fcdfe0289549d5f36361f"
+ },
+ "grafis-rapikan-sebelum-tamu-datang-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Enam setelan awal grup di sebuah ruangan: foto sampul di dinding, deskripsi, aturan grup, pertanyaan keanggotaan di pintu, Bantuan Admin, dan postingan sambutan",
+  "teksMin": 27,
+  "kata": 41,
+  "porsiGambar": 0.253,
+  "jumlahGambar": 14,
+  "terisi": 0.973,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f147d3aee0828eb2771c5d99cee1fda4329badd101c42d01d892f29913152c4c"
+ },
+ "grafis-hari-yang-ditunggu-anggota-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Ritme grup Facebook mingguan: Senin pertanyaan pembuka, Rabu tanya jawab, Jumat anggota berbagi hasil dengan izin sebelum dipakai ulang, Sabtu rangkuman dan pengumuman ringan",
+  "teksMin": 28,
+  "kata": 44,
+  "porsiGambar": 0.177,
+  "jumlahGambar": 22,
+  "terisi": 0.979,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9daa66b79363dc5bdacb205a18d4e0d0d984343a26a0cb3d02f0ae8ffa68796d"
+ },
+ "grafis-empat-ketukan-foto-hilang-dari-etalase-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Mengarsipkan satu postingan Instagram: buka profil, ketuk postingan, ketuk Opsi titik tiga di kanan atas, pilih Arsipkan; satu kotak di grid menjadi kosong dan fotonya tersimpan",
+  "teksMin": 28,
+  "kata": 32,
+  "porsiGambar": 0.25,
+  "jumlahGambar": 18,
+  "terisi": 0.982,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "db8cb91e80818f4ade0567870b4fc1b4eb2a092174a0e7eb0379d7e975eab21a"
+ },
+ "grafis-pulang-ke-kotak-yang-lama-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Menampilkan lagi postingan dari arsip: Menu, Arsip, ganti ke Arsip postingan, pilih postingan, Opsi, Tampilkan di Profil; postingan kembali ke posisi lamanya di grid, bukan ke atas",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.275,
+  "jumlahGambar": 20,
+  "terisi": 0.955,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9722f01ebcdf38fcf917e23cb4be9ceb8cf2fd920201c216b345874fef284d83"
+ },
+ "grafis-laci-atau-tempat-sampah-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Arsip seperti laci: suka dan komentar tersimpan dan bisa ditampilkan lagi kapan saja; hapus seperti tempat sampah: masuk Baru Saja Dihapus dan terhapus otomatis setelah 30 hari",
+  "teksMin": 28,
+  "kata": 42,
+  "porsiGambar": 0.184,
+  "jumlahGambar": 6,
+  "terisi": 0.906,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "3c4fe96c82cf4349c980d9e7f5e12cf81d35dcb9dacdffefac17f81c60f52163"
+ },
+ "grafis-ganti-pajangan-etalase-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Enam situasi mengarsipkan postingan bisnis: harga berubah, promo musiman lewat, produk habis, ganti identitas visual, komentar memanas, kampanye baru",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.364,
+  "jumlahGambar": 21,
+  "terisi": 0.96,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f2327b5941c3ac089600a844cfff2f40b08bb095345394282741b705348d9a04"
+ },
+ "grafis-batas-shorts-di-satu-layar-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Aturan YouTube Shorts: hingga 3 menit, persegi atau vertikal, maksimal 1080p dari kamera Shorts, judul 100 karakter, musik hingga 90 detik tergantung lagu, di atas 1 menit dengan klaim Content ID diblokir",
+  "teksMin": 26,
+  "kata": 42,
+  "porsiGambar": 0.263,
+  "jumlahGambar": 8,
+  "terisi": 0.948,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "b474b1fe76bb3a818db1eddc8e5b13a900eff5cd3e766862b0ea8d5b2cc51a44"
+ },
+ "grafis-tujuh-langkah-dari-rekam-ke-unggah-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Membuat Shorts di aplikasi YouTube: login, Buat lalu Video Shorts, rekam, tambah musik filter efek, teks dan voiceover, isi judul privasi audiens, upload atau simpan draf",
+  "teksMin": 26,
+  "kata": 42,
+  "porsiGambar": 0.418,
+  "jumlahGambar": 16,
+  "terisi": 0.948,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f73844414dac8cdf9b902a0c63982bf2888d2f04139f5519e30202e7842aa0fa"
+ },
+ "grafis-enam-video-satu-hp-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Enam format Shorts untuk UMKM: sebelum dan sesudah, cara pakai, jawab pertanyaan, di balik layar, potongan video panjang, mitos vs fakta",
+  "teksMin": 29,
+  "kata": 32,
+  "porsiGambar": 0.457,
+  "jumlahGambar": 13,
+  "terisi": 0.911,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "79e9e4eeabff3dadb78f132004b8006a55d85dabe9b5195c42c056c7eaa177dd"
+ },
+ "grafis-selasa-hari-kamera-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Alur Shorts mingguan: Senin pilih 3 sampai 5 ide, Selasa rekam semuanya, Rabu edit, Kamis upload dan jadwalkan, Jumat baca analytics",
+  "teksMin": 28,
+  "kata": 45,
+  "porsiGambar": 0.176,
+  "jumlahGambar": 20,
+  "terisi": 0.919,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c95841ed848ff8e75ed46fcafc2e6c874a66194cd5f69893e4db1f0fb4bf1ff3"
+ },
+ "grafis-tiga-jalan-dari-meja-ke-story-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Tiga jalan membuat Story dari laptop: langsung lewat Meta Business Suite di browser, desain di laptop lalu unggah dari HP, dan tools penjadwal pihak ketiga yang dukungannya perlu dicek",
+  "teksMin": 28,
+  "kata": 41,
+  "porsiGambar": 0.153,
+  "jumlahGambar": 9,
+  "terisi": 0.948,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "71a41a66c0b0f2cbd66ff5711ab5c0cf1aa9b5e84f9b29d8e5bf4ba2059b7185"
+ },
+ "grafis-tujuh-perhentian-menuju-jadwal-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Membuat Story lewat Meta Business Suite: buka di browser, klik Buat cerita, pilih tujuan Posting ke, tambahkan hingga 10 foto atau video, edit, tambahkan tautan bila perlu, lalu bagikan atau jadwalkan",
+  "teksMin": 26,
+  "kata": 46,
+  "porsiGambar": 0.175,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "aebfb445455badadd2425e2eba64b0cb56110f595aa469c883176095e71bd064"
+ },
+ "grafis-meja-terencana-atau-momen-spontan-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Meta Business Suite di laptop cocok untuk promo terencana, hingga 10 media dan bisa dijadwalkan; aplikasi Instagram di HP cocok untuk momen spontan, rekam langsung, polling, dan tanya jawab",
+  "teksMin": 28,
+  "kata": 39,
+  "porsiGambar": 0.216,
+  "jumlahGambar": 9,
+  "terisi": 0.954,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "15539c24a882c96399e9c2d825d97979ba6ba4d88674ac27a8675a669311e07f"
+ },
+ "grafis-digeser-atau-ditonton-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Feed berisi satu foto atau hingga 20 foto dan video, rasio 1,91:1 sampai 3:4, tampil di kabar dan grid; Reels berisi video dengan audio, total klip hingga 20 menit, 9:16, tampil di tab Reels dan grid bila ditambahkan",
+  "teksMin": 28,
+  "kata": 45,
+  "porsiGambar": 0.261,
+  "jumlahGambar": 8,
+  "terisi": 0.955,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "507fe1d47a701f1562c3ed3dac995e68ea963f3ca9414a9d13188738e14ae2e1"
+ },
+ "grafis-jelas-dibaca-atau-jelas-bergerak-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Pilih carousel bila isinya lebih jelas dibaca seperti tips, katalog, daftar harga, testimoni; pilih Reels bila lebih jelas bergerak seperti produk dipakai, sebelum dan sesudah, wajah tim, dan menjangkau orang baru",
+  "teksMin": 29,
+  "kata": 37,
+  "porsiGambar": 0.23,
+  "jumlahGambar": 16,
+  "terisi": 0.956,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f1d00cb65cb3c522d7e45046a5a325c332be560e4fb5b7070299237b047aaf1d"
+ },
+ "grafis-tiga-reel-dua-feed-seminggu-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Contoh campuran seminggu: Senin carousel tips, Selasa reel produk, Rabu Story saja, Kamis reel proses, Jumat testimoni, Sabtu reel santai, Minggu libur",
+  "teksMin": 28,
+  "kata": 34,
+  "porsiGambar": 0.177,
+  "jumlahGambar": 14,
+  "terisi": 0.959,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "6b0e8f05ed2f23fb36714698ef73bf04f8981762a55d80333ba5d7b4cdec2b60"
+ },
+ "grafis-wajah-orang-dan-gedung-bisnis-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Profil pribadi LinkedIn mewakili satu orang dengan koneksi, Halaman perusahaan mewakili bisnis dengan pengikut dan bisa dikelola beberapa admin; keduanya saling melengkapi",
+  "teksMin": 29,
+  "kata": 29,
+  "porsiGambar": 0.159,
+  "jumlahGambar": 15,
+  "terisi": 0.958,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "ab975e9f9c7a5fb75de6c1640953cc0df3b111881ef4ad82bacf137b48e46683"
+ },
+ "grafis-tiga-pintu-halaman-linkedin-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Tiga jenis Halaman LinkedIn: Perusahaan untuk sebagian besar UMKM dan agensi, Showcase untuk satu merek atau unit, Lembaga pendidikan untuk sekolah dan kampus",
+  "teksMin": 29,
+  "kata": 24,
+  "porsiGambar": 0.27,
+  "jumlahGambar": 7,
+  "terisi": 0.875,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9940f8bf546340f41efba1275c70053a76e29d7ab9b4b3d23dca1d864f24db7b"
+ },
+ "grafis-sampul-sepanjang-spanduk-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Ukuran gambar Halaman LinkedIn: sampul 1512 x 256 piksel, logo 400 x 400 piksel minimum 268 x 268, gambar posting bertautan 1200 x 627 piksel",
+  "teksMin": 27,
+  "kata": 50,
+  "porsiGambar": 0.246,
+  "jumlahGambar": 6,
+  "terisi": 0.982,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a3ddf489ad4157be67f4899d0fb78b6d41234f752d3278bb2d8c18c3505c6b99"
+ },
+ "grafis-toko-panggung-atau-meja-bundar-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Halaman seperti toko untuk bisnis dan merek yang bisa dikelola bersama, mode pro seperti panggung bagi perorangan di profil pribadi, Grup seperti meja bundar untuk diskusi minat yang sama",
+  "teksMin": 30,
+  "kata": 40,
+  "porsiGambar": 0.207,
+  "jumlahGambar": 15,
+  "terisi": 0.866,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "71bdd0e9a76cc17eb42f4e7c1a3d06aa5bea952ddf96fa4aa93559798bea4df7"
+ },
+ "grafis-etalase-siap-buka-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Enam kelengkapan Halaman sebelum diumumkan: nama dan kategori di papan toko, bio singkat, kontak lokasi dan jam, foto profil dan sampul, tombol tindakan, akses tim",
+  "teksMin": 27,
+  "kata": 56,
+  "porsiGambar": 0.304,
+  "jumlahGambar": 10,
+  "terisi": 0.876,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "106c3411d2b03e9597888062aedf507ce57883ba4d8cf0a82bbac33032edc0d5"
+ },
+ "grafis-jangan-bagikan-kunci-induk-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Jenis akses Halaman Facebook: kontrol penuh untuk pemilik, kontrol parsial untuk admin harian, akses tugas lewat Meta Business Suite atau Pengelola Iklan untuk agensi, Manajer Komunitas untuk moderasi obrolan live",
+  "teksMin": 27,
+  "kata": 51,
+  "porsiGambar": 0.163,
+  "jumlahGambar": 18,
+  "terisi": 0.961,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0eef1564df05670339c67369f385dadea7364c7e4112bff9ccfc7934ae1b1930"
+ },
+ "grafis-empat-bingkai-satu-lebar-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Empat rasio foto feed dengan lebar sama 1080 piksel: lanskap 1,91:1 tinggi 566, persegi 1:1 tinggi 1080, potret 4:5 tinggi 1350, potret tinggi 3:4 tinggi 1440 yang tampil utuh di grid",
+  "teksMin": 27,
+  "kata": 42,
+  "porsiGambar": 0.171,
+  "jumlahGambar": 6,
+  "terisi": 0.955,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "611cda657e6eec7f6ec8e0600e3374383b4ac9b1ff08148fe4ebf129441eadfd"
+ },
+ "grafis-delapan-anak-tangga-feed-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Delapan langkah feed rapi: tujuan profil, 3 sampai 5 pilar, tiga warna dan satu netral, template, pola grid, rencana 9 postingan, sematkan 3 postingan, jadwal tetap",
+  "teksMin": 26,
+  "kata": 50,
+  "porsiGambar": 0.173,
+  "jumlahGambar": 16,
+  "terisi": 0.901,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "6ce3c7584bbb4785f78cad90bd299ebfefb73a00866bc3bfcf31e0091cc414c7"
+ },
+ "grafis-mulai-dari-palet-tetap-v1.webp": {
+  "w": 1600,
+  "h": 2280,
+  "alt": "Empat pola grid feed: selang-seling foto dan teks, baris tema, kolom jenis konten, dan palet tetap yang paling toleran untuk tim kecil",
+  "teksMin": 27,
+  "kata": 35,
+  "porsiGambar": 0.369,
+  "jumlahGambar": 4,
+  "terisi": 0.974,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "273233a66da5a7b2d58cfa3d516dfdec51d3d856a8f4af7407c12b919b2bdbe3"
+ },
+ "grafis-satu-angka-memimpin-tujuh-langkah-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Tujuh langkah merencanakan campaign: tujuan berupa satu angka dengan batas waktu, audiens, pesan utama, kanal dan format, jadwal, anggaran, ukur; contoh tujuan 150 pesanan lewat DM selama 4 minggu",
+  "teksMin": 26,
+  "kata": 60,
+  "porsiGambar": 0.177,
+  "jumlahGambar": 14,
+  "terisi": 0.963,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "702b038e4dfec64d97bd64c518752831465c7576228e0467affb9f32a8a48165"
+ },
+ "grafis-gelombang-tiga-fase-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Campaign empat minggu seperti gelombang: minggu 1 pemanasan dengan teaser dan hitung mundur, minggu 2 dan 3 puncak dengan peluncuran, reel bukti, dan iklan, minggu 4 penutup dengan pengingat, terima kasih, dan evaluasi",
+  "teksMin": 27,
+  "kata": 45,
+  "porsiGambar": 0.406,
+  "jumlahGambar": 7,
+  "terisi": 0.96,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "7e7a01719a5b16080ef5c0414c50b1fb5e4b7397ec0ca268e238945afc79636a"
+ },
+ "grafis-corong-satu-kpi-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Lima tujuan campaign dan KPI utamanya digambar sebagai corong: dikenal dari jangkauan, dikunjungi dari klik tautan, diajak bicara dari DM dan komentar, prospek dari formulir terisi, penjualan dari pesanan",
+  "teksMin": 29,
+  "kata": 34,
+  "porsiGambar": 0.375,
+  "jumlahGambar": 11,
+  "terisi": 0.967,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "818145260055032d4933833be62904efdf03144d4a97ff274ef42d9b44a69fee"
+ },
+ "grafis-stiker-untuk-organik-tombol-untuk-iklan-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Story organik memakai stiker Tautan yang ditempel sendiri; Story iklan memakai tombol ajakan bawaan di bagian bawah, dengan sekitar 14 persen atas dan 20 persen bawah dikosongkan",
+  "teksMin": 26,
+  "kata": 44,
+  "porsiGambar": 0.3,
+  "jumlahGambar": 4,
+  "terisi": 0.968,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c1b0e465ebcdb8473b1c5423be11151c6ce97c7de05985e76aac91192da6fb18"
+ },
+ "grafis-label-koper-untuk-tiap-klik-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Parameter UTM seperti label pada koper: tautan tokoanda.com/promo membawa utm_source instagram, utm_medium story, dan utm_campaign promo_desember agar Google Analytics tahu asal kunjungan",
+  "teksMin": 26,
+  "kata": 38,
+  "porsiGambar": 0.303,
+  "jumlahGambar": 8,
+  "terisi": 0.956,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "953278d7f838b7003abf271b35a84cbd42318f173e1f48524abef776f1d6ac80"
+ },
+ "grafis-empat-layar-sebelum-tautan-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Rangkaian empat Story jualan: hook kaos cepat melar, produk sedang dipakai, bukti ulasan pembeli, lalu ajakan dengan stiker tautan di layar terakhir",
+  "teksMin": 26,
+  "kata": 50,
+  "porsiGambar": 0.272,
+  "jumlahGambar": 8,
+  "terisi": 0.955,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c7fb177bde164780561061587a64b1340f8294909ce52cc8b5bbaea509f59b8f"
+ },
+ "grafis-delapan-menu-kamera-untuk-jualan-v1.webp": {
+  "w": 1600,
+  "h": 2280,
+  "alt": "Delapan menu kamera Reels dan contoh pakainya untuk bisnis: musik, efek, kecepatan, tata letak, durasi, kamera ganda, selaraskan klip, dan stiker Balasan Anda",
+  "teksMin": 26,
+  "kata": 54,
+  "porsiGambar": 0.214,
+  "jumlahGambar": 20,
+  "terisi": 0.982,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c9d031829a5a88c29909fc157bfe33f8d60768e2a4d2293c1a71374cff2e0dd2"
+ },
+ "grafis-suara-sendiri-paling-aman-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Tiga sumber audio reel: audio asli dari suara sendiri, audio berlisensi dari galeri yang bisa disenyapkan, dan audio tren hingga 50 trek; reel yang dipromosikan tidak boleh memakai musik berlisensi",
+  "teksMin": 28,
+  "kata": 48,
+  "porsiGambar": 0.161,
+  "jumlahGambar": 8,
+  "terisi": 0.964,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "139fc165055962adc69a47225bd4531661e404460f68c17e1b11fe55d8d476a9"
+ },
+ "grafis-tiga-puluh-detik-dibagi-empat-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Kerangka reel jualan 30 detik: hook 0 sampai 3 detik, isi 3 sampai 18 detik, bukti 18 sampai 26 detik, ajakan 26 sampai 30 detik",
+  "teksMin": 27,
+  "kata": 49,
+  "porsiGambar": 0.201,
+  "jumlahGambar": 9,
+  "terisi": 0.974,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "4bab152b9d66944b807574ba186d4da550e7bf3d01c361356e49ac714e2bb9a6"
+ },
+ "grafis-lima-ruang-di-satu-channel-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Lima format YouTube: video panjang untuk tutorial, Shorts maksimal tiga menit untuk tips cepat, Postingan untuk polling dan pengumuman, Premiere untuk peluncuran, Live untuk tanya jawab",
+  "teksMin": 26,
+  "kata": 37,
+  "porsiGambar": 0.223,
+  "jumlahGambar": 14,
+  "terisi": 0.963,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d345f4f8186ce59eb31b9187cdb7c495c4c6ab13c91bb86c6dd25e425dca1efb"
+ },
+ "grafis-satu-roti-enam-potong-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Satu video tutorial 12 menit diturunkan menjadi tiga Shorts 60 detik, satu polling, satu postingan gambar ringkasan langkah, dan segmen video dengan stempel waktu",
+  "teksMin": 27,
+  "kata": 32,
+  "porsiGambar": 0.313,
+  "jumlahGambar": 15,
+  "terisi": 0.976,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "3209e0fe4fa1e75bffdbc50aa53174652d4509a73b39542a5c2e54fb394a0350"
+ },
+ "grafis-rabu-tayang-enam-hari-terisi-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Jadwal YouTube mingguan: Senin polling, Selasa rekam dan sunting, Rabu video panjang, Kamis Shorts pertama, Jumat postingan gambar, Sabtu Shorts kedua, Minggu balas komentar dan catat ide",
+  "teksMin": 27,
+  "kata": 40,
+  "porsiGambar": 0.205,
+  "jumlahGambar": 19,
+  "terisi": 0.976,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "8c7fb8d7c9b5cd51122c6c2d7e680758bb5d5c2c2692b8a4343b1dd38b8627c1"
+ },
+ "grafis-jangkauan-iklan-menara-layar-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Jangkauan iklan TikTok di Indonesia untuk usia 18 tahun ke atas: 92,07 juta awal 2022, 109,9 juta awal 2023, 126,8 juta awal 2024, 108 juta awal 2025, 180 juta akhir 2025, dan 240 juta akhir 2026",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.454,
+  "jumlahGambar": 5,
+  "terisi": 0.968,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "839d9f689f71f5408ec8355a1272479f087fbd1746c4459bbf9d16447b23c321"
+ },
+ "grafis-melewati-garis-seratus-persen-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Jangkauan iklan TikTok terhadap penduduk usia 18 tahun ke atas: 47,6 persen awal 2022, 56,8 awal 2023, 64,8 awal 2024, 53,5 awal 2025, 88,9 akhir 2025, dan 117,0 persen akhir 2026, melewati garis 100 persen",
+  "teksMin": 26,
+  "kata": 41,
+  "porsiGambar": 0.453,
+  "jumlahGambar": 6,
+  "terisi": 0.989,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0d34477a62cb629f811b86ffb7896ad0fc0ddbf79b3008167f243ac4875c6429"
+ },
+ "grafis-empat-layar-akhir-2026-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Jangkauan iklan platform di Indonesia akhir 2026: TikTok 240 juta, YouTube 155 juta, Facebook 126 juta, Instagram 116 juta",
+  "teksMin": 26,
+  "kata": 30,
+  "porsiGambar": 0.296,
+  "jumlahGambar": 4,
+  "terisi": 0.965,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5785d3c5dcbeaf07805f594a46ce9951cfadddef29513f8c8b2c98da79612a7b"
+ },
+ "grafis-sepuluh-negara-tiktok-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Sepuluh negara dengan jangkauan iklan TikTok terbesar per Oktober 2026: Indonesia 240 juta, Brasil 152, Amerika Serikat 150, Meksiko 112, Vietnam 99,7, Pakistan 94,1, Filipina 86,4, Thailand 70,3, Bangladesh 68,3, Nigeria 61,4 juta",
+  "teksMin": 26,
+  "kata": 37,
+  "porsiGambar": 0.33,
+  "jumlahGambar": 3,
+  "terisi": 0.947,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a092cf0802d82fde59321ae0f1c0e03ff0018d53b739d30257e55662b2c62041"
+ },
+ "grafis-dua-puluh-kursi-penonton-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Porsi perempuan di audiens iklan dewasa TikTok Indonesia naik dari 50,8 persen awal 2025 menjadi 56,3 persen akhir 2025 dan 59,0 persen akhir 2026",
+  "teksMin": 26,
+  "kata": 29,
+  "porsiGambar": 0.316,
+  "jumlahGambar": 6,
+  "terisi": 0.968,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "b01e2c8253fcf5d39688137126ac1c582b578a9dc2d6587ec4e494bf157ded18"
+ },
+ "grafis-empat-generasi-menyebut-tiktok-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Responden yang menyebut TikTok media sosial paling sering diakses, APJII 2025: Gen Z 42,27 persen, Milenial 33,40, Gen X 28,58, Baby Boomers 21,78; perempuan 37,55 dan laki-laki 32,98 persen",
+  "teksMin": 26,
+  "kata": 29,
+  "porsiGambar": 0.207,
+  "jumlahGambar": 16,
+  "terisi": 0.954,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c0e985cbbf97a0624b95485540cac576980359492b8ccf8bf7f2e46f9c15f3e0"
+ },
+ "grafis-podium-media-sosial-2026-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "TikTok sebagai media sosial paling sering diakses menurut APJII: 18,61 persen 2024, 35,17 persen 2025, 31,8 persen 2026; pada 2026 Facebook 29,4 persen dan Instagram 27,7 persen",
+  "teksMin": 26,
+  "kata": 32,
+  "porsiGambar": 0.401,
+  "jumlahGambar": 4,
+  "terisi": 0.968,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "bf1495b166b3ceb4921468a41d71befbb629516f34fe09e96a08bfa7c5fd8e28"
+ },
+ "grafis-tas-belanja-tiktok-shop-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "TikTok Shop sebagai toko online paling sering diakses menurut APJII: 12,20 persen pada 2024 dan 27,37 persen pada 2025; Shopee 53,22 persen pada 2025",
+  "teksMin": 26,
+  "kata": 30,
+  "porsiGambar": 0.256,
+  "jumlahGambar": 3,
+  "terisi": 0.967,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0e2cd806bc8f8b97d42006ee39d8ee77fc9296c9ce40e8fb621e682df7577edf"
+ },
+ "grafis-siapa-membuka-tiktok-shop-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "TikTok Shop sebagai toko online paling sering diakses: perempuan 31,05 persen pada 2025 dan 36,8 persen pada 2026, laki-laki 23,50 dan 28,5 persen; per generasi 2025 Gen Z 30,09, Milenial 26,68, Gen X 23,76, Baby Boomers 17,68 persen",
+  "teksMin": 26,
+  "kata": 43,
+  "porsiGambar": 0.262,
+  "jumlahGambar": 7,
+  "terisi": 0.983,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "6c0bd5d12b440d48f096911f4d4c62d924911a305c48fa04637dfe3aa863293f"
+ },
+ "grafis-tumpukan-koran-di-tiktok-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Responden Indonesia yang memakai TikTok untuk berita dalam seminggu terakhir: 22 persen 2023, 29 persen 2024, 34 persen 2025, 43 persen 2026",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.335,
+  "jumlahGambar": 6,
+  "terisi": 0.964,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "ec676f57a7cde1c9e28615eee5000e6f393a3ef9f3fd0bb642f58674062fc99c"
+ },
+ "grafis-mencari-berita-di-mana-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Platform untuk berita di Indonesia 2026: WhatsApp 56 persen, YouTube 47, Facebook 44, TikTok 43, Instagram 34; TikTok untuk berita di Asia Tenggara: Thailand 55 persen, Malaysia 45, Indonesia 43, Filipina 33",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.283,
+  "jumlahGambar": 5,
+  "terisi": 0.969,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "36ae46a7092f7f4df17aae94fd78da2bca7a90c3880c3be55372dba3e2267ef5"
+ },
+ "grafis-turun-dulu-lalu-116-juta-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Jangkauan iklan Instagram di Indonesia: 99,15 juta awal 2022, 89,15 juta awal 2023, 100,9 juta awal 2024, 103 juta awal 2025, 108 juta akhir 2025, dan 116 juta akhir 2026",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.444,
+  "jumlahGambar": 5,
+  "terisi": 0.967,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "aa897560063105101f02a71a50b32816900df7b033fa1ff0fa3363182e359b33"
+ },
+ "grafis-seratus-orang-usia-13-tahun-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Jangkauan iklan Instagram terhadap penduduk usia 13 tahun ke atas: 45,8 persen awal 2022, 41,2 awal 2023, 46,0 awal 2024, 45,9 awal 2025, 47,5 akhir 2025, dan 50,6 persen akhir 2026",
+  "teksMin": 26,
+  "kata": 44,
+  "porsiGambar": 0.365,
+  "jumlahGambar": 4,
+  "terisi": 0.977,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f63e163ee17bb2a6b445d940289e8f5f78870d2988c0117977e722c2ca5c5e7f"
+ },
+ "grafis-empat-pelari-sejak-2022-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Pertumbuhan jangkauan iklan dari awal 2022 ke akhir 2026 di Indonesia: TikTok naik 160,7 persen, Instagram naik 17,0 persen, YouTube naik 11,5 persen, Facebook turun 3,0 persen",
+  "teksMin": 26,
+  "kata": 23,
+  "porsiGambar": 0.343,
+  "jumlahGambar": 12,
+  "terisi": 0.949,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "389b47277742b56950efc845c2ce1102b0c2aa6f77b7149b8dee5ad946331e20"
+ },
+ "grafis-peringkat-empat-dunia-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Sepuluh negara dengan jangkauan iklan Instagram terbesar per Oktober 2026: India 515 juta, Amerika Serikat 180, Brasil 144, Indonesia 116, Jepang 63,5, Turki 60,2, Meksiko 57,4, Inggris 33,7, Argentina 31,2, Filipina 29,8 juta",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.365,
+  "jumlahGambar": 3,
+  "terisi": 0.974,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "81d078e7279acc464fa4d1a634dccae8847021c01874d316c7f85c3ea16d7e0b"
+ },
+ "grafis-timbangan-gender-instagram-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Porsi perempuan di audiens iklan Instagram Indonesia: 52,3 persen awal 2022, 51,6 awal 2023, 54,5 awal 2024, 52,8 awal 2025, 53,2 akhir 2025, 54,3 akhir 2026; secara global 46,6 persen pada Oktober 2026",
+  "teksMin": 26,
+  "kata": 46,
+  "porsiGambar": 0.295,
+  "jumlahGambar": 7,
+  "terisi": 0.973,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a74438ddb6c56bd9e450ec76f257a0bc6e0e96319f0fde43389a25e76e78da5d"
+ },
+ "grafis-tangga-generasi-instagram-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Instagram sebagai media sosial paling sering diakses menurut APJII 2025: Gen Z 25,33 persen, Milenial 12,74, Gen X 7,15, Baby Boomers 4,44; perempuan 16,75 dan laki-laki 15,19 persen",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.362,
+  "jumlahGambar": 9,
+  "terisi": 0.985,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "84aaee1ea88b867084a784dc2f79953c429a0f12572a2b648ce62409b38537f6"
+ },
+ "grafis-tertinggal-tipis-di-2026-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Instagram sebagai media sosial paling sering diakses menurut APJII: 16,07 persen 2024, 15,94 persen 2025, 27,7 persen 2026; pada 2026 TikTok 31,8 persen dan Facebook 29,4 persen",
+  "teksMin": 26,
+  "kata": 30,
+  "porsiGambar": 0.339,
+  "jumlahGambar": 4,
+  "terisi": 0.968,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "fa98c9e8a21908b81576114714f0b84d1b31d1c9c020ac4ba602fc447e4b2098"
+ },
+ "grafis-berita-atau-hiburan-v1.webp": {
+  "w": 1600,
+  "h": 2280,
+  "alt": "Platform untuk berita dan untuk tujuan apa pun di Indonesia 2026: WhatsApp 56 dan 82 persen, YouTube 47 dan 71, Facebook 44 dan 57, TikTok 43 dan 57, Instagram 34 dan 51, X 10 dan 15",
+  "teksMin": 26,
+  "kata": 37,
+  "porsiGambar": 0.302,
+  "jumlahGambar": 9,
+  "terisi": 0.975,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d0dbfe1697861f267a44cb9639b466c75b9a27268c44142187d545d4c072921b"
  }
 }
