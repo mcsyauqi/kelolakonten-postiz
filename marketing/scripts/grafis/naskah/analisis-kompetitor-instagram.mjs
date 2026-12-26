@@ -1,0 +1,8 @@
+import * as b from "../benda-akp.mjs";
+const { G, C, P, W, S, t, T, lb, ik, ikon, foto, arsir, garisP, pon, film, kerja, kelok, neraca, obrol, label, lembar, sabuk, sel, bidang, gambar, vis, ava, org, ki, papan, cek, silang, panah, jam, kolom, batang, orang } = b;
+export default [
+G("yang-kecil-bisa-lebih-ramai", 940, "Bandingkan rasionya, |bukan jumlah like", "Contoh rekaan engagement rate 12 posting terakhir: akun sendiri 1,8 persen, kompetitor A 3,1 persen, B 2,4 persen, C 0,9 persen",
+  bidang({ x: 0, y: 640, w: 800, h: 8, bg: C.ink, rad: 0 }) + [["Akunmu", 1.8, 4, C.aksen], ["Pesaing A", 3.1, 1, C.utama], ["Pesaing B", 2.4, 5, C.muda], ["Pesaing C", .9, 0, C.muda]].map(([a, v, o, w], k) => { const x = 36 + k * 186, h = v * 84; return sel(x, 641 - h, 170, h, w) + ava(o, x + 5, 641 - h - 164, 160, { bg: P[k] }) + (h > 100 ? ikon("hati", x + 30, 641 - h + 14, 110) : "") + t(String(v).replace(".", ",") + "%", { x, y: 662, w: 170, s: 50, f: "judul", al: "center", lh: 1.1 }) + T(a, x, 724, 170, { al: "center", s: 30 }); }).join("") + t("rata-rata (like + komentar) ÷ pengikut x 100", { x: 48, y: 776, w: 704, s: 30 }), { kaki: "Angka rekaan, 12 posting terakhir", yk: 92, kp: C.toska }),
+G("sekali-seminggu-cukup", 900, "Satu sesi seminggu, |satu ide sebulan", "Rutinitas empat minggu: pilih 3 sampai 5 akun, catat 12 posting terakhir, cek iklan aktif di Meta Ad Library, simpulkan dan uji satu ide",
+  kelok([["orang", "Minggu 1", "pilih 3 sampai 5 akun"], ["catatan", "Minggu 2", "catat 12 posting terakhir"], ["toa", "Minggu 3", "cek iklan di Ad Library"], ["lampu", "Minggu 4", "uji satu ide saja", 1]], 180, 152, { r: 132 }), { kaki: "Bandingkan dengan catatan bulan lalu", yk: 104, kp: C.persik }),
+];
