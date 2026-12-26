@@ -5,9 +5,9 @@
   "objek": ["mata", "ponsel", "cari", "gembok"],
   "aksen": "violet",
   "aksen2": "yellow",
-  "out": "public/artikel/gambar/shadowban-hero.webp",
+  "out": "public/artikel/gambar/shadowban-hero-v2.webp",
   "alt": "Ilustrasi berlatar gelap dengan ikon mata, ponsel, kaca pembesar, dan gembok",
-  "og": "public/artikel/gambar/shadowban-og.png"
+  "og": "public/artikel/gambar/shadowban-og-v2.png"
  },
  {
   "template": "banding",

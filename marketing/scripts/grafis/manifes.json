@@ -6748,5 +6748,20 @@
    "Figtree Light"
   ],
   "sha256": "e85f202d19db6f6a5e1ac76c09031f0d29e2207d54eaff3f4509edebfc684b72"
+ },
+ "grafis-lima-pemeriksaan-akun-v2.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Lima pemeriksaan akun: Status Akun, notifikasi, penonton pengikut dan nonpengikut, cek dari akun lain, bandingkan 10 konten sejenis",
+  "teksMin": 28,
+  "kata": 42,
+  "porsiGambar": 0.185,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "94d9937e743f06b6322dfc7ab8e197d66926694f35561c88d57221a43cc17718"
  }
 }

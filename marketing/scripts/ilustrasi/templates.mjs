@@ -190,17 +190,17 @@ function hero(sp, { asset }) {
     isi = `<div class="lat-pucat" style="position:absolute;inset:0"></div>
       <div style="position:absolute;left:330px;top:40px;width:540px;height:540px;border-radius:50%;background:${warna[ak]};border:4px solid ${C.ink}"></div>
       <div style="position:absolute;left:390px;top:100px;width:420px;height:420px;border-radius:50%;border:4px dashed rgba(255,255,255,.6)"></div>
-      ${titik(420, 110, 360, o[0], a2, -4)}${o[1] ? titik(150, 120, 190, o[1], 'teal', -10) : ''}${o[2] ? titik(860, 300, 200, o[2], 'orange', 8) : ''}${o[3] ? titik(880, 60, 120, o[3], 'violet', 12) : ''}${titik(190, 400, 90, 'kilau', 'yellow', 0)}`;
+      ${titik(420, 110, 360, o[0], a2, -4)}${o[1] ? titik(150, 120, 190, o[1], 'teal', -10) : ''}${o[2] ? titik(860, 300, 200, o[2], 'orange', 8) : ''}${o[3] ? titik(880, 60, 120, o[3], 'violet', 12) : ''}${titik(190, 400, 90, 'hati', 'orange', 0)}`;
   } else if (g === 'meja') {
     isi = `<div class="lat-biru" style="position:absolute;inset:0"></div>
       <div style="position:absolute;left:-40px;right:-40px;top:470px;bottom:-40px;background:${C.footer};border-top:4px solid ${C.ink}"></div>
       <div style="position:absolute;left:250px;top:430px;width:700px;height:90px;background:#fff;border:4px solid ${C.ink};border-radius:14px;transform:perspective(600px) rotateX(55deg);box-shadow:0 10px 0 rgba(0,0,0,.25)"></div>
       <div style="position:absolute;left:330px;top:445px;width:540px;height:50px;border-radius:50%;background:rgba(23,35,56,.22)"></div>
-      ${titik(380, 20, 440, o[0], 'soft', 0)}${o[1] ? titik(90, 220, 270, o[1], 'yellow', -8) : ''}${o[2] ? titik(850, 210, 280, o[2], 'teal', 6) : ''}${o[3] ? titik(930, 30, 150, o[3], 'orange', 10) : ''}${titik(170, 60, 90, 'kilau', 'yellow', 0)}`;
+      ${titik(380, 20, 440, o[0], 'soft', 0)}${o[1] ? titik(90, 220, 270, o[1], 'yellow', -8) : ''}${o[2] ? titik(850, 210, 280, o[2], 'teal', 6) : ''}${o[3] ? titik(930, 30, 150, o[3], 'orange', 10) : ''}${titik(170, 60, 90, 'hati', 'orange', 0)}`;
   } else if (g === 'gelap') {
     isi = `<div class="lat-gelap" style="position:absolute;inset:0"></div>
       <div style="position:absolute;left:380px;top:60px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(30,91,216,.9),rgba(30,91,216,0) 70%)"></div>
-      <div style="position:absolute;left:420px;top:95px;width:420px;height:420px;border-radius:50%;background:${C.pale};border:5px solid ${C.ink};box-shadow:0 0 0 18px rgba(220,230,251,.14),0 0 0 40px rgba(220,230,251,.07)"></div>${titik(445, 115, 380, o[0], ak, 4)}${o[1] ? titik(120, 80, 220, o[1], 'violet', -12, 1) : ''}${o[2] ? titik(880, 300, 210, o[2], 'yellow', 10, 1) : ''}${o[3] ? titik(170, 380, 160, o[3], 'teal', 6, 1) : ''}${titik(930, 70, 90, 'kilau', 'yellow', 0)}`;
+      <div style="position:absolute;left:420px;top:95px;width:420px;height:420px;border-radius:50%;background:${C.pale};border:5px solid ${C.ink};box-shadow:0 0 0 18px rgba(220,230,251,.14),0 0 0 40px rgba(220,230,251,.07)"></div>${titik(445, 115, 380, o[0], ak, 4)}${o[1] ? titik(120, 80, 220, o[1], 'violet', -12, 1) : ''}${o[2] ? titik(880, 300, 210, o[2], 'yellow', 10, 1) : ''}${o[3] ? titik(170, 380, 160, o[3], 'teal', 6, 1) : ''}${titik(930, 70, 90, 'hati', 'orange', 0)}`;
   } else if (g === 'belah') {
     isi = `<div class="lat-grid" style="position:absolute;inset:0"></div><div style="position:absolute;left:600px;top:0;right:0;bottom:0;background:${warna[ak]};border-left:4px solid ${C.ink}"></div>
       <svg style="position:absolute;left:470px;top:250px" width="260" height="120" viewBox="0 0 260 120"><path d="M10 80 Q130 -10 230 60" fill="none" stroke="${C.ink}" stroke-width="8" stroke-dasharray="18 14" stroke-linecap="round"/><path d="M200 36 L236 62 L196 82" fill="none" stroke="${C.ink}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -211,7 +211,7 @@ function hero(sp, { asset }) {
       <div style="position:absolute;left:560px;top:-60px;width:700px;height:700px;border-radius:50%;background:${C.soft};opacity:.35"></div>
       <div style="position:absolute;left:${600 - cw * sk / 2}px;top:70px;width:${cw * sk + 28}px;height:${470 + 28}px;border-radius:44px;background:${C.ink};padding:14px;transform:rotate(-6deg);box-shadow:16px 18px 0 rgba(0,0,0,.22)">
         <div data-klip style="position:relative;width:100%;height:100%;border-radius:32px;overflow:hidden"><img src="${asset(sp.src)}" style="position:absolute;left:${-cx * sk}px;top:${-cy * sk}px;width:${sp.lebarSumber * sk}px"></div></div>
-      ${o[0] ? titik(130, 110, 230, o[0], 'yellow', -10) : ''}${o[1] ? titik(830, 280, 240, o[1], 'teal', 8) : ''}${o[2] ? titik(160, 390, 130, o[2], 'orange', 6) : ''}${titik(900, 70, 100, 'kilau', 'yellow', 0)}`;
+      ${o[0] ? titik(130, 110, 230, o[0], 'yellow', -10) : ''}${o[1] ? titik(830, 280, 240, o[1], 'teal', 8) : ''}${o[2] ? titik(160, 390, 130, o[2], 'orange', 6) : ''}${titik(900, 70, 100, 'hati', 'orange', 0)}`;
   }
   return { width: W, height: H, html: `<div style="position:absolute;inset:0">${isi}</div>` };
 }

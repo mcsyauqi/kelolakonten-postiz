@@ -5,9 +5,9 @@
   "objek": ["pensil", "dokumen", "chat", "lampu"],
   "aksen": "violet",
   "aksen2": "yellow",
-  "out": "public/artikel/gambar/copywriting-adalah-hero.webp",
+  "out": "public/artikel/gambar/copywriting-adalah-hero-v2.webp",
   "alt": "Ilustrasi pensil besar di atas lingkaran ungu, dikelilingi ikon lembar dokumen, balon chat, dan lampu ide",
-  "og": "public/artikel/gambar/copywriting-adalah-og.png"
+  "og": "public/artikel/gambar/copywriting-adalah-og-v2.png"
  },
  {
   "template": "banding",

@@ -5,9 +5,9 @@
   "objek": ["orang", "bintang", "toa", "chat"],
   "aksen": "blue",
   "aksen2": "yellow",
-  "out": "public/artikel/gambar/kol-adalah-hero.webp",
+  "out": "public/artikel/gambar/kol-adalah-hero-v2.webp",
   "alt": "Ilustrasi dua orang di atas meja putih berlatar biru, diapit ikon bintang dan toa, dengan balon chat di sudut kanan atas",
-  "og": "public/artikel/gambar/kol-adalah-og.png"
+  "og": "public/artikel/gambar/kol-adalah-og-v2.png"
  },
  {
   "template": "banding",

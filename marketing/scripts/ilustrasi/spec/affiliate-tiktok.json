@@ -5,9 +5,9 @@
   "objek": ["ponsel", "tas", "koin", "hati"],
   "aksen": "teal",
   "aksen2": "yellow",
-  "out": "public/artikel/gambar/affiliate-tiktok-hero.webp",
+  "out": "public/artikel/gambar/affiliate-tiktok-hero-v2.webp",
   "alt": "Ilustrasi ponsel di atas meja bersama tas belanja, tumpukan koin, dan ikon hati",
-  "og": "public/artikel/gambar/affiliate-tiktok-og.png"
+  "og": "public/artikel/gambar/affiliate-tiktok-og-v2.png"
  },
  {
   "template": "banding",

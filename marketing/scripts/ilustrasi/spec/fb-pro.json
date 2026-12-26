@@ -5,9 +5,9 @@
   "objek": ["ponsel", "grafik", "orang", "koin"],
   "aksen": "blue",
   "aksen2": "yellow",
-  "out": "public/artikel/gambar/fb-pro-hero.webp",
+  "out": "public/artikel/gambar/fb-pro-hero-v2.webp",
   "alt": "Ilustrasi ponsel di sisi kiri dengan panah putus-putus menuju grafik naik di sisi kanan berlatar biru, disertai ikon dua orang dan koin",
-  "og": "public/artikel/gambar/fb-pro-og.png"
+  "og": "public/artikel/gambar/fb-pro-og-v2.png"
  },
  {
   "template": "langkah",
