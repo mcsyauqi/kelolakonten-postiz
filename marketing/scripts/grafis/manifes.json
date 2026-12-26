@@ -1978,5 +1978,455 @@
    "Figtree Light"
   ],
   "sha256": "d0dbfe1697861f267a44cb9639b466c75b9a27268c44142187d545d4c072921b"
+ },
+ "grafis-linkedin-bahan-dulu-baru-format-v1.webp": {
+  "w": 1600,
+  "h": 2260,
+  "alt": "Ilustrasi meja kerja dengan empat bahan: secarik cerita menjadi postingan teks sampai 3.000 karakter, tumpukan foto sampai 20 gambar, bundel langkah menjadi dokumen sampai 300 halaman, dan kamera demo menjadi video sampai 15 menit",
+  "teksMin": 26,
+  "kata": 42,
+  "porsiGambar": 0.331,
+  "jumlahGambar": 22,
+  "terisi": 0.98,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5a406ceabf88479fc52d951ca469535b425ea4593c3dc38abe49d519b592ba2c"
+ },
+ "grafis-linkedin-setelah-terbit-tulisan-saja-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Ilustrasi postingan yang sudah ditempel di papan: bagian tulisannya masih bisa disunting dengan pensil, sedangkan foto dan pilihan siapa yang bisa melihat sudah digembok",
+  "teksMin": 26,
+  "kata": 22,
+  "porsiGambar": 0.386,
+  "jumlahGambar": 9,
+  "terisi": 0.9,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "e6e723f85df512441a1eb4b83400a8fe57b9081cb70a20765e92bc97b2f47058"
+ },
+ "grafis-linkedin-empat-kiriman-dua-pekan-v1.webp": {
+  "w": 1600,
+  "h": 2180,
+  "alt": "Contoh rekaan empat postingan percetakan kemasan dalam dua pekan: Selasa memperkenalkan diri lewat teks, Kamis tiga foto proses, Selasa berikutnya dokumen enam halaman cara mengukur kotak, dan Kamis menjawab pertanyaan calon pembeli",
+  "teksMin": 26,
+  "kata": 46,
+  "porsiGambar": 0.152,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "50e294dbd3fcd5e3a71bfe168e1edd9c87ce88703e6427a12c784797ee24d645"
+ },
+ "grafis-username-uji-lewat-telepon-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Ilustrasi menguji nama akun lewat telepon: nama sarikitchen_99 membuat lawan bicara bertanya garisnya di mana, sedangkan dapursari.jogja langsung dimengerti",
+  "teksMin": 26,
+  "kata": 20,
+  "porsiGambar": 0.236,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "73563735aa867d800ab939e7712f9608602efe8acd95fcc6ffcb10fda1c8fd2b"
+ },
+ "grafis-username-lama-masih-menempel-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Ilustrasi empat tempat yang masih memuat nama akun lama: situs dan bio, kanal penjualan, kemasan serta spanduk cetak, dan mitra seperti reseller serta media",
+  "teksMin": 26,
+  "kata": 41,
+  "porsiGambar": 0.219,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "de05ed1b7c0cb20f05e92a71d6e0e7f60ca71f0518ec64bf6173d2d4d94b0b33"
+ },
+ "grafis-username-ganti-di-hari-tenang-v1.webp": {
+  "w": 1600,
+  "h": 2100,
+  "alt": "Contoh rekaan kalender 14 hari mengganti username: hari 1 sampai 7 mendata 14 tempat, hari 8 mengumumkan, hari 9 mengganti nama pada pagi hari, hari 10 sampai 14 memperbarui sisanya sampai 11 tempat selesai dan 3 menunggu",
+  "teksMin": 26,
+  "kata": 41,
+  "porsiGambar": 0.184,
+  "jumlahGambar": 44,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5d427f49d4bddee2674e32d82819e73fcbe3d79b5645e0aae217d21d7f94fa0e"
+ },
+ "grafis-riset-nilai-ide-pakai-kue-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Ilustrasi menilai dua ide konten toko kue dengan kue sebagai poin: tahan berapa lama setelah dibuka mendapat 3 untuk bukti, 3 untuk dekat jualan, dan 3 untuk bisa ditunjukkan dengan total 9, sedangkan resep 3 bahan mendapat 3, 1, dan 2 dengan total 6",
+  "teksMin": 26,
+  "kata": 28,
+  "porsiGambar": 0.209,
+  "jumlahGambar": 26,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "136834cdc1d017565afdcb26bdb2685a8e9d02f171d75907c9dfb141380079bc"
+ },
+ "grafis-riset-satu-toples-empat-sudut-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Ilustrasi satu topik daya tahan kue kering menjadi empat konten: uji langsung hari ke-1, ke-7, dan ke-14, kesalahan menutup toples saat kue masih hangat, perbandingan toples kaca, plastik, dan kantong, serta menjawab pertanyaan pelanggan",
+  "teksMin": 26,
+  "kata": 43,
+  "porsiGambar": 0.201,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "584333b8c5585fff3f47f8f6ab14e0c7bdc98c1f5db479e758c29bc49cf68a21"
+ },
+ "grafis-riset-dua-jam-lalu-berhenti-v1.webp": {
+  "w": 1600,
+  "h": 2040,
+  "alt": "Jam besar berisi pembagian riset konten 120 menit: 40 menit membaca pesan pelanggan, 40 menit mencari di Google, TikTok, dan YouTube, 20 menit memberi nilai, dan 20 menit memilih delapan topik",
+  "teksMin": 26,
+  "kata": 24,
+  "porsiGambar": 0.306,
+  "jumlahGambar": 9,
+  "terisi": 0.87,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "6907e1dd07b2653df915fbf903798bc268f6eb71460c00b614dc58ff07ce89bc"
+ },
+ "grafis-catatan-sampai-ke-tiga-dari-seratus-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Contoh rekaan akun kedai kopi: dari setiap 100 pengikut hanya 3 yang bisa melihat catatannya, karena catatan hanya tampil bagi pengikut yang diikuti balik, yaitu 90 dari 3.000 pengikut",
+  "teksMin": 26,
+  "kata": 24,
+  "porsiGambar": 0.512,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0ec5094fb80aa30635800068ea1ad460fb00741c0d20477b9941bc67b15f96df"
+ },
+ "grafis-satu-catatan-satu-kabar-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Ilustrasi empat catatan pendek yang ditempel di benda usahanya: PO kue kering tutup Jumat di toples, slot foto Sabtu tinggal 2 di kamera, pilihan matcha atau ube di dua cangkir, dan cari tukang jahit di kaos",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.209,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "e8e0e18a66529348134a02999b70142429348c26efe529529fee34a67ec767f6"
+ },
+ "grafis-catatan-bertanya-lebih-banyak-dibalas-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Contoh rekaan hasil sepuluh catatan kedai kopi: lima catatan berisi kabar mendapat 4 balasan dan 1 pesanan, lima catatan berisi pertanyaan mendapat 15 balasan dan 5 pesanan",
+  "teksMin": 26,
+  "kata": 26,
+  "porsiGambar": 0.195,
+  "jumlahGambar": 25,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9e6bdf2f188c6998730d11ae3d323c27e27f73c7e0c2f0238c3fa368f3135b64"
+ },
+ "grafis-polling-suara-lalu-pesanan-awal-v1.webp": {
+  "w": 1600,
+  "h": 2360,
+  "alt": "Contoh rekaan toko sambal: satu dari lima penonton memilih, bawang mendapat 40 suara dan teri 24 suara, lalu toko membuka 20 pesanan awal sebelum memproduksi",
+  "teksMin": 26,
+  "kata": 40,
+  "porsiGambar": 0.284,
+  "jumlahGambar": 20,
+  "terisi": 0.96,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d01b724bb1a1da8a27cf5397b55b9df330da410e0069fd5d8f0e10e6bb8f8bc4"
+ },
+ "grafis-polling-beri-dua-pilihan-setara-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Ilustrasi menulis pertanyaan polling: suka rasa dan kemasannya berisi dua pertanyaan sehingga pembeli bingung, sedangkan toples atau pouch menampilkan dua pilihan setara yang mudah dijawab",
+  "teksMin": 26,
+  "kata": 29,
+  "porsiGambar": 0.171,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9be5c6487c156248eb8f8933051e13129cc46dae3a4d5795dc493db208f3df67"
+ },
+ "grafis-polling-tiga-layar-bersambung-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Draf susunan tiga layar cerita: layar pertama menunjukkan dua botol calon varian, layar kedua meminta memilih bawang atau teri, layar ketiga menjanjikan pengumuman besok jam 7 malam",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.367,
+  "jumlahGambar": 13,
+  "terisi": 0.945,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "19dcf1ec0ce20fa2021f37c71e3131de66b43436723b818e67dbf3e71df45e10"
+ },
+ "grafis-pin-etalase-atau-rak-video-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Perumpamaan dua tempat sematan Instagram: kisi utama seperti etalase depan toko yang langsung terlihat berisi tiga pajangan, sedangkan tab Reels seperti rak video di dalam yang baru terlihat setelah dibuka",
+  "teksMin": 26,
+  "kata": 27,
+  "porsiGambar": 0.389,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "cc1388f13ca7bea449228b0b7ace4a0ea34e022f293589f118ae5098b74aa1c2"
+ },
+ "grafis-pin-tiga-sematan-tiga-pertanyaan-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Contoh rekaan katering rumahan: calon pembeli bertanya berapa harganya, bagaimana pesannya, dan bisa dipercaya atau tidak, lalu tiga sematan menjawab dengan menu dan harga, cara pesan, serta foto acara pelanggan",
+  "teksMin": 26,
+  "kata": 22,
+  "porsiGambar": 0.37,
+  "jumlahGambar": 25,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "bf9c911b45704171940713b5333a60da223dd148e15d2c111dbdf5e5abd78c6d"
+ },
+ "grafis-pin-daftar-harga-kurangi-pertanyaan-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Contoh rekaan toko kue: sebelum daftar harga disematkan, 8 dari 20 pesan menanyakan harga atau 40 persen, dan sesudah disematkan tinggal 5 dari 20 pesan atau 25 persen",
+  "teksMin": 26,
+  "kata": 25,
+  "porsiGambar": 0.214,
+  "jumlahGambar": 41,
+  "terisi": 0.954,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "3e8b34ded65db275e5d77b7653f90f438d56f19532e912e3a194e8fcb0fce1bc"
+ },
+ "grafis-like-tutup-papan-atau-tutup-mata-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Perumpamaan dua pengaturan jumlah suka: pada postingan sendiri papan angkanya ditutup kain sehingga pengunjung tidak melihat, sedangkan pada postingan orang lain Anda yang memakai kacamata gelap dan pengunjung lain tetap melihat angkanya",
+  "teksMin": 26,
+  "kata": 40,
+  "porsiGambar": 0.249,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d718dea774921a8023ed2fca5844d9c27cfa476e053fde8cc34712a011d94068"
+ },
+ "grafis-like-lemari-pesanan-atau-menu-baru-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Dua contoh keputusan: pembuat lemari pesanan menutup angka suka karena pembelinya sedikit dan detail kayunya lebih penting, sedangkan warung yang membandingkan dua menu baru membiarkan angkanya terlihat",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.214,
+  "jumlahGambar": 16,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d2f61282b533c3e7677cfbe2c671d755436ee456ef30b2de1c306ad60ff92b26"
+ },
+ "grafis-like-ditutup-hasilnya-imbang-v1.webp": {
+  "w": 1600,
+  "h": 1960,
+  "alt": "Contoh rekaan toko tas: timbangan seimbang antara delapan postingan dengan angka terlihat dan delapan postingan dengan angka tertutup, keduanya menghasilkan 6 interaksi per seribu akun",
+  "teksMin": 26,
+  "kata": 29,
+  "porsiGambar": 0.458,
+  "jumlahGambar": 7,
+  "terisi": 0.962,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0b7510e9a17b489ad7df0f142df65908b41446cdb5ac8591103c6bd380c97725"
+ },
+ "grafis-duet-berdampingan-stitch-bergantian-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Perbandingan Duet dan Stitch: Duet menampilkan dua orang menari berdampingan pada saat yang sama, sedangkan Stitch menyambung potongan video asli dengan video Anda seperti dua kain dijahit",
+  "teksMin": 26,
+  "kata": 22,
+  "porsiGambar": 0.33,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d55def105c771a2a22cec0b09cb47d85997f25b6854d62e0d20163c776faf0ce"
+ },
+ "grafis-stitch-lima-detik-tanya-sisanya-jawab-v1.webp": {
+  "w": 1600,
+  "h": 2020,
+  "alt": "Contoh rekaan Stitch 30 detik milik Kopi Sudut: detik 0 sampai 5 potongan pertanyaan kenapa kopi filter asam, detik 5 sampai 22 menunjukkan biji sangrai terang dan gelap, detik 22 sampai 30 mengajak berkomentar",
+  "teksMin": 26,
+  "kata": 41,
+  "porsiGambar": 0.27,
+  "jumlahGambar": 8,
+  "terisi": 0.959,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "acb91e400cf42227ac700690fecb40c5e68b2b8b8312606e3bafca71b6e54144"
+ },
+ "grafis-stitch-lebih-memancing-komentar-v1.webp": {
+  "w": 1600,
+  "h": 2020,
+  "alt": "Contoh rekaan Kopi Sudut: setiap seribu tayangan, Stitch mendapat 7 komentar sedangkan video biasa mendapat 4 komentar",
+  "teksMin": 26,
+  "kata": 26,
+  "porsiGambar": 0.179,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "785da66712877656935b324850ff78e8c903bfb985f29080ee7f5cc4e9194be4"
+ },
+ "grafis-saluran-siapkan-pesan-pertama-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Ilustrasi langkah membuat saluran Instagram: siapkan teks pesan pertama, buka Pesan lalu Tulis, isi nama saluran Kabar Panen Kebun Rara, kemudian kirim pesan pertama yang membunyikan notifikasi semua pengikut",
+  "teksMin": 26,
+  "kata": 44,
+  "porsiGambar": 0.25,
+  "jumlahGambar": 16,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9e120d26c4ef71f3b4b1e595bf7d6365c7c5e54cc1bf980a5d61bac8769169aa"
+ },
+ "grafis-saluran-lima-kabar-dua-minggu-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Contoh rekaan jadwal saluran Kebun Rara: minggu pertama Selasa stok panen dan Jumat polling sayur, minggu kedua Selasa hasil polling, Kamis catatan suara dari kebun, dan Jumat membuka pertanyaan",
+  "teksMin": 26,
+  "kata": 39,
+  "porsiGambar": 0.162,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "1abf05ce1ffe7921f068a23f700a1b673730e2ce701125fd6e5901cc0a57c10f"
+ },
+ "grafis-saluran-dari-anggota-ke-pesanan-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Contoh rekaan hasil saluran sebulan: 180 anggota, 54 mengisi polling, 27 klik tautan pesan, dan 6 pesanan, digambarkan sebagai keranjang sayur yang makin kecil",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.23,
+  "jumlahGambar": 20,
+  "terisi": 0.973,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a1832f25f4d7d0798fcf04d5fa91a47e0136f984cbb7d6727ea9c6dbf5a8c051"
+ },
+ "grafis-live-peragaan-hp-kelas-laptop-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Perbandingan live Instagram: ponsel di penyangga merekam peragaan membersihkan sepatu dan mudah dipindah, sedangkan laptop dengan kamera tambahan menayangkan kelas dan butuh perangkat lunak streaming",
+  "teksMin": 26,
+  "kata": 23,
+  "porsiGambar": 0.33,
+  "jumlahGambar": 13,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "b3f7980bfc965e936cc9af5be01936979ed3e4b1736f280de46d74fcb606bde9"
+ },
+ "grafis-live-tiga-puluh-menit-sepatu-putih-v1.webp": {
+  "w": 1600,
+  "h": 2360,
+  "alt": "Contoh rekaan susunan live 30 menit membersihkan sepatu putih, tinggi tiap bagian sesuai lamanya: 3 menit menyapa, 10 menit memperagakan, 10 menit tanya jawab, 4 menit cara memesan, dan 3 menit pamit",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.165,
+  "jumlahGambar": 12,
+  "terisi": 0.973,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "b9fa1e9798358b21d1b4b37f6a29ae181ed6aecd7693e52ebddfbfdd8ec04b30"
+ },
+ "grafis-live-satu-rekaman-tiga-potongan-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Ilustrasi pekerjaan setelah live Instagram: tangkap layar pertanyaan penting, unduh rekaman sebelum arsip 30 hari habis, bagikan tayangan ulang, lalu gunting menjadi tiga video pendek",
+  "teksMin": 26,
+  "kata": 32,
+  "porsiGambar": 0.283,
+  "jumlahGambar": 15,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "4cbd42726f0b4fe96aa2ee82eadc05e3c74dd1d43ecae7672c4f7ed8eceafe4e"
  }
 }

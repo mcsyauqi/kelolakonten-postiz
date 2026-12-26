@@ -1,0 +1,22 @@
+import { C, t, balon, hp, panah, nomor, ik, vis, bidang, svg, jam, silang, cek, sektor } from "../kit.mjs";
+import { st, lb, ava, org, papan, baris, jalur, gambar, tombol, ki, pita, besar, kisi, sel, kepala } from "../adegan.mjs";
+import * as B from "../benda-aea.mjs";
+const G = B.garis;
+export default [
+  { nama: "saluran-siapkan-pesan-pertama", h: 1080, bg: C.latar, alt: "Ilustrasi langkah membuat saluran Instagram: siapkan teks pesan pertama, buka Pesan lalu Tulis, isi nama saluran Kabar Panen Kebun Rara, kemudian kirim pesan pertama yang membunyikan notifikasi semua pengikut",
+    html: kepala(`Siapkan ${st("pesan pertama")} sebelum menekan Buat`, C.mint) +
+      B.kertas(60, 200, 170, 190, B.teksSamar(170, 40, 6)) + vis({ x: 180, y: 280, w: 120, h: 120 }, ik("pensil", 120)) + nomor(1, { x: 38, y: 186 }) + lb("Tulis dulu di catatan", "Isi, jadwal, tempat bertanya", 330, 236, 420, { sa: 34 }) +
+      vis({ x: 610, y: 390, w: 140, h: 140 }, ik("surat", 140)) + nomor(2, { x: 590, y: 390 }) + lb("Buka Pesan, ketuk Tulis", "Lalu pilih Buat saluran", 200, 420, 370, { sa: 34 }) +
+      gambar(48, 560, 420, 190, `<path d="M70 100v88M350 100v88" ${G(14)}/><path d="M4 4h412v124H4Z" fill="${C.persik}" ${G(5)}/>`) + t("<b>Kabar Panen Kebun Rara</b>", { x: 64, y: 604, w: 390, s: 31, al: "center", atas: 1 }) + nomor(3, { x: 32, y: 546 }) + lb("Beri nama dan masa berlaku", "", 500, 590, 270, { sa: 34 }) +
+      bidang({ x: 0, y: 770, w: 800, h: 310, bg: C.aksen, rad: 0, css: `border-top:3px solid ${C.ink};` }) + vis({ x: 48, y: 800, w: 160, h: 160 }, ik("toa", 160)) + nomor(4, { x: 32, y: 790, bg: C.latar }) + [0, 1, 2, 3].map((i) => ava(i + 1, 240 + i * 128, 806, 112, { bg: C.latar })).join("") + lb("Kirim, semua pengikut diundang", "Jangan habiskan untuk mengetik tes", 240, 934, 520, { sa: 32 }) },
+  { nama: "saluran-lima-kabar-dua-minggu", h: 1040, bg: C.latar, alt: "Contoh rekaan jadwal saluran Kebun Rara: minggu pertama Selasa stok panen dan Jumat polling sayur, minggu kedua Selasa hasil polling, Kamis catatan suara dari kebun, dan Jumat membuka pertanyaan",
+    html: kisi(1040) + kepala(`Lima kabar sudah cukup untuk ${st("dua minggu")}`, C.aksen) + t("Minggu 1", { x: 48, y: 184, w: 300, s: 34, f: "judul" }) + t("Minggu 2", { x: 48, y: 564, w: 300, s: 34, f: "judul" }) +
+      sel(48, 240, 340, 290, C.mint, "Selasa") + B.selada(66, 306, 120) + B.tomat(180, 324, 100) + B.wortel(272, 304, 116) + t("<b>Stok panen hari ini</b>", { x: 66, y: 472, w: 300 }) +
+      sel(412, 240, 340, 290, C.merahmuda, "Jumat") + B.selada(424, 300, 136) + B.wortel(612, 298, 136) + t("atau", { x: 562, y: 364, w: 60, al: "center" }) + t("<b>Pilih sayur pekan depan</b>", { x: 430, y: 472, w: 310 }) +
+      sel(48, 620, 224, 290, C.aksenMuda, "Selasa") + B.selada(82, 672, 154) + t("<b>Yang menang dipanen</b>", { x: 66, y: 832, w: 190 }) +
+      sel(288, 620, 224, 290, C.toska, "Kamis") + gambar(312, 700, 176, 100, `<path d="${[20, 50, 84, 60, 92, 70, 40, 76, 30].map((h, i) => `M${10 + i * 19} ${50 - h / 2}v${h}`).join("")}" stroke="${C.ink}" stroke-width="11" stroke-linecap="round"/>`) + t("<b>Suara dari kebun</b>", { x: 306, y: 832, w: 190 }) +
+      sel(528, 620, 224, 290, C.ungu, "Jumat") + vis({ x: 576, y: 684, w: 130, h: 130 }, ik("chat", 130)) + t("<b>Tanya jawab 24 jam</b>", { x: 546, y: 832, w: 190 }) + t("Contoh rekaan Kebun Rara", { x: 48, y: 964, w: 400 }) },
+  { nama: "saluran-dari-anggota-ke-pesanan", h: 1080, bg: C.mint, alt: "Contoh rekaan hasil saluran sebulan: 180 anggota, 54 mengisi polling, 27 klik tautan pesan, dan 6 pesanan, digambarkan sebagai keranjang sayur yang makin kecil",
+    html: kepala(`Dari ${st("180 anggota")} jadi 6 pesanan`, C.latar, { y: 54 }) +
+      [[180, "anggota bergabung", "7,5% dari 2.400 pengikut", 420, C.aksen], [54, "ikut polling", "30% anggota", 320, C.persik], [27, "klik tautan pesan", "Pakai tautan khusus saluran", 230, C.merahmuda], [6, "pesanan", "2 dari 9 klik", 150, C.toska]].map(([n, a, b, w, bg], i) => { const y = 196 + i * 200; return gambar(48 + (420 - w) / 2, y + 40, w, 130, `<path d="M4 4h${w - 8}l-22 122H26Z" fill="${bg}" ${G(5)}/><path d="M12 40h${w - 24}M18 78h${w - 36}" ${G(3)}/>`) + [...Array([7, 5, 3, 1][i])].map((_, k) => { const n2 = [7, 5, 3, 1][i], x = 48 + 210 - n2 * 27 + k * 54; return [B.selada, B.tomat, B.wortel][k % 3](x - 3, y - 12, 60); }).join("") + besar(n, 500, y + 26, { w: 200, s: 64 }) + lb(a, b, 500, y + 92, 280); }).join("") + t("Contoh rekaan, satu bulan", { x: 48, y: 1018, w: 400 }) },
+];
