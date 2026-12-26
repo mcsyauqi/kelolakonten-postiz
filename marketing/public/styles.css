@@ -106,7 +106,7 @@ summary::-webkit-details-marker{display:none}
 .page-num{background:#fff;box-shadow:0 0 0 1px var(--rule)}.page-num:hover{background:var(--biru)}.page-num[aria-current]{background:var(--accent);color:#fff}
 .page-step{gap:9px;padding:0 20px;border:1px solid var(--rule);border-radius:10px}a.page-step:hover{background:var(--abu)}.page-step.is-disabled{color:var(--muted);border-color:var(--line)}.page-gap{color:var(--muted)}
 
-/* Alat */
+/* Tools */
 .tool-shell{padding:clamp(40px,4.4vw,64px) 0 var(--section)}
 .tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:34px}
 .tool-card{background:#fff;box-shadow:0 0 0 1px var(--rule);padding:30px 32px 34px;min-width:0}.tool-grid>.tool-card:first-child{background:var(--biru)}.tool-card h2{font-size:27px}

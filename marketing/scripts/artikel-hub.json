@@ -204,7 +204,7 @@
   "tugas-social-media-manager": {
     "label": "Strategi",
     "judul": "Tugas social media manager",
-    "ringkasan": "Rincian job desk, ritme kerja mingguan, alat, dan contoh pembagian tugas untuk UMKM."
+    "ringkasan": "Rincian job desk, ritme kerja mingguan, tools, dan contoh pembagian tugas untuk UMKM."
   },
   "sop-media-sosial": {
     "label": "Operasional",
@@ -287,12 +287,12 @@
     "ringkasan": "Promote atau Ads Manager, struktur tiga tingkat, anggaran minimal $50 dan $20, serta cara mengukur hasil."
   },
   "aplikasi-manajemen-media-sosial-open-source": {
-    "label": "Alat",
+    "label": "Tools",
     "judul": "Aplikasi manajemen media sosial open source",
     "ringkasan": "Postiz, Mixpost, dan Socioboard dibandingkan, plus arti lisensi AGPL dan pekerjaan yang pindah ke tim saat self-host."
   },
   "alternatif-buffer": {
-    "label": "Alat",
+    "label": "Tools",
     "judul": "Alternatif Buffer untuk tim Indonesia",
     "ringkasan": "Enam alternatif Buffer dengan harga resmi bertanggal, biaya untuk 10 kanal, dan rubrik memilih."
   },

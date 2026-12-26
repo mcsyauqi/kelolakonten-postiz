@@ -7,7 +7,7 @@ Kelola Konten adalah ruang kerja konten sosial untuk UMKM, kreator, dan agensi I
 - TikTok dan YouTube otomatis hanya tayang setelah aplikasi lolos audit platform.
 - Unified external DM, competitor analytics, dan laporan PDF berlogo agensi berstatus segera.
 
-## Alat
+## Tools
 - Cek Engagement Rate: https://kelolakonten.com/alat/cek-engagement-rate
 - Template kalender konten: https://kelolakonten.com/alat/template-kalender
 
@@ -69,7 +69,7 @@ Kelola Konten adalah ruang kerja konten sosial untuk UMKM, kreator, dan agensi I
 - Social Media Marketing Adalah: Pengertian dan Strategi UMKM: https://kelolakonten.com/artikel/social-media-marketing-adalah
 - Contoh SOP Media Sosial untuk Tim Kecil dan Agensi (Bisa Disalin): https://kelolakonten.com/artikel/sop-media-sosial
 - Tools Media Sosial untuk Agensi: Rubrik Evaluasi: https://kelolakonten.com/artikel/tools-media-sosial-untuk-agensi
-- Tugas Social Media Manager: Job Desk, Alur Kerja, dan Alatnya: https://kelolakonten.com/artikel/tugas-social-media-manager
+- Tugas Social Media Manager: Job Desk, Alur Kerja, dan Tools-nya: https://kelolakonten.com/artikel/tugas-social-media-manager
 - Ukuran Feed Instagram: Rasio dan Piksel yang Aman: https://kelolakonten.com/artikel/ukuran-feed-instagram
 - Upload Video YouTube Otomatis: OAuth dan Batasannya: https://kelolakonten.com/artikel/upload-video-youtube-otomatis
 - User Generated Content: Cara Mengajak Pelanggan dan Izin Repost: https://kelolakonten.com/artikel/user-generated-content
