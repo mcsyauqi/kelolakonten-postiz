@@ -1,0 +1,22 @@
+import { C, t, balon, hp, panah, nomor, ik, vis, bidang, svg, jam, silang, cek, sektor } from "../kit.mjs";
+import { st, lb, ava, org, papan, baris, jalur, gambar, tombol, ki, pita, besar, kisi, sel, kepala } from "../adegan.mjs";
+import * as B from "../benda-aea.mjs";
+const G = B.garis;
+export default [
+  { nama: "roi-empat-koin-jadi-enam", h: 1040, bg: C.latar, alt: "Contoh rekaan toko kue: biaya media sosial Rp4.000.000 digambarkan empat koin, laba kotor yang kembali Rp6.000.000 enam koin, sehingga untung dua koin dari empat atau ROI 50 persen",
+    html: kepala(`Keluar empat, kembali enam: ${st("ROI 50 persen")}`, C.aksen) +
+      ava(5, 48, 200, 150, { bg: C.merahmuda }) + B.kueTart(210, 200, 160, C.merahmuda) + lb("Biaya Rp4.000.000", "Iklan, foto, alat, jam kerja admin", 48, 380, 330, { sa: 34 }) +
+      [0, 1, 2, 3].map((i) => gambar(440 + (i % 2) * 150, 200 + Math.floor(i / 2) * 130, 130, 120, `<circle cx="65" cy="60" r="54" fill="${C.latar2}" ${G(6)}/><text x="65" y="74" text-anchor="middle" style="font:700 40px 'Figtree'" fill="${C.ink}">Rp</text>`)).join("") +
+      bidang({ x: 0, y: 500, w: 800, h: 540, bg: C.mint, rad: 0, css: `border-top:3px solid ${C.ink};` }) + [0, 1, 2, 3, 4, 5].map((i) => gambar(48 + i * 118, 540, 112, 112, `<circle cx="56" cy="56" r="50" fill="${i > 3 ? C.aksen : C.latar2}" ${G(6)}/><text x="56" y="70" text-anchor="middle" style="font:700 40px 'Figtree'" fill="${C.ink}">Rp</text>`)).join("") + gambar(48, 664, 704, 40, `<path d="M6 8v20h454V8M478 8v20h220V8" fill="none" ${G(5)}/>`) + t("Modalnya balik", { x: 48, y: 704, w: 460, al: "center" }) + t("<b>Untungnya 2</b>", { x: 526, y: 704, w: 226, al: "center" }) +
+      lb("Kembali Rp6.000.000", "Laba kotor dari Instagram dan TikTok", 48, 780, 520, { sa: 34 }) + besar("2 : 4 = 50%", 48, 880, { w: 460, s: 72, c: C.utama }) + t("Contoh rekaan", { x: 48, y: 972, w: 300 }) },
+  { nama: "biaya-gunung-es-media-sosial", h: 1100, bg: C.latar, alt: "Gunung es biaya media sosial: yang terlihat di atas air hanya saldo iklan, sedangkan di bawah air ada jam kerja, produksi konten, kreator dan agensi, langganan alat, serta pelatihan",
+    html: kepala(`Saldo iklan cuma ${st("pucuknya")}`, C.latar, { y: 54 }) + bidang({ x: 0, y: 160, w: 800, h: 260, bg: C.mudaSekali, rad: 0 }) + bidang({ x: 0, y: 417, w: 800, h: 683, bg: C.toska, rad: 0, css: `border-top:5px solid ${C.ink};` }) +
+      gambar(60, 190, 680, 800, `<path d="M340 6L452 120l36 108H196l44-120Z" fill="${C.latar}" ${G(7)}/><path d="M196 230h292l116 150-30 210-150 190-120 14L110 640 70 420Z" fill="${C.muda}" ${G(7)}/>`) +
+      vis({ x: 352, y: 250, w: 100, h: 100 }, ik("toa", 100)) + t("<b>Iklan</b>", { x: 342, y: 356, w: 130, al: "center", s: 30, atas: 1 }) +
+      [["jam", 230, 460, "Jam kerja"], ["kamera", 430, 460, "Produksi"], ["orang", 170, 640, "Kreator, agensi"], ["gear", 400, 640, "Alat"], ["pensil", 320, 810, "Pelatihan"]].map(([i, x, y, s]) => vis({ x: x + 40, y, w: 110, h: 110 }, ik(i, 110)) + t(`<b>${s}</b>`, { x, y: y + 114, w: 190, al: "center", atas: 1 })).join("") + t("Terlihat", { x: 48, y: 370, w: 160, atas: 1 }) + t("Sering lupa dicatat", { x: 24, y: 440, w: 130, atas: 1 }) },
+  { nama: "roi-lima-pekerjaan-tiap-bulan", h: 1060, bg: C.latar, alt: "Alur bulanan menghitung ROI: awal bulan menetapkan tujuan dan memasang pelacak, akhir bulan mengumpulkan nilai dan biaya, lalu memutuskan platform yang ditambah, diubah, atau dihentikan",
+    html: kisi(1060) + kepala(`Pasang pelacak di awal, ${st("hitung di akhir")}`, C.ungu) +
+      sel(48, 210, 704, 250, C.aksen, "Tanggal 1", { s: 34 }) + vis({ x: 56, y: 268, w: 160, h: 160 }, ik("target", 160)) + lb("Tujuan", "Yang bisa jadi rupiah", 222, 296, 170, { sa: 32 }) + vis({ x: 388, y: 268, w: 160, h: 160 }, ik("tautan", 160)) + lb("Pelacak", "UTM, kode promo, kolom sumber", 546, 290, 190, { sa: 32 }) +
+      sel(48, 490, 704, 250, C.toska, "Akhir bulan", { s: 34 }) + vis({ x: 56, y: 550, w: 160, h: 160 }, ik("koin", 160)) + lb("Nilai", "Laba kotor tiap platform", 222, 586, 170, { sa: 32 }) + vis({ x: 388, y: 550, w: 160, h: 160 }, ik("dokumen", 160)) + lb("Biaya", "Periode yang sama", 546, 576, 190, { sa: 32 }) +
+      sel(48, 770, 704, 190, C.mint, "Lalu putuskan", { s: 34 }) + [["roket", "Tambah"], ["pensil", "Ubah"], ["silang", "Stop"]].map(([i, s], k) => vis({ x: 72 + k * 222, y: 822, w: 120, h: 120 }, ik(i, 120)) + t(`<b>${s}</b>`, { x: 196 + k * 222, y: 868, w: 120 })).join("") },
+];
