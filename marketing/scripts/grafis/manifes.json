@@ -2428,5 +2428,1730 @@
    "Figtree Light"
   ],
   "sha256": "4cbd42726f0b4fe96aa2ee82eadc05e3c74dd1d43ecae7672c4f7ed8eceafe4e"
+ },
+ "grafis-judul-sampul-di-tengah-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Satu sampul Reels dalam tiga tampilan: tab Reels penuh 1080 x 1920, grid profil 1080 x 1440, dan feed 1080 x 1080. Bagian atas dan bawah terpotong, judul di tengah tetap utuh",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.341,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "31148763b1884ee07c31eba656ceb4b4d8ee7d735ad1e32b0193a7cc49d1fd43"
+ },
+ "grafis-batas-durasi-reels-v1.webp": {
+  "w": 1600,
+  "h": 1960,
+  "alt": "Batas durasi Reels menurut empat keterangan resmi: multi-klip 3 menit, unggah lewat API 15 menit, iklan 15 menit, rekam dan edit di aplikasi hingga 20 menit",
+  "teksMin": 28,
+  "kata": 42,
+  "porsiGambar": 0.175,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0dd7a16ec4ef12e2cabdd2c76740dea8e2c3af2c360edd2f7eb3ed5905faff81"
+ },
+ "grafis-alur-reels-pas-ukuran-v1.webp": {
+  "w": 1600,
+  "h": 2020,
+  "alt": "Enam langkah membuat Reels: kanvas 9:16, rekam tegak, teks di luar 14 persen atas dan 35 persen bawah, sampul dengan judul di tengah, ekspor MP4, lalu jadwalkan. Langkah teks dan sampul disorot",
+  "teksMin": 27,
+  "kata": 37,
+  "porsiGambar": 0.167,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "54552dbd629f12f5acdc74634e7605d96c618f0d2af9079f8ea70c3bcdf7d518"
+ },
+ "grafis-reels-lolos-penjadwal-v1.webp": {
+  "w": 1600,
+  "h": 1740,
+  "alt": "Ban berjalan pemeriksa Reels: durasi minimal 3 detik, berkas di bawah 300 MB, dan sampul JPEG maksimal 8 MB bila diunggah lewat API",
+  "teksMin": 27,
+  "kata": 40,
+  "porsiGambar": 0.312,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a9e362c0d848b8aadefb92fc3fcfbf16a1c70cc5dcbaa5992ca0e6fcc06254b4"
+ },
+ "grafis-buka-insight-di-laptop-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Jendela instagram.com: Dashboard di menu kiri, Insights, pilihan Account atau Content, lalu rentang 7, 14, 30, atau 90 hari",
+  "teksMin": 27,
+  "kata": 31,
+  "porsiGambar": 0.521,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "72b877d27ade1ceb312800c9e8c07ffa6554be6369fe9616c50925ebd50e1e25"
+ },
+ "grafis-tiga-views-satu-viewer-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Satu orang memutar video yang sama tiga kali: tercatat 3 views tetapi 1 viewer. Interactions juga menghitung kejadian, accounts engaged menghitung akun",
+  "teksMin": 29,
+  "kata": 24,
+  "porsiGambar": 0.195,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "14ca4755f057cf96dbd0ff99e2c6a1378934fcd18fe297e7d56841f7389d863d"
+ },
+ "grafis-empat-nasib-konten-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Kuadran penonton dan respons: ramai dan disukai lanjutkan jadi seri, sepi tapi disukai uji jam dan sampul, ramai tapi dingin pertajam ajakan, sepi dan dingin ganti topik",
+  "teksMin": 28,
+  "kata": 34,
+  "porsiGambar": 0.18,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0aa845b247d3cdeedff66906e8734ed402300233e7cb137b000f1c1b93eb80e1"
+ },
+ "grafis-hook-cuma-pintu-masuk-v1.webp": {
+  "w": 1600,
+  "h": 1760,
+  "alt": "Pita video pendek berisi empat potongan: hook di detik pertama, janji, isi yang paling panjang, dan satu ajakan di akhir",
+  "teksMin": 28,
+  "kata": 28,
+  "porsiGambar": 0.443,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "24f01893d5a82b76324f8f827f3c94108b9640893b46849271916f5b384f6c6a"
+ },
+ "grafis-delapan-jenis-hook-v1.webp": {
+  "w": 1600,
+  "h": 2040,
+  "alt": "Delapan jenis hook yang digilir: pertanyaan, masalah, hasil dulu, kesalahan umum, angka konkret, sebelum sesudah, cerita singkat, dan kontras",
+  "teksMin": 27,
+  "kata": 41,
+  "porsiGambar": 0.166,
+  "jumlahGambar": 16,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f0bf857a0ecb9b3648b2e993f5a45c50b4d3889cca7c590fde7b5597f9e83808"
+ },
+ "grafis-hook-tanpa-suara-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Ponsel menampilkan pembuka video dengan tiga lapisan: gambar tangan membuka kue, teks di layar, dan kalimat pertama yang diucapkan",
+  "teksMin": 27,
+  "kata": 28,
+  "porsiGambar": 0.338,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "7d43e0ca599685874aa0023557999f0318eee1a5bbe3bc971660ba1730eef8b0"
+ },
+ "grafis-uji-hook-empat-minggu-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Kalender empat minggu uji hook: tulis tiga versi pembuka, posting di jam yang mirip, bandingkan retensi, lalu simpan pola pemenang",
+  "teksMin": 28,
+  "kata": 50,
+  "porsiGambar": 0.177,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "57bba2a4d5a530d1cfa5e2a981cba6626937abc141dd5a0b32382bc53b4c31c4"
+ },
+ "grafis-lima-tinggi-satu-lebar-v1.webp": {
+  "w": 1600,
+  "h": 1720,
+  "alt": "Lima rasio Instagram dengan lebar sama 1080 piksel: 1,91:1 setinggi 566, 1:1 setinggi 1080, 4:5 setinggi 1350, 3:4 setinggi 1440, dan 9:16 setinggi 1920",
+  "teksMin": 27,
+  "kata": 27,
+  "porsiGambar": 0.254,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "cc7f56ea94f3568e69b38babceae2fa56df43afe60f03837538f3ea4d6ee03b6"
+ },
+ "grafis-tepi-hilang-di-grid-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Empat posting dipotong ke petak grid 3:4: lanskap kehilangan sisi paling banyak, persegi terpotong sedikit, potret 4:5 hampir utuh, dan 9:16 terpotong atas bawah",
+  "teksMin": 28,
+  "kata": 33,
+  "porsiGambar": 0.226,
+  "jumlahGambar": 20,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "40993f3612ea30d0a836a5fde90228459e545c82d1ae72f029ab8b1b3e6c0297"
+ },
+ "grafis-tengah-layar-paling-aman-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Layar 9:16 dengan 14 persen atas, 35 persen bawah, dan 6 persen sisi tertutup antarmuka. Teks, wajah, dan produk ditaruh di tengah",
+  "teksMin": 28,
+  "kata": 33,
+  "porsiGambar": 0.306,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f4180182e69557118fb4ae269c56a68d329b46f7fa8ec4ba4bfddb2ffa15e1c3"
+ },
+ "grafis-199-dibagi-2400-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Contoh engagement rate: 150 suka, 18 komentar, 22 simpan, dan 9 bagikan berjumlah 199, dibagi reach 2.400, dikali 100 menjadi 8,29 persen",
+  "teksMin": 28,
+  "kata": 29,
+  "porsiGambar": 0.188,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5bb7303360bef9299f10da58415a5fcaaa4c18cf90012458aebbcb928a9449a6"
+ },
+ "grafis-satu-posting-tiga-hasil-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Satu posting contoh dengan 199 interaksi: per reach 2.400 hasilnya 8,29 persen, per pengikut 5.000 hasilnya 3,98 persen, per views 6.000 hasilnya 3,32 persen",
+  "teksMin": 27,
+  "kata": 28,
+  "porsiGambar": 0.319,
+  "jumlahGambar": 3,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "bd412ece8fcc86080470344202d5a906383bce019e688ad0978c335d2e26a700"
+ },
+ "grafis-tunggu-48-jam-dulu-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Urutan menghitung engagement rate: tunggu 48 jam, tarik data per posting, pilih satu pembagi, hitung, lalu bandingkan dengan periode yang sama",
+  "teksMin": 27,
+  "kata": 36,
+  "porsiGambar": 0.181,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "89af93d25224bd0b5dd6ef6aef8857b0e3b7bbb931260e42e053254c95bf66de"
+ },
+ "grafis-tiga-orang-lima-tayang-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Contoh toko kue: akun A melihat sekali, akun B tiga kali, akun C sekali. Reach 3, impression 5, frekuensi 1,67",
+  "teksMin": 28,
+  "kata": 20,
+  "porsiGambar": 0.174,
+  "jumlahGambar": 16,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "eab083892341d80786407aab182fd5c75f798551a60dc0d05c1aaa0ec2e67b3e"
+ },
+ "grafis-nama-beda-maksud-dua-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Padanan reach dan impression di empat platform: Instagram Viewers dan Views, iklan Meta Reach dan Impressions, TikTok Unique viewers dan Views, YouTube Unique viewers dan Impressions",
+  "teksMin": 28,
+  "kata": 31,
+  "porsiGambar": 0.234,
+  "jumlahGambar": 20,
+  "terisi": 0.974,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9afee5c4cb84310bd15abcf2a3b629106971a2a65a50e42081906eb71976549d"
+ },
+ "grafis-tiga-kali-per-akun-v1.webp": {
+  "w": 1600,
+  "h": 1640,
+  "alt": "Contoh toko kue: 12.000 impression dibagi 4.000 reach sama dengan frekuensi 3,0 kali per akun dalam sebulan",
+  "teksMin": 28,
+  "kata": 22,
+  "porsiGambar": 0.192,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "dfa42d30c8bb724da3195dd03e0670562169406c73959edad394037f4bed0472"
+ },
+ "grafis-empat-arah-reach-frekuensi-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Empat pola reach dan frekuensi: reach naik berarti orang baru, frekuensi naik berarti orang yang sama, reach turun frekuensi naik berarti menyempit, keduanya turun cek jumlah unggahan",
+  "teksMin": 29,
+  "kata": 33,
+  "porsiGambar": 0.277,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "63ca5690084a9e33ffa4d4c3a93d2520be914e395b5bb6fafa81424c426bda8b"
+ },
+ "grafis-tiga-baris-laporan-bulanan-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Lembar laporan bulanan dengan tiga baris: berapa orang berbeda, berapa kali tampil, dan seberapa sering orang yang sama diingatkan. Pemilik usaha bertanya artinya",
+  "teksMin": 27,
+  "kata": 40,
+  "porsiGambar": 0.483,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "23afb1e3f8b02b416ccc09a32f8dc797a5189932de4380b247bdff40fa3370ee"
+ },
+ "grafis-ruang-tinggi-carousel-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Empat rasio carousel selebar 1080 piksel berisi teks yang sama: lanskap 566, persegi 1080, potret 4:5 1350, dan potret 3:4 1440 piksel",
+  "teksMin": 28,
+  "kata": 32,
+  "porsiGambar": 0.24,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9836d5e819a699ae8d5c434655934b530a58fe10bd763b532009a348731e665f"
+ },
+ "grafis-sisi-slide-pertama-hilang-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Slide dipotong ke petak grid 3:4: persegi kehilangan 135 piksel tiap sisi, slide 4:5 kehilangan sekitar 34 piksel tiap sisi, slide 3:4 utuh",
+  "teksMin": 28,
+  "kata": 31,
+  "porsiGambar": 0.379,
+  "jumlahGambar": 19,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "2b52c70657b91a375927fbfb100be11fa10a708619e81119ef263ebc3eec6f44"
+ },
+ "grafis-slide-satu-jadi-cetakan-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Lima slide carousel berderet: hook, tiga slide isi, dan ajakan. Semua mengikuti bentuk slide pertama, paling banyak 20 per post",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.214,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "b795522c4f2013cfcb5fea2546ff3506f9e8e28c054b51398e1a8aac0c16d8e3"
+ },
+ "grafis-lima-tagar-empat-tugas-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Lima label tagar tergantung di tali: satu merek, dua produk, satu lokal, dan satu komunitas",
+  "teksMin": 27,
+  "kata": 47,
+  "porsiGambar": 0.374,
+  "jumlahGambar": 13,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "faa1b9ba6e9b7383ccbfba6a4cafda1f9b56848f50d0799045544f02d82f8d2c"
+ },
+ "grafis-saring-tagar-satu-jam-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Corong riset tagar: kumpulkan kata pembeli, buka halaman tagarnya, buang yang spam dan umum, susun per set, lalu uji 2 sampai 4 minggu",
+  "teksMin": 27,
+  "kata": 38,
+  "porsiGambar": 0.49,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "86918391895274def08962c6257849b402be5cabace83e665b1d99345282aae7"
+ },
+ "grafis-tagar-di-ujung-caption-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Contoh postingan toko kue: foto, pesan, ajakan, lalu lima tagar di akhir caption. Tagar umum dan tagar yang tidak sesuai isi dicoret",
+  "teksMin": 28,
+  "kata": 46,
+  "porsiGambar": 0.333,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0d5bb4d5cd2df954d56932a54781f6481b725f70041d87a593546681b1f8043c"
+ },
+ "grafis-pilih-tujuh-dari-dua-belas-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Matriks empat pilar konten dan tiga format. Tujuh kotak dipilih untuk satu batch, sisanya dibiarkan kosong",
+  "teksMin": 28,
+  "kata": 20,
+  "porsiGambar": 0.167,
+  "jumlahGambar": 20,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "1faf7ed5ff57762926fd2d42dfe8e379d116faa5f8e6ac00e3d2618429a0ad82"
+ },
+ "grafis-satu-hari-batching-v1.webp": {
+  "w": 1600,
+  "h": 2040,
+  "alt": "Contoh satu hari batching: brief pukul 09, foto dan video pukul 10 sampai 12, istirahat, edit visual pukul 13, caption pukul 15, lalu review dan jadwal pukul 16",
+  "teksMin": 28,
+  "kata": 47,
+  "porsiGambar": 0.196,
+  "jumlahGambar": 20,
+  "terisi": 0.975,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "3a58a2fb710e030cebc213ba81f1f46f38e34b0323b25c4f9d8e1131ddc9b482"
+ },
+ "grafis-satu-pesan-tiga-kanal-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Satu pesan inti kue tahan 5 hari dikirim ke Instagram, TikTok, dan YouTube dengan rasio, panjang caption, ajakan, dan tagar berbeda. Harga dan syarat dicek sebelum jadwal",
+  "teksMin": 28,
+  "kata": 31,
+  "porsiGambar": 0.155,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "16783cda963b07b53f0c439543332e813efa35c9d9ca47b81f848e5194b51410"
+ },
+ "grafis-minggu-dengan-slot-kosong-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Kalender satu minggu: Senin, Kamis, dan Sabtu terjadwal, Selasa dan Jumat masih draft, Rabu dan Minggu sengaja dikosongkan",
+  "teksMin": 27,
+  "kata": 37,
+  "porsiGambar": 0.173,
+  "jumlahGambar": 12,
+  "terisi": 0.964,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "cbf58c22df940a4180476359a20010d60a60ed0fa5323ac82fa58d2665e39c81"
+ },
+ "grafis-garis-bantu-story-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Kanvas story 1080 x 1920 dengan garis bantu 269 piksel dari atas, 672 piksel dari bawah, dan 65 piksel dari tiap sisi",
+  "teksMin": 28,
+  "kata": 24,
+  "porsiGambar": 0.361,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "07e7e07026252e5d6ddb1775323664282bdb9824df0cccc84c1157b30dfaafc9"
+ },
+ "grafis-feed-dibagikan-ke-story-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Desain feed 4:5 yang dibagikan ke story hanya mengisi sekitar 70 persen tinggi layar, sedangkan desain 9:16 mengisi penuh",
+  "teksMin": 28,
+  "kata": 26,
+  "porsiGambar": 0.386,
+  "jumlahGambar": 6,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a3e7ac2b4cd5300dbfe142bb60ffd05bdecf3308e63f13394ac6d403be304f22"
+ },
+ "grafis-cek-story-di-ponsel-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Jalur membuat story: kanvas dan garis bantu, desain di tengah, ekspor, cek pratinjau di ponsel yang disorot, lalu simpan ke sorotan",
+  "teksMin": 28,
+  "kata": 42,
+  "porsiGambar": 0.726,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "7e9bc5f24db5800a20b02e7957f8533e0926ae0b50fff076180ccc11d5866876"
+ },
+ "grafis-story-gagal-lewat-penjadwal-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Percakapan tentang story yang gagal terbit lewat aplikasi penjadwal: gambar wajib JPEG maksimal 8 MB dengan warna sRGB, video MP4 atau MOV",
+  "teksMin": 28,
+  "kata": 33,
+  "porsiGambar": 0.269,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "18f70e131297e5f53c693f23e36703fa370e0d3221d8b978f74e14a3ea5ffcec"
+ },
+ "grafis-1080p-sudah-cukup-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Lima layar 16:9 bersusun dengan skala sama: 4K 3840 x 2160, 1440p 2560 x 1440, 1080p 1920 x 1080, 720p 1280 x 720, dan 480p 854 x 480",
+  "teksMin": 28,
+  "kata": 28,
+  "porsiGambar": 0.407,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5a447c3b93b8b3a3b9e3d9a443ce7d3a38ec4326d26396351c7384ef1709fa7e"
+ },
+ "grafis-jangan-tempel-bilah-hitam-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Empat rasio video di pemutar YouTube komputer: 16:9 penuh, 4:3 dan 1:1 menyisakan ruang kiri kanan, 9:16 diberi ruang oleh pemutar",
+  "teksMin": 28,
+  "kata": 31,
+  "porsiGambar": 0.206,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "2effcc91eef73c3303f0ab43ec68f0f3dfab7c2b155be35a4d7a21a4ee95aace"
+ },
+ "grafis-setelan-ekspor-1080p-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Panel setelan ekspor 1080p untuk YouTube: kanvas 1920 x 1080, frame rate ikut rekaman, MP4 H.264, 8 Mbps atau 12 Mbps untuk 48 sampai 60 fps, audio AAC 48 kHz",
+  "teksMin": 28,
+  "kata": 39,
+  "porsiGambar": 0.565,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "73a781bcf5fe6e31d94e0dc31e1a39b7ef3ecec321201724534b29615e8739f5"
+ },
+ "grafis-tegak-memenuhi-layar-tiktok-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Tiga ponsel TikTok: video 9:16 mengisi penuh dengan minimum 540 x 960, video 1:1 minimum 640 x 640, dan video 16:9 minimum 960 x 540 menyisakan ruang atas bawah",
+  "teksMin": 28,
+  "kata": 32,
+  "porsiGambar": 0.367,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "e9ea4a246387d350626c3268da8791c549d895fb5fe658407f4de7e08b92ae9b"
+ },
+ "grafis-pakai-batas-yang-ketat-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Neraca batas berkas TikTok: unggahan biasa lewat API maksimal 4 GB dan 3 menit, iklan In-Feed maksimal 500 MB dan 10 menit",
+  "teksMin": 28,
+  "kata": 41,
+  "porsiGambar": 0.459,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d0b213abb7683f50638e692fe4cb4017c60bf5a1008b8d9f6494ca204b83d871"
+ },
+ "grafis-jauhkan-harga-dari-tombol-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Layar TikTok: tab di atas, tombol suka komentar bagikan di kanan, nama akun dan caption di bawah. Judul dan harga ditaruh di tengah sedikit ke kiri",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.344,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "625cc125b888786264d19aeddf9f3e6a01d9fc05b769219f53f9821b61a36c8b"
+ },
+ "grafis-pratinjau-sebelum-jadwal-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Enam langkah video TikTok: rekam tegak, proyek 1080 x 1920 30 FPS, ekspor MP4, cek ukuran berkas, pratinjau di ponsel yang disorot, lalu jadwalkan",
+  "teksMin": 27,
+  "kata": 44,
+  "porsiGambar": 0.153,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "ecb94b228674d4672ebffcf9b4e3f74069eb2cc1cdb377a8b86f887d5a5aac3d"
+ },
+ "grafis-punya-halaman-atau-tidak-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Papan arah dua jalur koneksi: tanpa Halaman Facebook memakai Instagram Login, dengan Halaman memakai Facebook Login yang membuka metrik iklan dan label kemitraan",
+  "teksMin": 28,
+  "kata": 28,
+  "porsiGambar": 0.283,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "cd2dd4b7969b4188ee257cb6243b104bbfc631b2e91cc7b62c7630dbfffab977"
+ },
+ "grafis-jadwal-laptop-dicek-di-instagram-v1.webp": {
+  "w": 1600,
+  "h": 2020,
+  "alt": "Alur jadwal posting dari laptop: aset JPEG, caption, review pemilik, pilih waktu WIB, terbit lewat penjadwal, lalu cek di Instagram yang disorot",
+  "teksMin": 27,
+  "kata": 38,
+  "porsiGambar": 0.184,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "3cee32746f8553a551511cbfe30f421400323b92df9dc3a9a47648508cbf795d"
+ },
+ "grafis-empat-penggagal-jadwal-v1.webp": {
+  "w": 1600,
+  "h": 1840,
+  "alt": "Percakapan tim: jadwal gagal karena gambar PNG, link salah, izin akun belum selesai, atau jam tidak ditulis WIB",
+  "teksMin": 28,
+  "kata": 37,
+  "porsiGambar": 0.293,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d19a04d13d9c753a87624d9718c1771a44809b97ec2fe4198d3121436c7ec40f"
+ },
+ "grafis-seratus-upload-dibagi-klien-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Satu project Google Cloud punya jatah 100 upload per hari yang dibagi semua klien, ditambah 10.000 unit untuk pengecekan status, dan berkas maksimal 256 GB",
+  "teksMin": 27,
+  "kata": 42,
+  "porsiGambar": 0.151,
+  "jumlahGambar": 16,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "74104bd27d7238c042fa0ebdc13a9ee3ec914e179d1f27a11ce5e34f9b1376a9"
+ },
+ "grafis-tiga-pintu-status-youtube-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Tiga pintu status video YouTube: pribadi terkunci untuk uji, tidak publik terbuka bagi pemegang link untuk review klien, publik terbuka untuk semua",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.316,
+  "jumlahGambar": 9,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a443aeed35db4e77405e1a9100267ad9bde9c39f6d85860184a33faefaec70df"
+ },
+ "grafis-terkirim-belum-tentu-tayang-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Jalur upload YouTube: tulis judul, review, kirim berkas, YouTube memproses, baca ulang statusnya yang disorot, lalu catat link di kalender",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.741,
+  "jumlahGambar": 13,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a015950c80af6e9214836a4b910e5c4795bec09f846f82e726b5d82ea12fa171"
+ },
+ "grafis-dua-tanda-yang-terlupa-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Halaman detail video YouTube dengan enam isian. Penanda konten anak dan penanda materi buatan AI disorot karena sering terlupa",
+  "teksMin": 28,
+  "kata": 40,
+  "porsiGambar": 0.166,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "35242b0388a8751ff5959d5b4b27ab14408c00008149476042c7ae8d325d8cb2"
+ },
+ "grafis-gilir-format-di-tiap-jam-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Rancangan uji empat minggu: slot siang, sore, dan malam bergantian diisi carousel edukasi dan foto produk",
+  "teksMin": 28,
+  "kata": 20,
+  "porsiGambar": 0.29,
+  "jumlahGambar": 31,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "cbaddf25a155dd538716bb10890658eeeacdde7413d44b5dfa03a92b7dbe6775"
+ },
+ "grafis-dua-slot-lebih-mudah-dibaca-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Dua rak berisi 16 posting: dibagi dua jam menjadi delapan per rak, dibagi tiga jam hanya enam, lima, dan lima per rak",
+  "teksMin": 28,
+  "kata": 31,
+  "porsiGambar": 0.16,
+  "jumlahGambar": 64,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "8d99a0c70f41bee43da4c58124c7391fdc8068f8198c8617f8522982e00d4cab"
+ },
+ "grafis-posting-viral-bukan-patokan-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Titik jangkauan per posting di slot siang, sore, dan malam. Satu titik viral di malam hari dilingkari, sedangkan nilai tengah tertinggi ada di sore",
+  "teksMin": 28,
+  "kata": 19,
+  "porsiGambar": 0.48,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0ae87237c2036f283ba18565bf488bf61913e4f82b74bb220f8a2220a58bc650"
+ },
+ "grafis-review-sehari-sebelum-tayang-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Kalender satu minggu: edukasi Selasa siang, produk Kamis sore, promo Sabtu malam, masing-masing didahului tenggat review sehari sebelumnya, dan Minggu fleksibel",
+  "teksMin": 28,
+  "kata": 31,
+  "porsiGambar": 0.205,
+  "jumlahGambar": 14,
+  "terisi": 0.952,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5736eb6e779a85dc9baf792e89e2dd4653481c4b7cbe8573f8a8a4553115b2bf"
+ },
+ "grafis-enam-ketuk-ke-pribadi-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Tangga menu Instagram: Profile, Menu, Account type and tools, Account type, Switch account type, lalu Switch to personal account yang disorot",
+  "teksMin": 28,
+  "kata": 36,
+  "porsiGambar": 0.217,
+  "jumlahGambar": 5,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "85ae20f8d5a82ab603362d1d02cbd0d45c98d1bcf84910d95cf261f2269efb61"
+ },
+ "grafis-alat-jualan-ikut-pergi-v1.webp": {
+  "w": 1600,
+  "h": 1840,
+  "alt": "Dua kotak pindahan: yang ikut pergi adalah iklan, Facebook Page, tombol Contact, dan koneksi penjadwal; yang tetap adalah posting, DM, dashboard akun publik, dan opsi privat",
+  "teksMin": 28,
+  "kata": 23,
+  "porsiGambar": 0.401,
+  "jumlahGambar": 18,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "8d48ed4d1322221991a7e704c99d8aad56a8a47a0cebe4aae00a86ad7aa2d23b"
+ },
+ "grafis-masih-jualan-jangan-pindah-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Tiga pertanyaan berurutan: masih terima order tetap akun bisnis, masih butuh iklan atau penjadwal pilih akun kreator, hanya dipakai pribadi pindah ke akun pribadi",
+  "teksMin": 27,
+  "kata": 35,
+  "porsiGambar": 0.221,
+  "jumlahGambar": 12,
+  "terisi": 0.971,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "25daeb28b106ba1451c93f81f40538153e9ff89694356ec9ee147861d5d7d022"
+ },
+ "grafis-kunci-promo-baru-caption-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Urutan menyiapkan 12.12: promo dikunci lebih dulu, lalu aset, draf, persetujuan, dan jadwal, seperti gerbong yang ditarik lokomotif",
+  "teksMin": 28,
+  "kata": 37,
+  "porsiGambar": 0.168,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "fbd7a6f95d0cc8859fb3c5eb3472213722f4d262a09ec21ce91df331dadd1e05"
+ },
+ "grafis-tiga-minggu-ke-sabtu-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Kalender 12.12 tahun 2026: 21 sampai 27 November pemanasan, 28 November sampai 4 Desember edukasi, 5 sampai 11 Desember hitung mundur, Sabtu 12 Desember hari H",
+  "teksMin": 28,
+  "kata": 40,
+  "porsiGambar": 0.16,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "30ca37d04a7e8daceee886c678dff9dcd02a9d2bcb7d0e91c028868d81792c00"
+ },
+ "grafis-lonceng-tiga-kali-bunyi-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Pengikut mengetuk lonceng pada pengingat acara Instagram lalu menerima notifikasi 24 jam sebelum, 15 menit sebelum, dan saat acara dimulai",
+  "teksMin": 28,
+  "kata": 32,
+  "porsiGambar": 0.298,
+  "jumlahGambar": 6,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5f9f41347e94694535ad317a458201f0171afa57b10670f9140164e1a8c7880d"
+ },
+ "grafis-catat-tiga-kali-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Buku catatan promo: sebelum 12.12 catat simpan dan klik, saat hari H catat chat dan pesanan per jam, sesudahnya catat pesanan per kanal dan konten terbaik",
+  "teksMin": 28,
+  "kata": 36,
+  "porsiGambar": 0.502,
+  "jumlahGambar": 6,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "6d203f5f38b1cd1b75584a330a6fb3b7a5f89d8fe88c904c37f3adfef1b138e9"
+ },
+ "grafis-diskon-mendadak-atau-bertahap-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Dua toko: yang hanya mengumumkan diskon di hari H kebanjiran pertanyaan, yang bercerita tiga minggu sudah punya pengikut yang siap membeli",
+  "teksMin": 28,
+  "kata": 30,
+  "porsiGambar": 0.224,
+  "jumlahGambar": 11,
+  "terisi": 0.943,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "fd31e3627466cc5fb56d5fe0f064dff134a24ee48182fa072c2a7290d1327e7b"
+ },
+ "grafis-lima-ruang-lima-antrean-v1.webp": {
+  "w": 1600,
+  "h": 2020,
+  "alt": "Gedung Instagram dengan lima ruangan: Feed untuk teman dan minat, Stories untuk orang terdekat, Explore untuk hal baru, Reels untuk hiburan, Search untuk pencarian",
+  "teksMin": 28,
+  "kata": 28,
+  "porsiGambar": 0.252,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "beb703f132202ed0dbcc6c1659a425895fbee142a8827c8d5960dc164b88973b"
+ },
+ "grafis-antrean-feed-lima-pos-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Lima pos pengurutan Feed: kumpulkan kandidat, baca ribuan sinyal, tebak interaksi yang disorot, urutkan, lalu seimbangkan supaya tidak satu akun terus",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.722,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "835a61c57f1ea1a95f6d130a17ec0ead6202adef46e4e56aabc2b87076a24dfc"
+ },
+ "grafis-reel-dengan-watermark-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Reel dengan watermark, bingkai, dan tanpa suara dibandingkan dengan reel bersih, tajam, dan bersuara",
+  "teksMin": 27,
+  "kata": 21,
+  "porsiGambar": 0.406,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "916cfbb4ecf22e3f019fa209540919232abb7e4c8d6164446b1425ef4ce7f7a8"
+ },
+ "grafis-ubah-satu-lihat-hasilnya-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Uji empat minggu: minggu pertama catat saja, minggu kedua dan ketiga ubah satu hal misalnya pembuka video, minggu keempat bandingkan rasionya",
+  "teksMin": 28,
+  "kata": 29,
+  "porsiGambar": 0.181,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9dd9aa26af82646db00b0ecdc1dc6862d756328b98fa3a8de8ef082a63bdea6f"
+ },
+ "grafis-gembok-lepas-saat-jadi-bisnis-v1.webp": {
+  "w": 1600,
+  "h": 1840,
+  "alt": "Gembok akun privat terbuka saat beralih ke akun bisnis dan semua permintaan mengikuti diterima. Saat kembali ke pribadi, Halaman Facebook terputus",
+  "teksMin": 28,
+  "kata": 30,
+  "porsiGambar": 0.158,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "918caeb2aac57aec723dea86a3918ae2a5a7202bb50f6cc1bc1118b1ce19acad"
+ },
+ "grafis-dari-profil-ke-akun-bisnis-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Jalur menu Instagram: Profil, Lainnya, Jenis akun dan fitur yang disorot, pilih Bisnis, kategori, lalu Facebook dan kontak boleh dilewati",
+  "teksMin": 28,
+  "kata": 38,
+  "porsiGambar": 0.731,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c73ecb33d1bd81a76bfc6bcffe6860b5d7bcdcfc2160d5684dbc26b550aef47e"
+ },
+ "grafis-satu-meja-khusus-meta-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Meja Meta Business Suite berisi kalender, insight, kotak masuk, dan iklan di atas portofolio bisnis. TikTok dan YouTube berada di luar meja",
+  "teksMin": 26,
+  "kata": 32,
+  "porsiGambar": 0.38,
+  "jumlahGambar": 17,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "db43c1a14cca97397532fd01f16cdac0b73159bdd7bcb8460ce3478101f28c99"
+ },
+ "grafis-minggu-kerja-dua-hari-menulis-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Contoh minggu kerja: Senin tulis draf, Selasa jadwalkan, Rabu sampai Jumat balas pesan, Sabtu baca insight, Minggu catat ide",
+  "teksMin": 28,
+  "kata": 25,
+  "porsiGambar": 0.22,
+  "jumlahGambar": 11,
+  "terisi": 0.946,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "e84f45d647b8d894c06c93d3f215a15800f9d4e6152f9a585586322cc08bdea3"
+ },
+ "grafis-kalender-diisi-paling-akhir-v1.webp": {
+  "w": 1600,
+  "h": 1760,
+  "alt": "Siklus content planner bulanan: tujuan, pilar, kapasitas, ide per slot di kalender, lalu evaluasi yang kembali menjadi tujuan bulan berikutnya",
+  "teksMin": 28,
+  "kata": 37,
+  "porsiGambar": 0.237,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "00425da771f1164ba35e3a90706e53d2d52caefece2ba76d4c653f6ce645a1d8"
+ },
+ "grafis-enam-jam-dapat-tiga-konten-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Contoh enam jam kerja seminggu dibagi menjadi dua carousel 1,5 jam, satu video 2 jam, dan 1 jam membalas pesan",
+  "teksMin": 28,
+  "kata": 40,
+  "porsiGambar": 0.182,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "a1fafa52740a714576833a6ab36afb0e2bc905646195a136f68135e9ff114ded"
+ },
+ "grafis-planner-di-satu-lembar-v1.webp": {
+  "w": 1600,
+  "h": 1960,
+  "alt": "Lembar content planner di dinding: tujuan bulan ini, pilar, kapasitas, kanal utama, metrik, dan tanggal evaluasi untuk kedai kopi contoh",
+  "teksMin": 27,
+  "kata": 36,
+  "porsiGambar": 0.547,
+  "jumlahGambar": 14,
+  "terisi": 0.944,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5ef865638c88bd71ecb6841bf1560f5b3bdaaa775c4fc9e5c869ce0f5466b359"
+ },
+ "grafis-rekam-selasa-tayang-jumat-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Contoh minggu kerja TikTok kedai kopi: Senin brief, Selasa rekam semua video, Rabu sunting, Kamis review, Jumat tayang, Sabtu catat",
+  "teksMin": 28,
+  "kata": 30,
+  "porsiGambar": 0.203,
+  "jumlahGambar": 18,
+  "terisi": 0.955,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "0cda77617646038750458b5a4333fa0cd5bbe8f9ceb832aea315c41fa9aae046"
+ },
+ "grafis-privat-belum-tayang-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Lima status kartu TikTok: draft, siap tayang, privat, diserahkan ke pemilik akun, dan tayang. Hanya kartu dengan link publik yang masuk laporan",
+  "teksMin": 28,
+  "kata": 34,
+  "porsiGambar": 0.501,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "41a90eb7c31fd0f0d4b8fd907589e653f5a75e6541e0799c279df98e61a87737"
+ },
+ "grafis-cek-durasi-sebelum-jadwal-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Alur satu video TikTok: brief, rekam, sunting, cek durasi dan privasi yang disorot, jadwalkan atau serahkan, lalu catat link",
+  "teksMin": 28,
+  "kata": 34,
+  "porsiGambar": 0.741,
+  "jumlahGambar": 13,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "7135fd872495e1f62b61bb3a700f9c3dd86a717bb4acb1c4e1f304e8752ea837"
+ },
+ "grafis-kotak-di-dalam-kotak-iklan-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Tiga kotak bersarang TikTok Ads Manager: kampanye dengan anggaran harian di atas 50 dolar, grup iklan di atas 20 dolar, dan iklan berisi video dan tombol",
+  "teksMin": 28,
+  "kata": 35,
+  "porsiGambar": 0.186,
+  "jumlahGambar": 10,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c6ad016dd940b318e4141809ee1bfbbc98c9ba1db175592f7b27a39a648a814f"
+ },
+ "grafis-naik-pelan-jeda-dua-hari-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Anggaran total 31 hari kali 20 dolar minimal 620 dolar. Kenaikan paling banyak 40 persen di fase belajar dan 30 persen sesudahnya, dengan jeda dua hari",
+  "teksMin": 27,
+  "kata": 33,
+  "porsiGambar": 0.338,
+  "jumlahGambar": 7,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "ceef2a72dc9d74136827e2bfbb305ec8fd4ea6437b444cee3bff8ba81f9b6612"
+ },
+ "grafis-jawaban-di-halaman-pertama-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Tumpukan laporan: halaman pertama berisi ringkasan dan angka utama, tiga lembar di belakangnya berisi konten menonjol, catatan data, dan rencana",
+  "teksMin": 27,
+  "kata": 28,
+  "porsiGambar": 0.513,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "53f259cb39d13be950967e6356185cee487e8f60df0658abc8706eddb566e97b"
+ },
+ "grafis-kosong-bukan-nol-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Batas data Instagram: data telat sampai 48 jam, metrik akun hanya disimpan 90 hari, metrik posting 2 tahun, dan data yang tidak ada ditulis kosong bukan nol",
+  "teksMin": 28,
+  "kata": 34,
+  "porsiGambar": 0.18,
+  "jumlahGambar": 13,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "44acce8fc0f09cbc1e30928e7dd0797d02f537795b930683ffb3b142350aabb8"
+ },
+ "grafis-tutup-buku-lalu-tunggu-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Alur laporan bulanan: tutup periode, tunggu 48 jam yang disorot, tarik data, tulis tiga temuan, rapat dengan klien",
+  "teksMin": 28,
+  "kata": 40,
+  "porsiGambar": 0.731,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "e8cd6ba3c2ae2092e2006f99cec57df3c4964a85f1c1662f55b1ee748858e585"
+ },
+ "grafis-tiga-bentuk-thumbnail-v1.webp": {
+  "w": 1600,
+  "h": 1840,
+  "alt": "Tiga rasio thumbnail YouTube: 16:9 video biasa disarankan 3840 x 2160, 9:16 Shorts disarankan 2160 x 3840, dan 1:1 untuk playlist podcast",
+  "teksMin": 27,
+  "kata": 35,
+  "porsiGambar": 0.226,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "1e6ae11148e3b941a92da012bb23ddb2418613552bc2663b357371004aad1027"
+ },
+ "grafis-thumbnail-lama-tidak-langsung-ganti-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Percakapan tentang thumbnail yang belum berubah: tunggu sebentar. Langkahnya masuk YouTube Studio, buka Konten, pilih video, unggah berkas, lalu simpan",
+  "teksMin": 28,
+  "kata": 33,
+  "porsiGambar": 0.26,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "86cdd7ed8d70e7bfb9a1363ec15b1e4de6bdf682cc061980bdacf7f8733a2fe3"
+ },
+ "grafis-pojok-kanan-bawah-tertutup-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Thumbnail dengan subjek di kiri dan teks pendek, pojok kanan bawah tertutup label durasi, lalu versi kecil seperti di daftar hasil ponsel",
+  "teksMin": 26,
+  "kata": 27,
+  "porsiGambar": 0.186,
+  "jumlahGambar": 4,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c33df1810f9860a178b413aecfc57ca9ddd17b77e28a79e3bfae9f300a062de4"
+ },
+ "grafis-tiga-thumbnail-satu-juara-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Uji thumbnail YouTube sampai tiga varian untuk video yang sama. Varian dengan waktu tonton tertinggi ditampilkan ke semua penonton",
+  "teksMin": 28,
+  "kata": 22,
+  "porsiGambar": 0.185,
+  "jumlahGambar": 8,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "8fd6c0491aed2dc9385eaf98cf7167a3c43001c479a0c9fac99b1c28838ca654"
+ },
+ "grafis-tarif-reel-sepuluh-jam-plus-bahan-v1.webp": {
+  "w": 1600,
+  "h": 2060,
+  "alt": "Contoh rekaan tarif reel resep: sepuluh jam kerja dikali Rp90.000 ditambah bahan masakan Rp150.000, sehingga batas bawahnya Rp1.050.000",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.243,
+  "jumlahGambar": 15,
+  "terisi": 0.966,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "63d4b73e6d590bc58b39f2498246d823f4a9f667f36e4937c8a4a7a56d804084"
+ },
+ "grafis-tarif-bikin-dan-pinjam-terpisah-v1.webp": {
+  "w": 1600,
+  "h": 1800,
+  "alt": "Perumpamaan tarif kreator: membuat konten dibayar satu kali untuk naskah, rekaman, dan penayangan di akun kreator, sedangkan hak pakai seperti meminjamkan kunci yang diberi batas 30 hari",
+  "teksMin": 26,
+  "kata": 31,
+  "porsiGambar": 0.199,
+  "jumlahGambar": 6,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "2572d0f79c977b3d7314ed6b4b4f4c77df1825fdfbf49eba05b6863c8c3a1ed6"
+ },
+ "grafis-tarif-nota-bisa-dipotong-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Contoh rekaan nota proyek Rp1.860.000: paket reel dan story Rp1.350.000, izin iklan 30 hari Rp360.000 yang bisa digunting, revisi tambahan Rp150.000, dengan uang muka Rp930.000",
+  "teksMin": 26,
+  "kata": 27,
+  "porsiGambar": 0.548,
+  "jumlahGambar": 9,
+  "terisi": 0.976,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "1d50ddd23b26c90dd1712c066b0d8fc01f02a623cd34e6e1059a09b0e0801a48"
+ },
+ "grafis-undian-disaksikan-petugas-notaris-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Ilustrasi undian berizin menurut Permensos Nomor 3 Tahun 2024: kotak undian ditarik di depan petugas dan notaris, sepersepuluh nilai hadiah menjadi hibah, dan laporan dikirim paling lambat 60 hari",
+  "teksMin": 26,
+  "kata": 37,
+  "porsiGambar": 0.234,
+  "jumlahGambar": 19,
+  "terisi": 0.928,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "06548cc632dc70f60801ca5ebd68a82ac4b410c323a608d2b7da9980c18d0f89"
+ },
+ "grafis-undian-satu-pemenang-bonus-semua-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Perbandingan undian dan bonus pembeli: pada undian hanya satu dari delapan orang membawa hadiah, sedangkan pada bonus setiap pembeli membawa satu botol saus selama stok masih ada",
+  "teksMin": 26,
+  "kata": 38,
+  "porsiGambar": 0.184,
+  "jumlahGambar": 29,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "114371ceacc306341aee40646ab68181fcebdcc499df6090943cfd76f4266a89"
+ },
+ "grafis-giveaway-tiga-minggu-kalender-v1.webp": {
+  "w": 1600,
+  "h": 2320,
+  "alt": "Kalender giveaway 21 hari: hari 1 sampai 7 menyiapkan syarat dan foto hadiah, hari 8 sampai 14 pendaftaran dibuka, hari 16 memilih pemenang, dan hari 17 sampai 21 mengirim hadiah",
+  "teksMin": 26,
+  "kata": 63,
+  "porsiGambar": 0.181,
+  "jumlahGambar": 11,
+  "terisi": 0.953,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "664a391a8c8bf4d261fce708211e6e00157f3c3cb443bed68518c15d4c91049f"
+ },
+ "grafis-ulasan-lima-pertama-paling-terasa-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Temuan Spiegel Research Center: peluang beli produk dengan lima ulasan 270 persen lebih besar daripada tanpa ulasan, dan peluang beli biasanya memuncak pada nilai 4,0 sampai 4,7 lalu turun mendekati 5",
+  "teksMin": 26,
+  "kata": 39,
+  "porsiGambar": 0.298,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "94acd09e9cc28b409cacf2d11d484984c29201e2a3958044ba01ed82162b8d6f"
+ },
+ "grafis-testimoni-sepatu-punya-cerita-v1.webp": {
+  "w": 1600,
+  "h": 2100,
+  "alt": "Contoh rekaan testimoni sepatu anak dengan empat bagian: pembelinya orang tua anak kelas dua berkaki lebar, masalahnya lem lepas dalam dua bulan, hasilnya masih utuh sejak Agustus, dan batasannya agak kaku di minggu pertama",
+  "teksMin": 26,
+  "kata": 34,
+  "porsiGambar": 0.207,
+  "jumlahGambar": 6,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f544a302d7a1e6dd7b7de62806e25ce989550d57c2cec4f225dacbac49a4a29a"
+ },
+ "grafis-satu-cerita-pelanggan-tiga-konten-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Contoh rekaan satu cerita pembeli sepatu yang dipecah menjadi reel kondisi sepatu setelah dipakai, carousel berisi keraguan, percobaan, dan hasil, serta story tanya jawab ukuran",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.272,
+  "jumlahGambar": 11,
+  "terisi": 0.964,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c9410980a07b0d5217a5858a623ac2e9d4e13071af8840e79b26e8b9f79f3abe"
+ },
+ "grafis-balas-satu-lalu-cari-polanya-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Contoh rekaan toko sambal: monitoring adalah membalas satu komentar tentang tutup yang susah dibuka, sedangkan listening adalah melihat 14 keluhan serupa lalu meminta segel botolnya diganti",
+  "teksMin": 26,
+  "kata": 31,
+  "porsiGambar": 0.165,
+  "jumlahGambar": 19,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "d7be1d7e6de5b7f9fed1a185cda380c1b52916ffeaa1c80282dff9fcb3b04806"
+ },
+ "grafis-listening-dari-pertanyaan-ke-tindakan-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Jalur enam langkah social listening: satu pertanyaan, lima kata kunci, dua atau tiga tempat, catat kalimat asli, beri label, dan satu tindakan bertanggal",
+  "teksMin": 26,
+  "kata": 46,
+  "porsiGambar": 0.173,
+  "jumlahGambar": 12,
+  "terisi": 0.882,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "04681a56f10df8dae05b20e46b9e38a1497f94c255f12781795a56194cafef0b"
+ },
+ "grafis-sambal-bocor-bukan-harga-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Contoh rekaan 60 percakapan toko sambal: tutup bocor disebut 18 kali, tingkat pedas 15 kali, masa simpan 12 kali, dan harga hanya 6 kali, sehingga yang ditakutkan pembeli adalah sambal tumpah di koper",
+  "teksMin": 26,
+  "kata": 31,
+  "porsiGambar": 0.213,
+  "jumlahGambar": 21,
+  "terisi": 0.982,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "1d47633960153c697dc32a51f708566e4f8ae90393f64b8d07b98d21bd4cce99"
+ },
+ "grafis-trial-reel-dicicipi-orang-baru-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Perumpamaan trial reels sebagai meja icip: reel biasa disajikan untuk pengikut dan orang baru sekaligus, sedangkan trial reel dicicipi orang yang belum mengikuti lebih dulu dan belum tampil di profil",
+  "teksMin": 26,
+  "kata": 41,
+  "porsiGambar": 0.23,
+  "jumlahGambar": 26,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "096b7eabc85af13e631fa831c45693d5632330e59cd6f6af8599f93f9d87c44e"
+ },
+ "grafis-trial-reel-sakelar-tes-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Langkah trial reels: rekam video, isi keterangan dan sampul, nyalakan sakelar Tes, bagikan, baca insight mulai 24 jam, tunggu 72 jam, lalu pilih membagikan ke semua orang atau menyimpannya",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.159,
+  "jumlahGambar": 12,
+  "terisi": 0.918,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "4d4bd72450d99a9e3efc0f21ffe088807995c517e2b09364832662e38beb4777"
+ },
+ "grafis-trial-reel-ganti-pembuka-saja-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Contoh rencana dua minggu menguji reel sabun sepatu: tes A dibuka dengan sepatu kotor, tes B dibuka dengan sepatu bersih dan kotor berdampingan, sedangkan bagian setelah tiga detik pertama sama persis",
+  "teksMin": 26,
+  "kata": 34,
+  "porsiGambar": 0.33,
+  "jumlahGambar": 13,
+  "terisi": 0.965,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "9298e82cf8246fe4ef7997818ae38078f853b9571f5348fce61d91f3a854535b"
+ },
+ "grafis-persona-dari-kerumunan-ke-satu-ibu-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Contoh rekaan toko kue: target pasar digambarkan sebagai kerumunan perempuan 25 sampai 40 tahun di Bandung, sedangkan buyer persona menyorot satu ibu yang baru ingat ulang tahun anaknya dua hari lagi",
+  "teksMin": 26,
+  "kata": 38,
+  "porsiGambar": 0.267,
+  "jumlahGambar": 28,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "60a0a91fee1bf57db8ab439b67800518769e3a49161df69d07240e9776239f1a"
+ },
+ "grafis-persona-ngobrol-dulu-baru-tulis-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Lima langkah membuat buyer persona: baca 30 percakapan terakhir, wawancarai lima pembeli, kelompokkan berdasarkan situasi, tulis satu halaman, lalu uji pada konten",
+  "teksMin": 26,
+  "kata": 44,
+  "porsiGambar": 0.255,
+  "jumlahGambar": 25,
+  "terisi": 0.936,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "5ef82f167c3a5251e8b91342d4bd1791c5aef13b4e7d8d8d3303aeb4aa84a1a2"
+ },
+ "grafis-persona-dina-yang-baru-ingat-v1.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Contoh rekaan persona Dina yang Baru Ingat: ulang tahun anaknya dua hari lagi, ingin kue tepat waktu sesuai tema, takut tidak mirip foto dan rusak di jalan, bertanya ke teman kantor, dan anaknya memilih tokoh",
+  "teksMin": 26,
+  "kata": 60,
+  "porsiGambar": 0.157,
+  "jumlahGambar": 11,
+  "terisi": 0.942,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "2c9a28ebf12fa780f0a2e118def3422813ff2a02044805950dcba746da8b7c86"
+ },
+ "grafis-tag-satu-pintu-collab-dua-pintu-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Perumpamaan tag dan collab dengan poster di toko: pada tag poster hanya dipajang di toko A, sedangkan pada collab poster yang sama dipajang di toko A dan toko B sehingga kedua kelompok pengikut melihat",
+  "teksMin": 26,
+  "kata": 27,
+  "porsiGambar": 0.268,
+  "jumlahGambar": 23,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "311c433fb1dc48fd261adab73104452df1cbdefb8c0cdc84c900603f88515dc0"
+ },
+ "grafis-collab-undang-lalu-diterima-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Alur undangan collab: pembuat mengetuk Tandai orang, memilih Undang kolaborator, lalu menerbitkan; surat undangan masuk ke Pesan mitra, dan setelah diterima namanya tercantum sebagai pembuat",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.176,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "8d5b46b8a8b6041c92e60122f649b6fb357c547afda49ecd62ab95c35e8cdbcf"
+ },
+ "grafis-collab-pemilik-memegang-kunci-v1.webp": {
+  "w": 1600,
+  "h": 2040,
+  "alt": "Perumpamaan hak pada postingan collab: kreator asli memegang kunci rumah sehingga bisa menghapus, mengatur privasi, dan mengeluarkan kolaborator, sedangkan kolaborator seperti tamu yang bisa melihat angka dan pergi kapan saja",
+  "teksMin": 26,
+  "kata": 25,
+  "porsiGambar": 0.262,
+  "jumlahGambar": 18,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "b9421ad9b5c5a2e44c3b8639b4788f13dacfdd1eaee92e48c0f21cba12fbe8a8"
+ },
+ "grafis-roi-empat-koin-jadi-enam-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Contoh rekaan toko kue: biaya media sosial Rp4.000.000 digambarkan empat koin, laba kotor yang kembali Rp6.000.000 enam koin, sehingga untung dua koin dari empat atau ROI 50 persen",
+  "teksMin": 26,
+  "kata": 44,
+  "porsiGambar": 0.251,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "6d0922f9452e10162debd516241705fdf7841dc6f2cc188ae25065f2650220c8"
+ },
+ "grafis-biaya-gunung-es-media-sosial-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Gunung es biaya media sosial: yang terlihat di atas air hanya saldo iklan, sedangkan di bawah air ada jam kerja, produksi konten, kreator dan agensi, langganan alat, serta pelatihan",
+  "teksMin": 26,
+  "kata": 16,
+  "porsiGambar": 0.618,
+  "jumlahGambar": 13,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "ca50d21afe6b207460ff7b29ee924d9835fb3daf5aef59a190a4147ca5136d2b"
+ },
+ "grafis-roi-lima-pekerjaan-tiap-bulan-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Alur bulanan menghitung ROI: awal bulan menetapkan tujuan dan memasang pelacak, akhir bulan mengumpulkan nilai dan biaya, lalu memutuskan platform yang ditambah, diubah, atau dihentikan",
+  "teksMin": 26,
+  "kata": 36,
+  "porsiGambar": 0.172,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "7f3eb1236fe2d6baf5818c2d447a327c0a87f42402af202a53242282e1a1a2a4"
+ },
+ "grafis-komentar-negatif-dipilah-dulu-v1.webp": {
+  "w": 1600,
+  "h": 2200,
+  "alt": "Contoh rekaan empat jenis komentar negatif dan tindakannya: keluhan gelas pecah dibantu, salah paham harga dijelaskan, spam disembunyikan, dan hinaan dihapus atau diblokir",
+  "teksMin": 26,
+  "kata": 39,
+  "porsiGambar": 0.173,
+  "jumlahGambar": 16,
+  "terisi": 0.944,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "25e85db3c17862daa67313364946dc064c0163a0ea7b56c6f45753b2c357e18f"
+ },
+ "grafis-balasan-meredakan-empat-bagian-v1.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Contoh rekaan balasan komentar dalam empat bagian: menyapa dan mengakui masalah, meminta maaf, memberi langkah nyata, lalu pindah ke pesan pribadi, sementara wajah pelanggan berubah dari marah menjadi tenang",
+  "teksMin": 26,
+  "kata": 40,
+  "porsiGambar": 0.159,
+  "jumlahGambar": 8,
+  "terisi": 0.968,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "c730bda9e95deb702555b7bf575a6e3448e9455aacc26f257d59edc8b38f5465"
+ },
+ "grafis-tangga-tindakan-komentar-v1.webp": {
+  "w": 1600,
+  "h": 2160,
+  "alt": "Tangga enam tindakan untuk komentar negatif dari yang paling ringan: balas, sembunyikan, batasi, hapus, blokir, sampai mematikan komentar",
+  "teksMin": 26,
+  "kata": 26,
+  "porsiGambar": 0.689,
+  "jumlahGambar": 15,
+  "terisi": 0.898,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "2ec143e8f477053a44728f16bf7941e8e6fb6fc5e4402ac183a39329fafc8a2b"
+ },
+ "grafis-carousel-lebar-sama-tinggi-beda-v1.webp": {
+  "w": 1600,
+  "h": 1640,
+  "alt": "Perbandingan empat rasio slide carousel dengan lebar sama 1080 piksel: lanskap 1,91:1 tinggi 566, persegi 1:1 tinggi 1080, potret 4:5 tinggi 1350, dan potret 3:4 tinggi 1440 piksel",
+  "teksMin": 26,
+  "kata": 27,
+  "porsiGambar": 0.2,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "bffa5d8fa0ee4167bb48a1d4c87f750d64c03bbc6f1d0f6b5b61cd38a24b4054"
+ },
+ "grafis-carousel-kereta-tujuh-slide-v1.webp": {
+  "w": 1600,
+  "h": 2000,
+  "alt": "Carousel tujuh slide digambarkan sebagai kereta: lokomotif berisi hook, disusul konteks, tiga gerbong isi, gerbong ringkasan, dan gerbong terakhir berisi ajakan",
+  "teksMin": 26,
+  "kata": 30,
+  "porsiGambar": 0.335,
+  "jumlahGambar": 18,
+  "terisi": 0.941,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "02093a492f879df277c18a9d87ac5af42346085e298641d4f18f5e2af38cefda"
+ },
+ "grafis-carousel-tulis-dulu-baru-desain-v1.webp": {
+  "w": 1600,
+  "h": 2080,
+  "alt": "Empat tahap membuat carousel: tulis semua teksnya di kertas, siapkan satu templat, isi slide satu ide per halaman, lalu cek di layar ponsel yang kecil",
+  "teksMin": 26,
+  "kata": 35,
+  "porsiGambar": 0.247,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "173d5e31fb72ac85c62b4b65d5804e95fa1bc7a1cfa714f8c4244cf47d3612f4"
  }
 }
