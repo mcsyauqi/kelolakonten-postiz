@@ -64,7 +64,7 @@
   const showBanner = () => {
     if (document.querySelector('[data-kelola-consent]')) return;
     const style = document.createElement('style');
-    style.textContent = '.kk-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:var(--ink,#172338);border:1px solid var(--rule,#14213b);border-radius:0;padding:16px 18px;font:15px/1.5 var(--body,system-ui,sans-serif)}.kk-consent p{margin:0 0 12px}.kk-consent a{color:var(--accent,#1e5bd8);text-decoration:underline;text-underline-offset:3px}.kk-consent-actions{display:flex;gap:10px;flex-wrap:wrap}.kk-consent button{font:inherit;font-weight:600;border-radius:10px;padding:9px 18px;cursor:pointer;border:1px solid var(--accent,#1e5bd8)}.kk-consent .kk-yes{background:var(--accent,#1e5bd8);color:#fff}.kk-consent .kk-no{background:#fff;color:var(--rule,#14213b);border-color:var(--rule,#14213b)}';
+    style.textContent = '.kk-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:var(--ink,#172338);border:1px solid var(--rule,#14213b);border-radius:0;padding:16px 18px;font:15px/1.5 var(--body,system-ui,sans-serif)}.kk-consent p{margin:0 0 12px}.kk-consent a{color:var(--accent,#1e5bd8);text-decoration:underline;text-underline-offset:3px}.kk-consent-actions{display:flex;gap:10px;flex-wrap:wrap}.kk-consent button{font:inherit;font-weight:600;border-radius:10px;padding:9px 18px;cursor:pointer;border:1px solid var(--accent,#1e5bd8)}.kk-consent .kk-yes{background:var(--accent,#1e5bd8);color:#fff}.kk-consent .kk-no{background:#fff;color:var(--rule,#14213b);border-color:var(--rule,#14213b)}@media(max-width:600px){.kk-consent{left:8px;right:8px;bottom:8px;padding:10px 12px;font-size:14px;line-height:1.4}.kk-consent p{margin:0 0 8px}.kk-consent button{padding:7px 16px;min-height:40px}}';
     const box = document.createElement('div');
     box.className = 'kk-consent';
     box.dataset.kelolaConsent = '';
@@ -74,7 +74,7 @@
     box.setAttribute('aria-label', en ? 'Analytics consent' : 'Persetujuan analitik');
     box.innerHTML = en
       ? '<p>We use anonymous analytics (Google Analytics) to learn which pages and tools are useful. Nothing is sent before you agree, and events never include your email. <a href="/en/privacy">Privacy policy</a>.</p><div class="kk-consent-actions"><button type="button" class="kk-yes" data-consent-accept>Accept</button><button type="button" class="kk-no" data-consent-reject>Decline</button></div>'
-      : '<p>Kami memakai analitik anonim (Google Analytics) untuk mengetahui halaman dan alat mana yang berguna. Tidak ada data yang dikirim sebelum kamu setuju, dan event tidak memuat email. <a href="/privacy">Kebijakan privasi</a>.</p><div class="kk-consent-actions"><button type="button" class="kk-yes" data-consent-accept>Terima</button><button type="button" class="kk-no" data-consent-reject>Tolak</button></div>';
+      : '<p>Boleh kami memakai analitik anonim (Google Analytics)? Tidak ada data yang dikirim sebelum kamu setuju. <a href="/privacy">Kebijakan privasi</a>.</p><div class="kk-consent-actions"><button type="button" class="kk-yes" data-consent-accept>Terima</button><button type="button" class="kk-no" data-consent-reject>Tolak</button></div>';
     box.querySelector('[data-consent-accept]').addEventListener('click', () => window.kelolaGrantAnalytics());
     box.querySelector('[data-consent-reject]').addEventListener('click', () => window.kelolaDenyAnalytics());
     document.head.append(style);

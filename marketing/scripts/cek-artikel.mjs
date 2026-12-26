@@ -33,6 +33,15 @@ export const BLOK_SEJAK = "2026-10-10";
 export const MAKS_PER_HARI = 3;
 export const MAKS_SEJAK = "2026-10-19";
 
+// Catatan internal penulis yang pernah bocor ke pembaca (ditemukan 26 Des 2026 di 9 artikel). Memblok untuk SEMUA artikel, lama maupun baru.
+export const CATATAN_INTERNAL = [/primary keyword\s*(?::|selaras)/i, /secara langsung pada hari penulisan/i, /meta description, H1, dan/i];
+
+/** Kalimat instruksi internal yang terlihat pembaca. */
+export function catatanBocor(html) {
+  const teks = html.replace(/<(script|style)[\s\S]*?<\/\1>/gi, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  return CATATAN_INTERNAL.map((re) => (teks.match(re) || [])[0]).filter(Boolean);
+}
+
 /** Tanggal (>= MAKS_SEJAK) berisi lebih dari MAKS_PER_HARI artikel. items: [{slug, date}] */
 export function tanggalPenuh(items) {
   const by = new Map();
@@ -144,9 +153,12 @@ if (isMain) {
   let blok = 0;
   let peringatan = 0;
   for (const f of files.sort()) {
-    const a = analyze(fs.readFileSync(f, "utf8"));
+    const html = fs.readFileSync(f, "utf8");
+    const a = analyze(html);
     const g = gagalGate(a);
-    const wajib = eksplisit.length > 0 || (a.datePublished && a.datePublished >= BLOK_SEJAK);
+    const bocor = catatanBocor(html);
+    if (bocor.length) g.push(`catatan internal terlihat pembaca: ${bocor.join(" | ")}`);
+    const wajib = eksplisit.length > 0 || bocor.length > 0 || (a.datePublished && a.datePublished >= BLOK_SEJAK);
     const label = path.basename(f);
     const angka = `kata ${a.words}, gambar ${a.images}, FAQ ${a.faqVisible}/${a.faqSchema} schema, tabel ${a.tables}, link ${a.internalLinks}`;
     if (!g.length) console.log(`LOLOS  ${label} (${angka})`);
