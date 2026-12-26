@@ -6703,5 +6703,50 @@
    "Figtree Light"
   ],
   "sha256": "b8d2d3093f2652615bbcbc6e119a55810d1190c9e3762affc3421a8c17376aaf"
+ },
+ "grafis-tiga-jalan-foto-berpindah-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Foto kopi milik pembuat berpindah lewat tiga jalan: posting ulang masuk tab profil, bagikan ke cerita bisa diketuk ke akun asal, unggah ulang membuat salinan baru sehingga wajib izin",
+  "teksMin": 28,
+  "kata": 36,
+  "porsiGambar": 0.18,
+  "jumlahGambar": 14,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "f64ced03cfa761ab84b675ae795d764e7bedfb8e82c5a730c3bc1a0ac67d8cf6"
+ },
+ "grafis-empat-saklar-izin-berbagi-v1.webp": {
+  "w": 1600,
+  "h": 1880,
+  "alt": "Panel empat saklar izin berbagi Instagram: posting ulang, postingan ke cerita, cerita ke cerita, dan unduhan reel yang diatur di tempat lain",
+  "teksMin": 28,
+  "kata": 32,
+  "porsiGambar": 0.16,
+  "jumlahGambar": 12,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "db314c7de14fb5c3564352a4c356cab73166782febb4b7545c59378c72df0b83"
+ },
+ "grafis-foto-pelanggan-mau-ke-mana-v1.webp": {
+  "w": 1600,
+  "h": 1920,
+  "alt": "Foto pelanggan yang cukup diteruskan memakai tombol Posting ulang, yang tampil di feed toko perlu pesan izin, yang dipakai iklan perlu izin khusus dan bukti",
+  "teksMin": 28,
+  "kata": 29,
+  "porsiGambar": 0.677,
+  "jumlahGambar": 11,
+  "terisi": 1,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "e85f202d19db6f6a5e1ac76c09031f0d29e2207d54eaff3f4509edebfc684b72"
  }
 }
