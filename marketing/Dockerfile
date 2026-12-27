@@ -7,6 +7,8 @@ COPY scripts ./scripts
 RUN node scripts/build-artikel-hub.mjs
 # Warna hari dan angka tanggal besar di kepala artikel (artikel baru ikut otomatis, kata tidak berubah).
 RUN node scripts/hiasan-tanggal.mjs
+# Menu utama di kepala semua halaman (artikel baru ikut otomatis).
+RUN node scripts/halaman/kepala.mjs
 # Tautan Solusi, Alternatif, dan Panduan di kaki semua halaman (artikel baru ikut otomatis).
 RUN node scripts/halaman/kaki.mjs
 # Teks pra-isi WhatsApp: brand + domain + URL halaman asal (artikel baru ikut otomatis).

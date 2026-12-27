@@ -67,6 +67,20 @@ if (menu && nav) {
   });
 }
 
+// Dropdown menu utama: satu terbuka, tertutup dengan Esc, klik luar, atau fokus keluar.
+const drops = [...document.querySelectorAll('.nav-drop')];
+drops.forEach((drop) => {
+  drop.addEventListener('toggle', () => { if (drop.open && !nav.classList.contains('open')) drops.forEach((d) => { if (d !== drop) d.open = false; }); });
+  drop.addEventListener('focusout', (event) => { if (event.relatedTarget && !nav.classList.contains('open') && !drop.contains(event.relatedTarget)) drop.open = false; });
+});
+document.addEventListener('click', (event) => drops.forEach((d) => { if (!d.contains(event.target)) d.open = false; }));
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  const drop = drops.find((d) => d.open);
+  if (drop) { drop.open = false; drop.querySelector('summary').focus(); }
+  else if (nav?.classList.contains('open')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); menu.focus(); }
+});
+
 document.querySelectorAll('[data-engagement-form]').forEach((form) => form.addEventListener('submit', (event) => {
   event.preventDefault();
   if (!form.reportValidity()) return;
