@@ -1,5 +1,5 @@
 import { createServer } from 'node:http';
-import { createReadStream, existsSync, mkdirSync, appendFileSync, readFileSync } from 'node:fs';
+import { createReadStream, existsSync, mkdirSync, appendFileSync, readFileSync, statSync } from 'node:fs';
 import { join, normalize, extname, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pipeline } from 'node:stream';
@@ -36,7 +36,7 @@ function periksaGerbang() {
 }
 periksaGerbang();
 setInterval(periksaGerbang, 5 * 60 * 1000).unref();
-const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.json':'application/json; charset=utf-8', '.xml':'application/xml; charset=utf-8', '.txt':'text/plain; charset=utf-8', '.csv':'text/csv; charset=utf-8', '.svg':'image/svg+xml', '.png':'image/png', '.webp':'image/webp', '.jpg':'image/jpeg', '.jpeg':'image/jpeg', '.woff2':'font/woff2', '.ico':'image/x-icon', '.webmanifest':'application/manifest+json' };
+const mime = { '.html':'text/html; charset=utf-8', '.css':'text/css; charset=utf-8', '.js':'text/javascript; charset=utf-8', '.json':'application/json; charset=utf-8', '.xml':'application/xml; charset=utf-8', '.txt':'text/plain; charset=utf-8', '.csv':'text/csv; charset=utf-8', '.svg':'image/svg+xml', '.png':'image/png', '.webp':'image/webp', '.jpg':'image/jpeg', '.jpeg':'image/jpeg', '.woff2':'font/woff2', '.ico':'image/x-icon', '.webmanifest':'application/manifest+json', '.mp4':'video/mp4', '.vtt':'text/vtt; charset=utf-8' };
 const attempts = new Map();
 const roles = new Set(['UMKM', 'Agensi', 'Kreator']);
 
@@ -131,7 +131,29 @@ const server = createServer(async (req, res) => {
 // Kompresi teks (audit Ahrefs "Not compressed"): brotli kalau diterima, lalu gzip. Gambar biner tidak dikompres ulang.
 // ponytail: kompres on-the-fly tiap request; pre-compress saat build kalau CPU jadi masalah.
 const compressible = /^(text\/|application\/(json|xml|manifest\+json)|image\/svg)/;
+// Video dilayani per potongan (206): Safari menolak memutar MP4 tanpa dukungan Range.
+function sendVideo(req, res, hdrs, file) {
+  const total = statSync(file).size;
+  hdrs['Accept-Ranges'] = 'bytes';
+  const m = /^bytes=(\d*)-(\d*)$/.exec(String(req.headers.range || ''));
+  let awal = 0, akhir = total - 1, status = 200;
+  if (m && (m[1] || m[2])) {
+    awal = m[1] ? Number(m[1]) : Math.max(0, total - Number(m[2]));
+    akhir = m[1] && m[2] ? Math.min(Number(m[2]), total - 1) : total - 1;
+    if (awal > akhir) {
+      res.writeHead(416, { ...hdrs, 'Content-Range': `bytes */${total}` });
+      return res.end();
+    }
+    status = 206;
+    hdrs['Content-Range'] = `bytes ${awal}-${akhir}/${total}`;
+  }
+  hdrs['Content-Length'] = akhir - awal + 1;
+  res.writeHead(status, hdrs);
+  if (req.method === 'HEAD') return res.end();
+  pipeline(createReadStream(file, { start: awal, end: akhir }), res, () => {});
+}
 function sendFile(req, res, status, hdrs, file) {
+  if (hdrs['Content-Type'] === 'video/mp4') return sendVideo(req, res, hdrs, file);
   const ae = String(req.headers['accept-encoding'] || '');
   const canCompress = compressible.test(hdrs['Content-Type']);
   const enc = !canCompress ? null : /\bbr\b/.test(ae) ? 'br' : /\bgzip\b/.test(ae) ? 'gzip' : null;

@@ -1,9 +1,9 @@
 # Kelola Konten
 
-Kelola Konten adalah ruang kerja konten sosial untuk UMKM, kreator, dan agensi Indonesia: kalender, draft, review, approval, penjadwalan, dan analitik dalam satu tempat.
+Kelola Konten adalah ruang kerja konten sosial untuk UMKM, kreator, dan agensi Indonesia: kalender, draft, tinjauan lewat tautan, dan penjadwalan untuk Instagram, Facebook Page, dan Threads (beta).
 
 ## Produk
-- Kalender, draft, review, approval, penjadwalan, dan analitik sesuai koneksi platform.
+- Kalender, draft, tinjauan lewat tautan, dan penjadwalan sesuai koneksi platform.
 - TikTok dan YouTube otomatis hanya tayang setelah aplikasi lolos audit platform.
 - Unified external DM, competitor analytics, dan laporan PDF berlogo agensi berstatus segera.
 
@@ -15,6 +15,15 @@ Kelola Konten adalah ruang kerja konten sosial untuk UMKM, kreator, dan agensi I
 - Beranda: https://kelolakonten.com/
 - Fitur: https://kelolakonten.com/fitur
 - Harga (daftar tunggu): https://kelolakonten.com/harga
+- Panduan mulai (video + langkah): https://kelolakonten.com/panduan
+- Solusi per kebutuhan: https://kelolakonten.com/solusi/
+- Solusi UMKM: https://kelolakonten.com/solusi/umkm
+- Solusi agensi: https://kelolakonten.com/solusi/agensi
+- Solusi kreator: https://kelolakonten.com/solusi/kreator
+- Perbandingan alternatif: https://kelolakonten.com/alternatif/
+- Alternatif Hootsuite: https://kelolakonten.com/alternatif/hootsuite
+- Alternatif Metricool: https://kelolakonten.com/alternatif/metricool
+- Alternatif Meta Business Suite: https://kelolakonten.com/alternatif/meta-business-suite
 - Sumber terbuka (AGPL-3.0): https://github.com/mcsyauqi/kelolakonten-postiz
 - WhatsApp: https://wa.me/6285136212005
 
