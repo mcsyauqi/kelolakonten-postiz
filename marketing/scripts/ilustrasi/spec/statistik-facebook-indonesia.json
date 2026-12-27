@@ -1,0 +1,12 @@
+[
+ {
+  "template": "hero",
+  "gaya": "meja",
+  "objek": ["chat", "orang", "grafik", "globe"],
+  "aksen": "blue",
+  "aksen2": "orange",
+  "out": "public/artikel/gambar/statistik-facebook-indonesia-hero-v1.webp",
+  "alt": "Ilustrasi gelembung obrolan, orang, grafik batang, dan bola dunia tersusun di atas meja",
+  "og": "public/artikel/gambar/statistik-facebook-indonesia-og-v1.png"
+ }
+]
