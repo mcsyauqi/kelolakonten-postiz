@@ -30,9 +30,9 @@ export default [
     html: atas(`Indonesia ${st("peringkat tiga dunia")} di Facebook`, C.ungu) + lg("fb", 48, 192, 70) + vis({ x: 670, y: 188, w: 80, h: 80 }, ik("globe", 80)) + t("juta akun dijangkau iklan, Oktober 2026", { x: 134, y: 212, w: 520, s: 28 })
       + batang([["India", 400], ["AS", 198], ["Indonesia", 126], ["Brasil", 106], ["Filipina", 94.7], ["Meksiko", 92.4], ["Vietnam", 77.6], ["Bangladesh", 64.1], ["Mesir", 51, null, "51,0"], ["Thailand", 50.7]].map((d) => [d[0], d[1], d[0] === "Indonesia" ? C.utama : C.muda, d[3]]), { y: 300, b: 71, lab: 180, nw: 100, s: 30 })
       + src("DataReportal, data alat iklan Meta, Oktober 2026", 1160) },
-  { nama: "facebook-gender-audiens-iklan", h: 1060, bg: C.latar,
+  { nama: "facebook-gender-audiens-iklan", v: 2, h: 1060, bg: C.latar,
     alt: "Porsi perempuan di audiens iklan Facebook Indonesia: 44,0 persen awal 2022, 43,8 awal 2023, 41,9 awal 2024, 42,1 awal 2025, 41,9 akhir 2025, 42,8 persen akhir 2026; laki-laki selalu mayoritas",
-    html: atas(`Perempuan ${st("di bawah separuh")} audiens iklan`, C.merahmuda) + lg("fb", 48, 196, 76) + vis({ x: 660, y: 190, w: 90, h: 90 }, ava(1, 0, 0, 90)) + t("persen perempuan, Facebook Indonesia", { x: 140, y: 218, w: 500, s: 28 })
+    html: atas(`Perempuan ${st("di bawah separuh")} audiens iklan Facebook Indonesia`, C.merahmuda) + lg("fb", 48, 196, 76) + vis({ x: 660, y: 190, w: 90, h: 90 }, ava(1, 0, 0, 90)) + t("persen perempuan, Facebook Indonesia", { x: 140, y: 218, w: 500, s: 28 })
       + kolom([44, 43.8, 41.9, 42.1, 41.9, 42.8].map((v, k) => [TH[k], v, k === 5 ? C.utama : C.merahmuda, v === 44 ? "44,0" : id(v)]), { y: 330, h: 470, max: 100, sela: 14, s: 30 })
       + src("DataReportal Digital 2022 sampai 2027. Dua edisi terakhir: usia 18+", 1060) },
   { nama: "facebook-dan-instagram-jarak", h: 1060, bg: C.latar,
@@ -41,14 +41,14 @@ export default [
       + t("<b>Awal 2022</b>", { x: 48, y: 330, w: 400, s: 34 }) + batang([["Facebook", 129.9, C.utama], ["Instagram", 99.15, C.merahmuda]], { y: 390, b: 90, lab: 190, max: 130, s: 30 })
       + t("<b>Akhir 2026</b>", { x: 48, y: 610, w: 400, s: 34 }) + batang([["Facebook", 126, C.utama], ["Instagram", 116, C.merahmuda]], { y: 670, b: 90, lab: 190, max: 130, s: 30 })
       + src("DataReportal Digital 2022 dan 2027", 1060) },
-  { nama: "facebook-paling-sering-diakses-apjii", h: 1060, bg: C.latar,
-    alt: "Persen responden APJII yang menyebut Facebook media sosial paling sering diakses: 34,85 persen pada 2024, 21,58 persen pada 2025, dan 29,4 persen pada 2026",
-    html: atas(`Pilihan utama ${st("29,4% responden")}: Facebook`, C.persik) + lg("fb", 48, 196, 76) + vis({ x: 660, y: 190, w: 90, h: 90 }, ik("jam", 90)) + t("persen responden survei APJII", { x: 140, y: 218, w: 500, s: 28 })
+  { nama: "facebook-paling-sering-diakses-apjii", v: 2, h: 1060, bg: C.latar,
+    alt: "Persen responden APJII 2024 sampai 2026 yang menyebut Facebook media sosial paling sering diakses: 34,85 persen pada 2024, 21,58 persen pada 2025, dan 29,4 persen pada 2026",
+    html: atas(`Pilihan utama ${st("29,4% responden")}: Facebook`, C.persik) + lg("fb", 48, 196, 76) + vis({ x: 660, y: 190, w: 90, h: 90 }, ik("jam", 90)) + t("persen responden yang menyebut Facebook media sosial paling sering diakses, APJII 2024-2026", { x: 140, y: 206, w: 500, s: 28 })
       + kolom([["2024", 34.85, C.persik], ["2025", 21.58, C.persik], ["2026", 29.4, C.utama, "29,4"]], { x: 80, y: 330, w: 640, h: 470, max: 40, sela: 50, s: 40 })
       + src("APJII 2025 dan 2026. Daftar pilihan jawaban berbeda antartahun", 1060) },
-  { nama: "facebook-generasi-apjii-2025", h: 1120, bg: C.latar,
+  { nama: "facebook-generasi-apjii-2025", v: 2, h: 1120, bg: C.latar,
     alt: "Facebook sebagai media sosial paling sering diakses menurut APJII 2025: Gen Z 13,22 persen, Milenial 27,03, Gen X 27,19, Baby Boomers 22,00, Pre Boomer 9,09, laki-laki 21,85, perempuan 21,28 persen",
-    html: atas(`Facebook paling kuat di ${st("Milenial dan Gen X")}`, C.mint) + lg("fb", 48, 192, 70) + vis({ x: 670, y: 188, w: 80, h: 80 }, ava(2, 0, 0, 80)) + t("persen responden per kelompok, APJII 2025", { x: 134, y: 212, w: 520, s: 28 })
+    html: atas(`Facebook paling kuat di ${st("Milenial dan Gen X")}`, C.mint) + lg("fb", 48, 192, 70) + vis({ x: 670, y: 188, w: 80, h: 80 }, ava(2, 0, 0, 80)) + t("persen tiap kelompok yang paling sering mengakses Facebook, APJII 2025", { x: 134, y: 212, w: 520, s: 28 })
       + batang([["Gen Z", 13.22], ["Milenial", 27.03], ["Gen X", 27.19], ["Boomers", 22, "22,00"], ["Pre Boomer", 9.09], ["Laki-laki", 21.85], ["Perempuan", 21.28]].map((d) => [d[0], d[1], d[1] > 27 ? C.utama : C.mint, typeof d[2] === "string" ? d[2] : undefined]), { y: 310, b: 90, lab: 200, max: 30, s: 30, nw: 110 })
       + src("APJII, survei 2025, 8.700 responden. Pre Boomer: kelompok kecil", 1120) },
   { nama: "facebook-berita-asia-tenggara", h: 1060, bg: C.latar,

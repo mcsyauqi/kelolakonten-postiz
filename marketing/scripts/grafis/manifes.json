@@ -6883,5 +6883,50 @@
    "Figtree Light"
   ],
   "sha256": "93f28a660050db401eee6f221e97bf7ac033e0f5047686aaf8d965c0ed223162"
+ },
+ "grafis-facebook-gender-audiens-iklan-v2.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Porsi perempuan di audiens iklan Facebook Indonesia: 44,0 persen awal 2022, 43,8 awal 2023, 41,9 awal 2024, 42,1 awal 2025, 41,9 akhir 2025, 42,8 persen akhir 2026; laki-laki selalu mayoritas",
+  "teksMin": 26,
+  "kata": 40,
+  "porsiGambar": 0.403,
+  "jumlahGambar": 6,
+  "terisi": 0.971,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "987529ec1972736fe0390dabb9d5e8644412f38d286cd12cae63464ac99203b3"
+ },
+ "grafis-facebook-paling-sering-diakses-apjii-v2.webp": {
+  "w": 1600,
+  "h": 2120,
+  "alt": "Persen responden APJII 2024 sampai 2026 yang menyebut Facebook media sosial paling sering diakses: 34,85 persen pada 2024, 21,58 persen pada 2025, dan 29,4 persen pada 2026",
+  "teksMin": 26,
+  "kata": 33,
+  "porsiGambar": 0.37,
+  "jumlahGambar": 5,
+  "terisi": 0.971,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "db6d431eaa996f9696044a9a5e8de554d0b1289c2019569bf7f1814f825b8976"
+ },
+ "grafis-facebook-generasi-apjii-2025-v2.webp": {
+  "w": 1600,
+  "h": 2240,
+  "alt": "Facebook sebagai media sosial paling sering diakses menurut APJII 2025: Gen Z 13,22 persen, Milenial 27,03, Gen X 27,19, Baby Boomers 22,00, Pre Boomer 9,09, laki-laki 21,85, perempuan 21,28 persen",
+  "teksMin": 26,
+  "kata": 44,
+  "porsiGambar": 0.294,
+  "jumlahGambar": 6,
+  "terisi": 0.972,
+  "font": [
+   "Be Vietnam Pro Medium",
+   "Figtree Light"
+  ],
+  "sha256": "eccd798ef09819c01b02a4aa4b2136532b3ec631a0ecb5fa8783be463ef69ccf"
  }
 }
