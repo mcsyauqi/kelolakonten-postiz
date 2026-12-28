@@ -81,3 +81,9 @@ const useCommunity = () => {
 - **Daftar isi artikel wajib menandai bagian yang sedang dibaca** (Syauqi 2026-12-25): `aria-current` lewat `marketing/public/app.js` + `.article-toc a[aria-current]` di `articles.css`, dihitung dari event scroll, bukan IntersectionObserver. Semua artikel dan templat baru wajib punya; di HP gayanya tidak boleh mengubah tinggi baris.
 
 - Istilah: Aplikasi, situs, dan kalkulator ditulis "tools", bukan "alat"; menggeser layar ditulis "scroll", bukan "gulir". Kata "alat" hanya untuk benda fisik, alat ukur, dan nama menu resmi.
+
+## Halaman admin pemilik (/admin, 28 Des 2026)
+
+- `/admin` hanya baca, khusus akun LOCAL syauqi@creativism.id yang emailnya sudah dikonfirmasi: `AdminStatsService.isOwner`, dipakai `GET /admin/usage` (selain itu 404) dan `owner` di `/user/self`. Sengaja bukan `isSuperAdmin`, karena superadmin bisa masuk sebagai pelanggan.
+- Halamannya di `apps/frontend/src/app/(app)/(owner)/`: status 404 diputuskan di layout server, sebab `LayoutComponent` baru merender isi di browser. Login tetap mendarat di `/launches`, tautan "Admin" di kanan atas.
+- Angka utama "Ruang kerja aktif" = menjadwalkan atau menerbitkan minimal 1 konten dalam 30 hari (draf dan gagal tidak dihitung). `lastOnline` tidak pernah diperbarui aplikasi, jadi login terakhir ditulis "Belum dicatat". Uji: `npx tsx --tsconfig tsconfig.base.json scripts/uji-admin-usage.ts`.

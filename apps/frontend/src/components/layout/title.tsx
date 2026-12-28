@@ -7,6 +7,7 @@ export const Title = () => {
   const path = usePathname();
   const { all: menuItems } = useMenuItem();
   const currentTitle = useMemo(() => {
+    if (path === '/admin') return 'Admin';
     return menuItems.find((item) => path.indexOf(item.path) > -1)?.name;
   }, [path]);
 

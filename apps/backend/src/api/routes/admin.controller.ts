@@ -1,6 +1,7 @@
 import {
   Controller,
   Get,
+  Header,
   HttpException,
   Query,
 } from '@nestjs/common';
@@ -23,6 +24,26 @@ export class AdminController {
     if (!user?.isSuperAdmin) {
       throw new HttpException('Unauthorized', 400);
     }
+  }
+
+  // Read-only usage page of the platform owner
+  @Get('/usage')
+  @Header('Cache-Control', 'no-store')
+  async getUsage(
+    @GetUserFromRequest() user: User,
+    @Query('search') search?: string,
+    @Query('page') page?: string,
+    @Query('all') all?: string
+  ) {
+    if (!AdminStatsService.isOwner(user)) {
+      throw new HttpException('Not Found', 404);
+    }
+
+    return this._adminStatsService.getUsage({
+      includeInternal: all === '1',
+      search: String(search || ''),
+      page: parseInt(String(page || 1), 10),
+    });
   }
 
   @Get('/errors')

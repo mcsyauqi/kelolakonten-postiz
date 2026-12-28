@@ -68,8 +68,53 @@ export class AdminStatsRepository {
     private _integration: PrismaRepository<'integration'>,
     private _errors: PrismaRepository<'errors'>,
     private _oauthApp: PrismaRepository<'oAuthApp'>,
-    private _oauthAuth: PrismaRepository<'oAuthAuthorization'>
+    private _oauthAuth: PrismaRepository<'oAuthAuthorization'>,
+    private _user: PrismaRepository<'user'>,
+    private _subscription: PrismaRepository<'subscription'>
   ) {}
+
+  // Only who, when and how many: no post content, tokens or passwords.
+  // ponytail: rows are aggregated in memory, move to groupBy past ~100k posts
+  async getUsageRows() {
+    const [users, posts, integrations, subscriptions] = await Promise.all([
+      this._user.model.user.findMany({
+        where: { deletedAt: null },
+        orderBy: { createdAt: 'desc' },
+        select: {
+          id: true,
+          name: true,
+          email: true,
+          activated: true,
+          createdAt: true,
+          organizations: {
+            select: {
+              role: true,
+              organization: { select: { id: true, name: true } },
+            },
+          },
+        },
+      }),
+      this._post.model.post.findMany({
+        where: { deletedAt: null, parentPostId: null },
+        select: {
+          organizationId: true,
+          state: true,
+          createdAt: true,
+          publishDate: true,
+        },
+      }),
+      this._integration.model.integration.findMany({
+        where: { deletedAt: null },
+        select: { organizationId: true },
+      }),
+      this._subscription.model.subscription.findMany({
+        where: { deletedAt: null, isLifetime: false },
+        select: { organizationId: true },
+      }),
+    ]);
+
+    return { users, posts, integrations, subscriptions };
+  }
 
   private async errorStats(params: StatsParams) {
     const where: Prisma.ErrorsWhereInput = {
