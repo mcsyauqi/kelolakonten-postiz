@@ -14,7 +14,8 @@ Kelola Konten adalah ruang kerja konten sosial untuk UMKM, kreator, dan agensi I
 ## Halaman
 - Beranda: https://kelolakonten.com/
 - Fitur: https://kelolakonten.com/fitur
-- Harga (daftar tunggu): https://kelolakonten.com/harga
+- Daftar gratis (versi beta, sambungan akun media sosial bisa masih terbatas): https://app.kelolakonten.com/auth
+- Harga (paket belum diumumkan, tanpa biaya selama beta): https://kelolakonten.com/harga
 - Panduan mulai (video + langkah): https://kelolakonten.com/panduan
 - Solusi per kebutuhan: https://kelolakonten.com/solusi/
 - Solusi UMKM: https://kelolakonten.com/solusi/umkm

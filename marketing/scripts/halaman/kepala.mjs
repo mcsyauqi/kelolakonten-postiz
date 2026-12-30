@@ -22,7 +22,9 @@ let n = 0;
 for (const f of readdirSync(akar, { recursive: true })) {
   if (!String(f).endsWith('.html')) continue;
   const p = join(akar, String(f)), lama = readFileSync(p, 'utf8');
-  const baru = lama.replace(/(<header class="site-nav"[^>]*>[\s\S]*?)<nav class="nav-links"[\s\S]*?<\/nav>/, (_, awal) => awal + NAV);
+  const baru = lama.replace(/(<header class="site-nav"[^>]*>[\s\S]*?)<nav class="nav-links"[\s\S]*?<\/nav>/, (_, awal) => awal + NAV)
+    // Pendaftaran sudah dibuka (30 Des 2026): tombol lama di draf artikel ikut diganti.
+    .replace(/(href="https:\/\/app\.kelolakonten\.com\/auth"[^>]*>)Gabung daftar tunggu/g, '$1Daftar gratis');
   if (!baru.includes(NAV)) { console.error(`kepala: menu tidak terpasang di ${f}`); process.exitCode = 1; }
   if (lama !== baru) { if (!cek) writeFileSync(p, baru); n++; }
 }

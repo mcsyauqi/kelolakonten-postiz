@@ -37,7 +37,7 @@ function halaman(h) {
   ];
   const bagian = [...h.bagian, { id: 'faq', toc: 'Tanya jawab', faq: true }, ...(h.sumber ? [{ id: 'sumber', toc: 'Sumber', sumber: true }] : [])];
   const isi = bagian.map((b) => b.faq
-    ? `<section id="faq" class="article-faq"><h2>Tanya jawab</h2>${h.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>\n<div class="kk-cta"><h2 style="border:0;padding:0">${h.ajakan[0]}</h2><p>${h.ajakan[1]}</p><div class="hal-aksi"><a class="btn btn-primary" href="https://app.kelolakonten.com/auth">Gabung daftar tunggu</a><a class="btn btn-ghost" href="https://wa.me/6285136212005">Tanya lewat WhatsApp</a></div></div>`
+    ? `<section id="faq" class="article-faq"><h2>Tanya jawab</h2>${h.faq.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join('')}</section>\n<div class="kk-cta"><h2 style="border:0;padding:0">${h.ajakan[0]}</h2><p>${h.ajakan[1]}</p><div class="hal-aksi"><a class="btn btn-primary" href="https://app.kelolakonten.com/auth">Daftar gratis</a><a class="btn btn-ghost" href="https://wa.me/6285136212005">Tanya lewat WhatsApp</a></div></div>`
     : b.sumber
       ? `<section id="sumber" class="article-sources" style="margin-top:50px"><h2>Sumber</h2><p>${h.sumber[0]}</p><ul>${h.sumber.slice(1).map(([n, u]) => `<li><a href="${u}" rel="nofollow noopener" target="_blank">${n}</a></li>`).join('')}</ul></section>`
       : `<section id="${b.id}"><h2>${b.h2}</h2>${b.isi.trim()}</section>`).join('\n');

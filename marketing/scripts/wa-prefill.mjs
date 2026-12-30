@@ -36,7 +36,6 @@ function intentFromText(text) {
 
 function defaultIntent({ lang, anchorText, isArticle, title }) {
   if (lang === 'en') return "I'd like to ask about Kelola Konten.";
-  if (/daftar tunggu/i.test(anchorText)) return 'Saya ingin gabung daftar tunggu Kelola Konten.';
   if (isArticle && title) return `Saya ingin tanya tentang Kelola Konten setelah membaca artikel "${title}".`;
   return 'Saya ingin tanya tentang Kelola Konten.';
 }

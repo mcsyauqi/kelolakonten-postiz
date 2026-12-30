@@ -2,13 +2,13 @@ import { expect, test } from '@playwright/test';
 
 const SITE = process.env.E2E_SITE_URL || 'https://kelolakonten.com';
 
-// Belum ada pembayaran: halaman harga mengarah ke WhatsApp dan daftar tunggu, berhenti di situ.
+// Belum ada pembayaran: halaman harga mengarah ke WhatsApp dan halaman daftar, berhenti di situ.
 test('halaman harga menampilkan status paket dan jalur kontak @hp', async ({ page }) => {
   await page.goto(`${SITE}/harga`);
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Paket Rupiah');
   const wa = page.getByRole('link', { name: 'Tanya lewat WhatsApp' });
   await expect(wa).toHaveAttribute('href', /^https:\/\/wa\.me\/6285136212005/);
-  const daftar = page.getByRole('main').getByRole('link', { name: 'Gabung daftar tunggu' }).first();
+  const daftar = page.getByRole('main').getByRole('link', { name: 'Daftar gratis' }).first();
   await expect(daftar).toHaveAttribute('href', 'https://app.kelolakonten.com/auth');
 });
 

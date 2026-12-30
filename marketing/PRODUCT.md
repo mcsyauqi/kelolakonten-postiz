@@ -10,7 +10,7 @@ Indonesian UMKM owners, creators, and SMM agencies who need one place to plan, s
 
 ## Product Purpose
 
-Kelola Konten brings calendar planning, multi-platform publishing, inbox, analytics, and agency-ready reporting into one Indonesian-first workspace. The public marketing surface earns a waitlist signup and explains platform availability honestly while the product matures.
+Kelola Konten brings calendar planning, multi-platform publishing, inbox, analytics, and agency-ready reporting into one Indonesian-first workspace. The public marketing surface earns a free beta signup and explains platform availability honestly while the product matures.
 
 ## Brand Personality
 
@@ -22,7 +22,7 @@ Avoid the archived green Buku Rapor direction on active marketing pages, generic
 
 ## Design Principles
 
-- Show the workflow in one glance: the page itself is a month calendar with a single waitlist action.
+- Show the workflow in one glance: the page itself is a month calendar with a single free sign-up action.
 - Be specific about what each platform can do and label audit-dependent features.
 - Keep Indonesian copy warm and direct, with a useful next step in every section.
 - Preserve an airy canvas and committed blue identity across routes.

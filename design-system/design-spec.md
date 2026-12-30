@@ -42,7 +42,7 @@ Do not introduce the archived green tokens (`#17392F`, `#0E241D`, `#9FD4FF`) int
 ## Layout and rhythm
 
 - Desktop shell: 36px side gutter at 1440, max content width about 1353px; 12-column logic with 18–24px gutters.
-- Header: sticky 73px at desktop, 69px at mobile. Desktop nav has logo, five destination links, log-in outline, and blue-soft waitlist CTA. Mobile keeps logo, waitlist CTA, and a 40px menu control.
+- Header: sticky 73px at desktop, 69px at mobile. Desktop nav has logo, five destination links, log-in outline, and blue-soft sign-up CTA. Mobile keeps logo, sign-up CTA, and a 40px menu control.
 - Hero: one centered message over a faint 54px grid; 1440 hero height 660px, 390 hero height 556px. Display heading is about 76px desktop and 40–46px mobile. The form is a 634px pill on desktop and stacked 256px controls on mobile.
 - Sections: generous fluid vertical spacing (`--section`), alternating white and dark panels. Core feature cards use two columns at desktop and one at mobile; secondary resources become a horizontal snap carousel below tablet widths.
 - Cards: 20px radius is reserved for concept cards and panels; avoid nested card stacks. Buttons are pill-shaped only where the source concept uses a form/CTA; use 8–12px radius for utility controls and content cards.
@@ -89,7 +89,7 @@ These observations are recorded as implementation follow-ups, not claims that pr
 - Copying concept/Buffer text, logo geometry, images, CSS, or code.
 - Using the green Buku Rapor palette as the active marketing theme.
 - Repeating numbered section markers or tiny all-caps eyebrows as default scaffolding.
-- Pill-shaped cards and inputs everywhere; pills are for primary actions and search/waitlist forms.
+- Pill-shaped cards and inputs everywhere; pills are for primary actions and search forms.
 - Em dashes in user-facing copy.
 - Made-up pricing, platform approval, support hours, traffic, client counts, or outcome claims.
 - “Active internal tool” claims before pre-flight confirmation.
