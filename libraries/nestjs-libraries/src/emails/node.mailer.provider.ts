@@ -1,5 +1,6 @@
 import nodemailer from 'nodemailer';
 import { EmailInterface } from '@gitroom/nestjs-libraries/emails/email.interface';
+import { htmlToText } from '@gitroom/nestjs-libraries/emails/email.template';
 
 const transporter = nodemailer.createTransport({
   host: process.env.EMAIL_HOST,
@@ -29,15 +30,7 @@ export class NodeMailerProvider implements EmailInterface {
     replyTo?: string
   ) {
     // Kelola Konten: versi teks biasa + reply-to resmi (sama seperti ResendProvider).
-    const text = html
-      .replace(/<style[\s\S]*?<\/style>/gi, '')
-      .replace(/<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi, '$2 ($1)')
-      .replace(/<br\s*\/?>/gi, '\n')
-      .replace(/<\/(p|div|h1|h2)>/gi, '\n')
-      .replace(/<[^>]+>/g, '')
-      .replace(/[ \t]+/g, ' ')
-      .replace(/\n\s*\n+/g, '\n\n')
-      .trim();
+    const text = htmlToText(html);
     const sends = await transporter.sendMail({
       from: `${emailFromName} <${emailFromAddress}>`,
       to,

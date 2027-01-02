@@ -4,6 +4,7 @@ import { ResendProvider } from '@gitroom/nestjs-libraries/emails/resend.provider
 import { EmptyProvider } from '@gitroom/nestjs-libraries/emails/empty.provider';
 import { NodeMailerProvider } from '@gitroom/nestjs-libraries/emails/node.mailer.provider';
 import { TemporalService } from 'nestjs-temporal-core';
+import { renderEmail } from '@gitroom/nestjs-libraries/emails/email.template';
 import { timer } from '@gitroom/helpers/utils/timer';
 import { randomUUID } from 'crypto';
 
@@ -72,68 +73,15 @@ export class EmailService {
       return;
     }
 
-    const modifiedHtml = `
-    <div style="
-        background: #c9daff;
-        font-family: Figtree, 'Segoe UI', Arial, sans-serif;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 2rem;
-    ">
-        <div style="
-            background-color: #ffffff;
-            border: 1px solid #14213b;
-            max-width: 48rem;
-            width: 100%;
-            padding: 2rem;
-        ">
-            <h1 style="
-                font-size: 1.875rem;
-                font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
-                font-weight: 500;
-                letter-spacing: -0.02em;
-                margin-bottom: 1.5rem;
-                text-align: left;
-                color: #172338;
-            ">${subject}</h1>
-            
-            <div style="
-                margin-bottom: 2rem;
-                color: #454c5c;
-            ">
-                ${html}
-            </div>
-            
-            <div style="
-                display: flex;
-                align-items: center;
-                border-top: 1px solid #d7deea;
-                padding-top: 1.5rem;
-            ">
-                <div>
-                    <h2 style="
-                        font-size: 1.25rem;
-                        font-weight: 600;
-                        color: #172338;
-                        margin: 0;
-                    ">${process.env.EMAIL_FROM_NAME}</h2>
-                    <div style="font-size: 12px">
-                      Atur preferensi notifikasi di <a href="${process.env.FRONTEND_URL}/settings">pengaturan akun</a>.
-                     </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    `;
+    const email = renderEmail(subject, html, process.env.FRONTEND_URL || '');
 
     let lastErr: unknown;
     for (let attempt = 0; attempt < 3; attempt++) {
       try {
         const sends = await this.emailService.sendEmail(
           to,
-          subject,
-          modifiedHtml,
+          email.subject,
+          email.html,
           process.env.EMAIL_FROM_NAME,
           process.env.EMAIL_FROM_ADDRESS,
           replyTo

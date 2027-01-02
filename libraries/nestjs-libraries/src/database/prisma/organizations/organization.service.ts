@@ -1,3 +1,7 @@
+import {
+  emailButton,
+  escapeHtml,
+} from '@gitroom/nestjs-libraries/emails/email.template';
 import { CreateOrgUserDto } from '@gitroom/nestjs-libraries/dtos/auth/create.org.user.dto';
 import { HttpException, Injectable } from '@nestjs/common';
 import { OrganizationRepository } from '@gitroom/nestjs-libraries/database/prisma/organizations/organization.repository';
@@ -113,7 +117,12 @@ export class OrganizationService {
       await this._notificationsService.sendEmail(
         body.email,
         `${user.name || user.email} mengundang Anda ke tim "${org.name}" di Kelola Konten`,
-        `${inviter} mengundang Anda bergabung dengan tim "${org.name}" di Kelola Konten.<br /><a href="${url}">Terima undangan</a> untuk mulai.<br />Tautan berlaku 2 hari.`
+        `${escapeHtml(inviter)} mengundang Anda bergabung dengan tim "${escapeHtml(
+          org.name
+        )}" di Kelola Konten.${emailButton(
+          'Terima undangan',
+          url
+        )}<br />Tautan berlaku 2 hari.`
       );
     }
     return { url };

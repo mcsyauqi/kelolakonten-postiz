@@ -504,10 +504,10 @@ export async function postWorkflowV112({
             post.integration.organizationId,
             `Your post has been published on ${capitalize(
               post.integration.providerIdentifier
-            )}`,
+            )} for ${post.integration.name}`,
             `Your post has been published on ${capitalize(
               post.integration.providerIdentifier
-            )} at ${postsResults[0].releaseURL}`,
+            )} for ${post.integration.name} at ${postsResults[0].releaseURL}`,
             true,
             true
           );

@@ -107,7 +107,7 @@ export class OtpService {
       to,
       copy.subject,
       `${copy.intro}<br /><br />` +
-        `<div style="font-size:32px;font-weight:700;letter-spacing:8px;font-family:monospace;">${code}</div><br />` +
+        `<div style="padding:16px 12px;background-color:#c9daff;color:#172338;font-size:32px;line-height:38px;font-weight:700;letter-spacing:8px;text-align:center;">${code}</div><br />` +
         `Kode berlaku 10 menit dan hanya bisa dipakai sekali. Jangan berikan kode ini kepada siapa pun, termasuk yang mengaku dari Kelola Konten.<br /><br />` +
         `Kalau Anda tidak meminta kode ini, abaikan email ini.`
     );
